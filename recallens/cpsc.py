@@ -40,9 +40,20 @@ def _month_starts(start: dt.date, end: dt.date):
         cur = nxt
 
 
-def fetch_range(start: dt.date, end: dt.date, pause: float = 0.5) -> list[dict]:
-    """Fetch every recall published between start and end (inclusive), one month at a time."""
+def _valid(batch) -> bool:
+    """CPSC sometimes answers a blocked request with a lone junk item instead of an error."""
+    if not isinstance(batch, list):
+        return False
+    return all(isinstance(r, dict) and r.get("RecallID") and r.get("Title") for r in batch)
+
+
+def fetch_range(start: dt.date, end: dt.date, pause: float = 2.0) -> list[dict]:
+    """Fetch every recall published between start and end (inclusive), one month at a time.
+
+    Months that still look blocked after retries are skipped with a warning; rerun later to fill them.
+    """
     records: dict[int, dict] = {}
+    skipped = []
     session = requests.Session()
     session.headers.update(HEADERS)
     for a, b in _month_starts(start, end):
@@ -51,7 +62,8 @@ def fetch_range(start: dt.date, end: dt.date, pause: float = 0.5) -> list[dict]:
             "RecallDateStart": a.isoformat(),
             "RecallDateEnd": b.isoformat(),
         }
-        for attempt in range(3):
+        batch = None
+        for attempt in range(4):
             try:
                 resp = session.get(API_URL, params=params, timeout=60)
                 if resp.status_code == 403:
@@ -62,18 +74,23 @@ def fetch_range(start: dt.date, end: dt.date, pause: float = 0.5) -> list[dict]:
                     ).prepare().url
                     raise SystemExit(BROWSER_TIP.format(url=full))
                 resp.raise_for_status()
-                batch = resp.json() or []
-                break
-            except (requests.RequestException, ValueError) as err:
-                if attempt == 2:
-                    raise RuntimeError(f"CPSC API failed for {a}..{b}: {err}") from err
-                time.sleep(2 * (attempt + 1))
-        for rec in batch:
-            rid = rec.get("RecallID")
-            if rid is not None:
-                records[rid] = rec
-        print(f"  {a:%Y-%m}: {len(batch)} recalls")
+                data = resp.json() or []
+                if _valid(data):
+                    batch = data
+                    break
+            except (requests.RequestException, ValueError):
+                pass
+            time.sleep(5 * (attempt + 1))  # back off: 5, 10, 15, 20 s
+        if batch is None:
+            skipped.append(f"{a:%Y-%m}")
+            print(f"  {a:%Y-%m}: blocked, skipped (rerun later to fill)")
+        else:
+            for rec in batch:
+                records[rec["RecallID"]] = rec
+            print(f"  {a:%Y-%m}: {len(batch)} recalls")
         time.sleep(pause)
+    if skipped:
+        print(f"Skipped {len(skipped)} months: {', '.join(skipped)}. Rerun the same command later to fill them.")
     return sorted(records.values(), key=lambda r: r.get("RecallDate") or "", reverse=True)
 
 

@@ -1,4 +1,4 @@
-"""Download CPSC recalls into data/recalls.json.
+"""Download CPSC recalls into data/recalls.json (merging with what's already there).
 
 Examples:
     python scripts/fetch_recalls.py --start 2024-01-01
@@ -25,8 +25,15 @@ if args.from_file:
     raw = json.loads(Path(args.from_file).read_text(encoding="utf-8-sig"))
 else:
     raw = cpsc.fetch_range(dt.date.fromisoformat(args.start), dt.date.fromisoformat(args.end))
-raw = sorted(raw, key=lambda r: r.get("RecallDate") or "", reverse=True)
-recalls = [cpsc.simplify(r) for r in raw]
+
+# Merge with earlier runs so a rerun only adds what was missing.
+merged = {r["recall_id"]: r for r in (cpsc.load(args.out) if Path(args.out).exists() else [])}
+before = len(merged)
+for r in raw:
+    if isinstance(r, dict) and r.get("RecallID") and r.get("Title"):
+        merged[r["RecallID"]] = cpsc.simplify(r)
+merged.pop(None, None)
+recalls = sorted(merged.values(), key=lambda r: r["date"] or "", reverse=True)
 cpsc.save(recalls, args.out)
 with_images = sum(1 for r in recalls if r["images"])
-print(f"Saved {len(recalls)} recalls ({with_images} with photos) to {args.out}")
+print(f"Saved {len(recalls)} recalls ({len(recalls) - before} new, {with_images} with photos) to {args.out}")
