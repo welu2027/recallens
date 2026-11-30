@@ -14,6 +14,23 @@ import requests
 
 API_URL = "https://www.saferproducts.gov/RestWebServices/Recall"
 
+# The CPSC server rejects requests without browser-style headers (HTTP 403).
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/131.0 Safari/537.36 Recallens/0.1"
+    ),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+
+BROWSER_TIP = (
+    "CPSC blocked the download. Backup plan: open this link in your browser, wait for the "
+    "text to load, press Cmd+S, save it as data/raw.json, then run\n"
+    "  python scripts/fetch_recalls.py --from-file data/raw.json\n"
+    "{url}"
+)
+
 
 def _month_starts(start: dt.date, end: dt.date):
     cur = dt.date(start.year, start.month, 1)
@@ -26,6 +43,8 @@ def _month_starts(start: dt.date, end: dt.date):
 def fetch_range(start: dt.date, end: dt.date, pause: float = 0.5) -> list[dict]:
     """Fetch every recall published between start and end (inclusive), one month at a time."""
     records: dict[int, dict] = {}
+    session = requests.Session()
+    session.headers.update(HEADERS)
     for a, b in _month_starts(start, end):
         params = {
             "format": "json",
@@ -34,7 +53,14 @@ def fetch_range(start: dt.date, end: dt.date, pause: float = 0.5) -> list[dict]:
         }
         for attempt in range(3):
             try:
-                resp = requests.get(API_URL, params=params, timeout=60)
+                resp = session.get(API_URL, params=params, timeout=60)
+                if resp.status_code == 403:
+                    full = requests.Request(
+                        "GET", API_URL,
+                        params={"format": "json", "RecallDateStart": start.isoformat(),
+                                "RecallDateEnd": end.isoformat()},
+                    ).prepare().url
+                    raise SystemExit(BROWSER_TIP.format(url=full))
                 resp.raise_for_status()
                 batch = resp.json() or []
                 break
