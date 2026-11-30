@@ -80,6 +80,30 @@ def test_no_match_and_unreadable():
     assert out["verdict"] == match.NO_MATCH and out["retake_photo"]
 
 
+MATTRESS = {"recall_id": 99, "title": "Xinan Home Recalls WinxMatrs Mattresses Due to Risk of Injury", "date": "2026-01-01",
+            "rules": {"brand": "WinxMatrs", "product_type": "mattress", "checkability": "by_appearance",
+                      "affected": [{"model": None, "upcs": [], "serial_rule": None, "date_rule": None}]}}
+
+
+def test_brand_and_type_fallback_is_only_possible():
+    r = {**reading([], brand="WinxMatrs"), "product_type": "Mattress"}
+    out = match.verdict(r, BOOK + [MATTRESS])
+    assert out["verdict"] == match.POSSIBLE and out["candidates"][0]["entry"]["recall_id"] == 99
+    assert "no model number" in out["reason"]
+
+
+def test_brand_fallback_needs_same_product_type():
+    r = {**reading(["A2147"], brand="WinxMatrs"), "product_type": "phone charger"}
+    assert match.verdict(r, [MATTRESS])["verdict"] == match.NO_MATCH
+
+
+def test_name_in_title_matches():
+    r = {**reading(["EMERS", "EMERS-12\""], brand=None), "product_type": None}
+    emer = {**MATTRESS, "recall_id": 98, "title": "Style Homeware Recalls Emerspring Mattresses", "rules": {**MATTRESS["rules"], "brand": None}}
+    out = match.verdict(r, [emer])
+    assert out["verdict"] == match.POSSIBLE
+
+
 def test_short_codes_ignored():
     assert match.code_score("12", "12")[0] == 0.0
 

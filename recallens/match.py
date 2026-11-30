@@ -52,6 +52,37 @@ def _brand_adjust(read_brand: str | None, recall_brand: str | None) -> float:
     return 0.05 if (a in b or b in a) else -0.15
 
 
+_STOP = {"RECALL", "RECALLS", "RECALLED", "MODEL", "SERIAL", "CHARGER", "PRODUCT", "MADEINCHINA", "INPUT", "OUTPUT"}
+
+
+def _words(text: str | None) -> set[str]:
+    """Lower-case words of 4+ letters, crudely singularized ('mattresses' -> 'mattresse', 'pads' -> 'pad')."""
+    return {w.lower().rstrip("s") for w in re.findall(r"[A-Za-z]{4,}", text or "")}
+
+
+def name_score(reading: dict, entry: dict) -> tuple[float, str]:
+    """Fallback for recalls with no model number: same brand (or a name in the title) and same product type.
+
+    Never enough for "Recalled" on its own; it can only produce "Possible match".
+    """
+    rules = entry["rules"]
+    haystack = norm(rules.get("brand")) + " " + norm(entry.get("title"))
+    names = [reading.get("brand")] + reading.get("model_numbers", [])
+    hit = next(
+        (n for n in names if n and len(norm(n)) >= 4 and norm(n) not in _STOP and not norm(n).isdigit()
+         and norm(n) in haystack),
+        None,
+    )
+    if not hit:
+        return 0.0, ""
+    read_type, rule_type = _words(reading.get("product_type")), _words(rules.get("product_type")) | _words(entry.get("title"))
+    if read_type and not (read_type & rule_type):
+        return 0.0, ""  # same brand, different kind of product (e.g. a charger vs. a recalled power bank)
+    if read_type:
+        return 0.6, f"same brand/name '{hit}' and product type"
+    return 0.5, f"same brand/name '{hit}' (product type unknown)"
+
+
 def candidates(reading: dict, book: list[dict], top: int = 5) -> list[dict]:
     codes = reading.get("model_numbers", []) + reading.get("serial_numbers", []) + reading.get("date_codes", [])
     upcs = {norm(u) for u in reading.get("upcs", []) if norm(u)}
@@ -70,7 +101,12 @@ def candidates(reading: dict, book: list[dict], top: int = 5) -> list[dict]:
         if best[0] > 0:
             score = min(1.0, best[0] + _brand_adjust(reading.get("brand"), rules.get("brand")))
             found.append({"entry": entry, "version": best[2], "score": round(score, 3),
-                          "code_score": best[0], "why": best[1]})
+                          "code_score": best[0], "why": best[1], "kind": "code"})
+            continue
+        s, why = name_score(reading, entry)
+        if s > 0:
+            version = (rules.get("affected") or [None])[0]
+            found.append({"entry": entry, "version": version, "score": s, "code_score": 0.0, "why": why, "kind": "name"})
     found.sort(key=lambda c: c["score"], reverse=True)
     return found[:top]
 
@@ -99,6 +135,10 @@ def verdict(reading: dict, book: list[dict]) -> dict:
     elif exact:
         v = POSSIBLE
         reason = "Your model is in a recall that only covers some units. Check the serial number / date code rule below."
+    elif best.get("kind") == "name":
+        v = POSSIBLE
+        reason = ("Same brand and type of product as a recall, but there's no model number to compare. "
+                  "Check your item against the photos in the official notice.")
     else:
         v, reason = POSSIBLE, "The label is close to a recalled model but not an exact match. Check the label against the notice."
     return {"verdict": v, "reason": reason, "retake_photo": reading.get("legibility") == "unreadable", "candidates": cands}
