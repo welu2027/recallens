@@ -34,6 +34,22 @@ p.add_argument("--any-image", action="store_true",
                help="also test recalls whose photos have no label caption (harder: may not show codes)")
 args = p.parse_args()
 
+session = requests.Session()
+session.headers.update({**cpsc.HEADERS, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"})
+
+
+def download(url: str) -> bytes:
+    """Fetch a CPSC photo; CPSC blocks requests that don't look like a browser."""
+    status, ctype = None, ""
+    for attempt in range(3):
+        resp = session.get(url, timeout=30)
+        status, ctype = resp.status_code, resp.headers.get("Content-Type", "")
+        if status == 200 and ctype.startswith("image"):
+            return resp.content
+        time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"couldn't download photo (HTTP {status}, {ctype or 'no content type'})")
+
+
 recalls = {r["recall_id"]: r for r in cpsc.load(args.recalls)}
 book = json.loads(Path(args.rulebook).read_text())
 
@@ -55,7 +71,7 @@ if not tests:
 results, caught = [], 0
 for entry, img in tests:
     try:
-        data = requests.get(img["url"], timeout=30).content
+        data = download(img["url"])
         reading = label.read([data])
         out = match.verdict(reading, book)
     except Exception as err:
@@ -70,12 +86,19 @@ for entry, img in tests:
     time.sleep(0.3)
 
 false_alarms, negatives = 0, 0
+if args.negatives and not Path(args.negatives).is_dir():
+    print(f"\nFolder '{args.negatives}' not found: create it inside recallens/ and add your label photos.")
+    args.negatives = None
 if args.negatives:
     for f in sorted(Path(args.negatives).iterdir()):
         if f.suffix.lower() not in {".jpg", ".jpeg", ".png", ".heic", ".webp"}:
             continue
+        try:
+            reading = label.read([f.read_bytes()])
+        except Exception as err:
+            print(f"  ERROR {f.name}: {err}")
+            continue
         negatives += 1
-        reading = label.read([f.read_bytes()])
         out = match.verdict(reading, book)
         alarm = out["verdict"] != match.NO_MATCH
         false_alarms += alarm
