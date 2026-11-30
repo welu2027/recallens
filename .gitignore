@@ -1,0 +1,14 @@
+# secrets: never commit your API key
+.env
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# private test photos (e.g. labels from around your house)
+my_labels/
+*.HEIC
+.DS_Store
