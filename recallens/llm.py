@@ -74,7 +74,6 @@ def ask_json(prompt: str, images: list[bytes] | None = None, max_tokens: int = 1
     msg = client().messages.create(
         model=model or DEFAULT_MODEL,
         max_tokens=max_tokens,
-        temperature=0,  # same photo -> same reading, so results are repeatable
         messages=[{"role": "user", "content": content}],
     )
     text = "".join(block.text for block in msg.content if getattr(block, "type", "") == "text")

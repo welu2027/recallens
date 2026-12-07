@@ -158,7 +158,7 @@ if args.split:
     log = Path("RESULTS.md")
     if not log.exists():
         log.write_text("# Results log\n\nHeld-out test set: `data/test_split.json` (frozen; tuning recalls excluded). "
-                       "Each row is one evaluation; ranges are over repeated runs at temperature 0.\n\n"
+                       "Each row is one evaluation; ranges are over repeated runs of the same photos.\n\n"
                        "| Date | Code | Model | Rulebook | Caught (held-out) | False alarms | Runs |\n"
                        "|---|---|---|---|---|---|---|\n")
     with log.open("a") as fh:
