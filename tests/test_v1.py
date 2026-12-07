@@ -51,3 +51,28 @@ def test_daily_cap_resets_each_day():
     d1, d2 = dt.date(2026, 12, 6), dt.date(2026, 12, 7)
     assert lim.allow(d1) and lim.allow(d1) and not lim.allow(d1)
     assert lim.allow(d2)
+
+
+def test_junk_cpsc_record_is_dropped():
+    from recallens import cpsc
+    assert cpsc.is_junk("Error retrieving Recalls: The underlying provider failed on Open.")
+    assert not cpsc.is_junk("Anker Recalls Power Banks Due to Fire Hazard")
+
+
+def test_ask_json_retries_bad_json(monkeypatch):
+    from recallens import llm
+
+    class Block:
+        type = "text"
+
+        def __init__(self, text):
+            self.text = text
+
+    replies = iter(['{"a": "say "hi""}', '{"a": "say hi"}'])
+
+    class Msgs:
+        def create(self, **kw):
+            return type("M", (), {"content": [Block(next(replies))]})()
+
+    monkeypatch.setattr(llm, "client", lambda: type("C", (), {"messages": Msgs()})())
+    assert llm.ask_json("x") == {"a": "say hi"}

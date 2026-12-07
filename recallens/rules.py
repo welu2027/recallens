@@ -64,7 +64,7 @@ def build(recalls: list[dict], out_path: str | Path, limit: int | None = None, w
 
     out_path = Path(out_path)
     book = {e["recall_id"]: e for e in (json.loads(out_path.read_text()) if out_path.exists() else [])}
-    todo = [r for r in recalls if r["recall_id"] not in book]
+    todo = [r for r in recalls if r["recall_id"] not in book and not cpsc.is_junk(r.get("title"))]
     if limit is not None:
         todo = todo[: max(0, limit - len(book))]
     lock, done, failed = Lock(), 0, 0

@@ -47,6 +47,11 @@ def _valid(batch) -> bool:
     return all(isinstance(r, dict) and r.get("RecallID") and r.get("Title") for r in batch)
 
 
+def is_junk(title: str | None) -> bool:
+    """CPSC occasionally returns its own error message as if it were a recall."""
+    return (title or "").strip().lower().startswith("error retrieving")
+
+
 def fetch_range(start: dt.date, end: dt.date, pause: float = 2.0) -> list[dict]:
     """Fetch every recall published between start and end (inclusive), one month at a time.
 

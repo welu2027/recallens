@@ -30,9 +30,10 @@ else:
 merged = {r["recall_id"]: r for r in (cpsc.load(args.out) if Path(args.out).exists() else [])}
 before = len(merged)
 for r in raw:
-    if isinstance(r, dict) and r.get("RecallID") and r.get("Title"):
+    if isinstance(r, dict) and r.get("RecallID") and r.get("Title") and not cpsc.is_junk(r.get("Title")):
         merged[r["RecallID"]] = cpsc.simplify(r)
 merged.pop(None, None)
+merged = {k: v for k, v in merged.items() if not cpsc.is_junk(v.get("title"))}
 recalls = sorted(merged.values(), key=lambda r: r["date"] or "", reverse=True)
 cpsc.save(recalls, args.out)
 with_images = sum(1 for r in recalls if r["images"])

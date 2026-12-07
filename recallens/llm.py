@@ -77,4 +77,14 @@ def ask_json(prompt: str, images: list[bytes] | None = None, max_tokens: int = 1
         messages=[{"role": "user", "content": content}],
     )
     text = "".join(block.text for block in msg.content if getattr(block, "type", "") == "text")
-    return parse_json(text)
+    try:
+        return parse_json(text)
+    except ValueError:  # includes json.JSONDecodeError: usually an unescaped quote; ask once more
+        retry = client().messages.create(
+            model=model or DEFAULT_MODEL,
+            max_tokens=max_tokens,
+            messages=[{"role": "user", "content": content},
+                      {"role": "assistant", "content": text},
+                      {"role": "user", "content": "That wasn't valid JSON. Reply with only the corrected JSON object."}],
+        )
+        return parse_json("".join(b.text for b in retry.content if getattr(b, "type", "") == "text"))

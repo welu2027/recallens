@@ -60609,22 +60609,5 @@
     "caption": "Recalled UBBCARE Play Yard Mattress tag and instructions"
    }
   ]
- },
- {
-  "recall_id": 0,
-  "recall_number": null,
-  "date": "",
-  "title": "Error retrieving Recalls: The underlying provider failed on Open.",
-  "url": null,
-  "description": null,
-  "products": [],
-  "upcs": [],
-  "hazards": [],
-  "remedies": [],
-  "remedy_options": [],
-  "manufacturers": [],
-  "retailers": [],
-  "consumer_contact": null,
-  "images": []
  }
 ]
