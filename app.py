@@ -16,7 +16,7 @@ try:
 except Exception:  # running locally without a secrets file: .env is used instead
     pass
 
-from recallens import DISCLAIMER, cpsc, label, match, rules, search, usage, watchlist  # noqa: E402
+from recallens import DISCLAIMER, cpsc, label, match, search, usage, watchlist  # noqa: E402
 
 RULEBOOK = Path("data/rulebook.json")
 RECALLS = Path("data/recalls.json")
@@ -222,17 +222,12 @@ with tab_saved:
 
 with st.sidebar:
     st.header("About Recallens")
-    s = rules.summarize(book)
-    st.metric("Recalls in the rulebook", s["recalls"])
-    st.caption(f"{s['checkable_from_product']}% of them can be checked from the product itself. "
-               "The rest need the box, the receipt or a company website.")
     st.markdown(
         "**How it works:** an AI model reads the codes printed on your label, then Recallens compares them "
         "with rules extracted from every CPSC recall notice.\n\n"
         "**Privacy:** photos are sent to the AI model only to read the label, and Recallens never stores them. "
         "No account, no tracking cookies.\n\n"
-        "**Data:** [CPSC Recalls API](https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information). "
-        "Built by a high school student with Claude. [Code on GitHub](https://github.com/welu2027/recallens)"
+        "**Data:** [CPSC Recalls API](https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information)."
     )
 
 st.divider()
