@@ -68,6 +68,7 @@ def build(recalls: list[dict], out_path: str | Path, limit: int | None = None, w
     if limit is not None:
         todo = todo[: max(0, limit - len(book))]
     lock, done, failed = Lock(), 0, 0
+    first_error = None
 
     def one(r):
         return r, extract(r)
@@ -79,7 +80,9 @@ def build(recalls: list[dict], out_path: str | Path, limit: int | None = None, w
                 r, rules = fut.result()
             except Exception as err:  # keep going; report at the end
                 failed += 1
-                print(f"  FAILED: {err}")
+                first_error = first_error or f"{type(err).__name__}: {err}"
+                if failed <= 5:
+                    print(f"  FAILED: {type(err).__name__}: {err}")
                 continue
             with lock:
                 book[r["recall_id"]] = {"recall_id": r["recall_id"], "title": r["title"], "date": r["date"], "rules": rules}
@@ -90,6 +93,8 @@ def build(recalls: list[dict], out_path: str | Path, limit: int | None = None, w
     _write(book, out_path)
     if failed:
         print(f"{failed} recalls failed; rerun the same command to retry just those.")
+    if todo and done == 0:
+        raise SystemExit(f"Every recall failed, so nothing was added. First error: {first_error}")
     return list(book.values())
 
 
