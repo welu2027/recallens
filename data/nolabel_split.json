@@ -1,0 +1,707 @@
+{
+ "created": "2026-12-07",
+ "seed": 2026,
+ "rule": "recalls with >=2 indexed CPSC photos; query photo hidden from the index; tuning and label-test recalls excluded",
+ "positives": [
+  {
+   "recall_id": 9975,
+   "title": "StyleCraft Recalls Instinct Cordless Hair Clippers Due to Fire and Burn Hazards",
+   "query_key": "9975_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/StyleCraft-clippers-1.jpg",
+   "query_caption": "Recalled StyleCraft Instinct Professional Vector Motor Cordless Hair Clippers (blue)"
+  },
+  {
+   "recall_id": 10238,
+   "title": "Costway Recalls Babyjoy Convertible High Chair Activity Centers Due to Entrapment and Serious Hazards; Violation of Federal Regulations for High Chairs and Stationary Activity Centers",
+   "query_key": "10238_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/babyjoy-1_0.png",
+   "query_caption": "Recalled Babyjoy high chair activity center"
+  },
+  {
+   "recall_id": 10478,
+   "title": "Astemrey Recalls Y'all Can DIY Liquid Bioethanol Fireplace Fuel Containers Due to Risk of Serious Injury or Death from Flash Fire; Violates Mandatory Standard for Portable Fuel Containers",
+   "query_key": "10478_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/yall-1.png",
+   "query_caption": "Recalled Y'all Can DIY Liquid Bioethanol 1000ml fuel container"
+  },
+  {
+   "recall_id": 11061,
+   "title": "SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Small Parts Ban",
+   "query_key": "11061_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/SHEIN1.png",
+   "query_caption": "Recalled Baby Rattle and Teether Toy Set"
+  },
+  {
+   "recall_id": 10492,
+   "title": "Demlar Recalls MoonSoll and Magic Chems Fuel Bottles Due to Risk of Serious Injury or Death from Flash Fire; Violates Mandatory Standard for Portable Fuel Containers and FHSA Labeling Requirements; Imported by Demlar Online Store",
+   "query_key": "10492_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/moonsoll-1.jpg",
+   "query_caption": "Recalled MoonSoll Ethanol Fuel Bottle"
+  },
+  {
+   "recall_id": 10666,
+   "title": "Electrolux Group Recalls Frigidaire Gas Ranges Due to Burn Hazard",
+   "query_key": "10666_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/frigi-1.gif",
+   "query_caption": "Recalled Frigidaire Range Model PCFG3080AF"
+  },
+  {
+   "recall_id": 10935,
+   "title": "Koorlian Mattresses Recalled Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability; Sold on Amazon by Dream Bedding Technology",
+   "query_key": "10935_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/koorlian-1.png",
+   "query_caption": "Recalled Koorlian Mattress"
+  },
+  {
+   "recall_id": 11062,
+   "title": "QIOMALA Pressure Washers Recalled Due to Serious Risk of Injury or Death from Shock and Electrocution Hazards",
+   "query_key": "11062_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/QIOMALA1.jpg",
+   "query_caption": "Recalled QIOMALA electric pressure washer-model HWT12P (green)"
+  },
+  {
+   "recall_id": 9958,
+   "title": "Crib Bumpers Recalled Due to Suffocation Hazard; Violation of Federal Crib Bumper Ban; Sold by Henan Ouchang Trading and Xinxiang Junshun Trading on AliExpress and Recalled by AliExpress",
+   "query_key": "9958_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/bumper-teddy-bear.png",
+   "query_caption": "Recalled Padded Crib Bumper in the Color of Teddy Bear"
+  },
+  {
+   "recall_id": 10970,
+   "title": "ZMC Group Expands Recall of Light-Up Children’s Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "query_key": "10970_1",
+   "query_url": "https://www.cpsc.gov/s3fs-public/ZMC2.png",
+   "query_caption": "Recalled Light-Up Foam Stick (Item No. SS041-M) – End of stick showing accessible button cell batteries"
+  },
+  {
+   "recall_id": 10101,
+   "title": "NetZero USA Recalls High Bay LED Light Fixtures Due to Fire Hazard",
+   "query_key": "10101_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/high-bay-1.png",
+   "query_caption": "Recalled High Bay LED light fixture"
+  },
+  {
+   "recall_id": 10984,
+   "title": "Sauna360 Recalls Infrared Saunas, Hybrid Infrared Saunas and Infrared Kits Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+   "query_key": "10984_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/RecalledISSeries.png",
+   "query_caption": "Recalled IS Series"
+  },
+  {
+   "recall_id": 10605,
+   "title": "Cobelae Busy Books Recalled Due to Risk of Serious Injury or Death from Choking Hazard; Violates Small Parts Ban; Sold on Amazon by Flyindream",
+   "query_key": "10605_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture1_155.png",
+   "query_caption": "Recalled Busy Book – Front Cover"
+  },
+  {
+   "recall_id": 10632,
+   "title": "Magnetic Chess Games Recalled Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Toys; Sold on Amazon by Kaiwenshangpin",
+   "query_key": "10632_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/magnechess-1.png",
+   "query_caption": "Recalled Magnetic Chess Game"
+  },
+  {
+   "recall_id": 10550,
+   "title": "Pounding Toys Recalled Due to Risk of Serious Injury or Death from Magnet Ingestion Hazard; Violate Mandatory Standard for Toys; Sold on Amazon by Findriver and Weeksome",
+   "query_key": "10550_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/poundinggame-1.jpg",
+   "query_caption": "Recalled Multifunction Pounding Game Packaging"
+  },
+  {
+   "recall_id": 10368,
+   "title": "TTI Consumer Power Tools Recalls RIDGID Framing Nailers Due to Laceration Hazard",
+   "query_key": "10368_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/ridgid-1_0.png",
+   "query_caption": "Recalled RIDGID 18Volt Brushless 21-Degree Framing Nailer"
+  },
+  {
+   "recall_id": 10842,
+   "title": "Topyond Pool Drain Ports with Covers Recalled Due to Risk of Serious Injury or Death from Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act; Sold by Jialyduu",
+   "query_key": "10842_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/topyond-1.png",
+   "query_caption": "Recalled Topyond Pool Drain Port (Top View)"
+  },
+  {
+   "recall_id": 10574,
+   "title": "Vndueey Magnetic Men Toy Sets Recalled Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Toys",
+   "query_key": "10574_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/vndueey-1.jpg",
+   "query_caption": "Recalled Vndueey Magnetic Men Toy Set-Multicolor"
+  },
+  {
+   "recall_id": 10540,
+   "title": "Agrish Adult Portable Bed Rails Recalled Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; Sold on Amazon by Agrish Direct",
+   "query_key": "10540_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Agrish-1.jpg",
+   "query_caption": "Recalled Agrish Adult Portable Bed Rail Model Number 2512"
+  },
+  {
+   "recall_id": 10915,
+   "title": "Southern Telecom Recalls Brookstone-Branded Tabletop Fire Pits Due to Risk of Serious Burn Injury or Death from Flame Jetting and Fire Hazards",
+   "query_key": "10915_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/bstone-1.png",
+   "query_caption": "Recalled Brookstone-branded Tabletop Fire Pit model number BSFIREPIT01"
+  },
+  {
+   "recall_id": 10774,
+   "title": "Petzl America Recalls SIMBA and SWAN EASYFIT Harnesses Due to Risk of Serious Injury or Death from Fall Hazard",
+   "query_key": "10774_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture1_166.png",
+   "query_caption": "Recalled Petzl SIMBA CLIMBING, SIMBA PARK, SWAN EASYFIT STEEL and SWAN EASYFIT STAINLESS Harnesses"
+  },
+  {
+   "recall_id": 10835,
+   "title": "Shield Line Recalls MedPride Baby Oil Bottles Due to Risk of Serious Injury or Death from Child Poisoning; Violate Mandatory Standard for Child-Resistant Packaging",
+   "query_key": "10835_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/babyoil-1.png",
+   "query_caption": "Recalled MedPride Baby Oil - Front"
+  },
+  {
+   "recall_id": 10823,
+   "title": "GOPO Toys Recalls Pull String Teething Toys Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Standard for Toys",
+   "query_key": "10823_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/gopo-1.gif",
+   "query_caption": "Recalled GOPO TOYS Pull String Teething Toy"
+  },
+  {
+   "recall_id": 10460,
+   "title": "HOMEAL Bed Rails Recalled Due to Risk of Serious Injury or Death from Entrapment; Violates Mandatory Standard for Children's Portable Bed Rails; Sold on Amazon by HOMEAL",
+   "query_key": "10460_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture1_145.png",
+   "query_caption": "Recalled HOMEAL Bed Rail"
+  },
+  {
+   "recall_id": 10801,
+   "title": "Bicycle Helmets Recalled Due to Risk of Serious Injury or Death from Head Injury; Violates Mandatory Standard for Bicycle Helmets; Sold on Amazon by Gudook Outdoor Sports",
+   "query_key": "10801_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/gudook-1.jpg",
+   "query_caption": "Recall Gudook Bicycle Helmet"
+  },
+  {
+   "recall_id": 10830,
+   "title": "Joolz Recalls Aer2 Car Seat Adapters for Strollers Due to Risk of Serious Injury or Death from Suffocation and Fall Hazards; Violates Mandatory Standard for Infant Sleep Products",
+   "query_key": "10830_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/coocoob-1.png",
+   "query_caption": "Recalled CooCooBaby Deluxe Lounger – golden brown"
+  },
+  {
+   "recall_id": 10588,
+   "title": "Bazic Products Recalls Bazic Silicone Glue Due to Risk of Serious Injury or Death from Child Poisoning; Violates Mandatory Standard for Child Resistant Packaging and FHSA Labeling Requirements",
+   "query_key": "10588_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/bazic-1.png",
+   "query_caption": "Recalled Bazic Silicone Glue – Front and Side"
+  },
+  {
+   "recall_id": 10394,
+   "title": "Electric Motors for Gable and Roof Mounted Attic Fans Recalled Due to Fire Hazard; Distributed by Air Vent",
+   "query_key": "10394_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/fan01.png",
+   "query_caption": "Sample Roof-Mounted Attic Fan with Recalled Electric Motor"
+  },
+  {
+   "recall_id": 10125,
+   "title": "Lexmark International Recalls Specialty Printers Due to Fire Hazard",
+   "query_key": "10125_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Lexmark-1.png",
+   "query_caption": "Recalled MS725dvn Specialty Printer"
+  },
+  {
+   "recall_id": 9817,
+   "title": "Ride Aventon Recalls Sinch.2 Folding E-Bicycles Due to Crash and Injury Hazards",
+   "query_key": "9817_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/image3_36.png",
+   "query_caption": "Recalled Class 2 Sinch.2 e-bike (Quicksilver)"
+  },
+  {
+   "recall_id": 10621,
+   "title": "Meijer Recalls Lullaby Lane and MCS Children's Sleepwear Due to Burn Hazard; Violates Mandatory Standard for Children's Sleepwear",
+   "query_key": "10621_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/MCS-1.png",
+   "query_caption": "Recalled MCS one-piece footed sleepwear - Style 7903815"
+  },
+  {
+   "recall_id": 9926,
+   "title": "Gasaciods Children's Helmets Recalled Due to Risk of Head Injury; Violation of Federal Safety Regulation for Bicycle Helmets; Imported by Fengwang Sports; Sold Exclusively on Temu.com",
+   "query_key": "9926_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/blue-front.jpg",
+   "query_caption": "Recalled Gasaciods Children's Multi-Purpose Helmet (Blue - front view)"
+  },
+  {
+   "recall_id": 9967,
+   "title": "Salewa USA Recalls Wild Country Ropeman 1 Ascenders Due to a Failure to Ascend",
+   "query_key": "9967_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/ascender-1.jpg",
+   "query_caption": "Recalled Wild Country Ropeman 1 Ascender"
+  },
+  {
+   "recall_id": 10197,
+   "title": "Safety Gates Recalled Due to Risk of Serious Injury or Death to Children from Entrapment Hazard; Violation of Federal Regulation for Gates and Enclosures; Sold Exclusively on Amazon.com by HabiLife Direct",
+   "query_key": "10197_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/HabiLife-1.jpg",
+   "query_caption": "Recalled HabiLife safety gate - white"
+  },
+  {
+   "recall_id": 10887,
+   "title": "HARPPA Recalls Nordi Toddler Tower Stools Due to Risk of Serious Injury and Death from Entrapment and Fall Hazards",
+   "query_key": "10887_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture20_3.jpg",
+   "query_caption": "Recalled HARPPA Nordi Foldable Toddler Towers - model HANS0002"
+  },
+  {
+   "recall_id": 9952,
+   "title": "Korimefa Multi-Purpose Helmets Recalled Due to Risk of Head Injury; Violation of Federal Regulations for Bicycle Helmets; Imported by Yangxi and Sold Exclusively on Amazon.com",
+   "query_key": "9952_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/1-korimefa.jpg",
+   "query_caption": "Recalled Korimefa Multi-Purpose Helmet"
+  },
+  {
+   "recall_id": 10407,
+   "title": "Youbeien Crib Mobiles Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates the Mandatory Toy Standard for Batteries; Sold on Amazon by GKKBSJ",
+   "query_key": "10407_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/youbeien-1.jpg",
+   "query_caption": "Recalled Youbeien Crib Mobile in pink"
+  },
+  {
+   "recall_id": 9826,
+   "title": "Steamist Recalls Wall-Mounted Tilt-Up Bath & Shower Seats Due to Fall and Laceration Hazards",
+   "query_key": "9826_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/image3_40.png",
+   "query_caption": "Recalled Tilt-Up Bath & Shower Seat with brushed nickel finish"
+  },
+  {
+   "recall_id": 10885,
+   "title": "Galanz Americas Recalls Retro Refrigerators Due to Risk of Serious Injury or Death from Fire and Burn Hazards; One Death Reported",
+   "query_key": "10885_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture10_11.jpg",
+   "query_caption": "Recalled Galanz Retro Refrigerator – Model BCD-215V-62H"
+  },
+  {
+   "recall_id": 10979,
+   "title": "Sauna360 Expands Recall of Tylö Halmstad and Kiruna Hybrid Saunas Due to Fall Hazard; New Remedy Provided",
+   "query_key": "10979_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/RecalledSaunaModelTylöHalmstad2.png",
+   "query_caption": "Recalled Sauna Model Tylö Halmstad 2"
+  },
+  {
+   "recall_id": 10711,
+   "title": "Pressure Washers Recalled Due to Serious Risk of Injury or Death from Shock and Electrocution Hazards; Imported by BAYOTAK USA",
+   "query_key": "10711_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/BAYOTAK-1.png",
+   "query_caption": "Recalled BAYOTAK Electric Pressure Washer"
+  },
+  {
+   "recall_id": 11057,
+   "title": "Kakgold Recalls 4WD Remote-Controlled Car Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "query_key": "11057_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Kakgold1.jpg",
+   "query_caption": "Recalled Kakgold 4WD Stunt Vehicle Toy – packaging front"
+  },
+  {
+   "recall_id": 10705,
+   "title": "ShymeryDirect LED Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries",
+   "query_key": "10705_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture1.gif",
+   "query_caption": "Recalled ShymeryDirect LED Lights"
+  },
+  {
+   "recall_id": 10230,
+   "title": "Sakar Recalls Vivitar Blender Bottles Due to Laceration Hazard; Sold Exclusively at Target",
+   "query_key": "10230_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/vivitar-1.png",
+   "query_caption": "Recalled Vivitar Blender Bottle"
+  },
+  {
+   "recall_id": 10085,
+   "title": "Quad Lock MAG Battery Pack Recalled Due to Fire Hazard; Imported by Quad Lock",
+   "query_key": "10085_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/MAG-1.png",
+   "query_caption": "Recalled Quad Lock MAG Battery Pack (front)"
+  },
+  {
+   "recall_id": 10337,
+   "title": "Creekliybear Play Yard Mattresses Recalled Due to Risk of Serious Injury or Death from Entrapment Hazard; Violates Mandatory Standard for Crib Mattresses; Sold on Amazon by Kbabyea",
+   "query_key": "10337_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Creekliybear-1.png",
+   "query_caption": "Recalled Creekliybear \"Pack and Play\" Aftermarket Play Yard Mattress"
+  },
+  {
+   "recall_id": 10141,
+   "title": "AliExpress Recalls Multi Styler Hair Dryers Due to Electrocution or Shock Hazards; Sold on AliExpress.com",
+   "query_key": "10141_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/multi-styler-1.png",
+   "query_caption": "Recalled 6-in-1 Multi Styler Hair Dryer"
+  },
+  {
+   "recall_id": 10276,
+   "title": "Child Safety Gates Recalled Due to Risk of Serious Injury or Death from Entrapment and Fall Hazards; Violations of Federal Regulation for Gates and Enclosures; Imported by Yiwu Baili Import and Export; Sold on Amazon.com",
+   "query_key": "10276_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/BabyGate-1.png",
+   "query_caption": "Recalled Walk-Through Gate; Sold on Amazon.com as \"57.87-62.59\" Baby Gate\""
+  },
+  {
+   "recall_id": 10285,
+   "title": "Playworld Systems Recalls Unity Teeter Tunnels with Lexan Tops Due to Risk of Serious Injury and Crush Hazard",
+   "query_key": "10285_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Unity-Teeter-1.png",
+   "query_caption": "Recalled Unity Teeter Tunnel with Lexan Top (first model)"
+  },
+  {
+   "recall_id": 10872,
+   "title": "Target Recalls Cat & Jack Children's Sandals Due to Risk of Serious Injury or Death from Choking Hazard",
+   "query_key": "10872_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/catjacksand-1.png",
+   "query_caption": "Recalled Cat & Jack Toddler Sandal"
+  },
+  {
+   "recall_id": 10313,
+   "title": "YaFiti White Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violations of Federal Standard for Clothing Storage Units; Sold on Amazon",
+   "query_key": "10313_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/YaFiti-1.jpg",
+   "query_caption": "Recalled YaFiti 12-Drawer White Dresser (front view)"
+  },
+  {
+   "recall_id": 10794,
+   "title": "Missry Associates Recalls Misco Sports Light-Up Racket Sets Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+   "query_key": "10794_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture9_15.png",
+   "query_caption": "Recalled Misco Sports Light-Up Racket Set"
+  },
+  {
+   "recall_id": 10494,
+   "title": "Magnet Fidget Spinner Sets Recalled Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Toys; Sold on Amazon by Anzmtosn",
+   "query_key": "10494_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/fidspin-1.png",
+   "query_caption": "Recalled Anzmtosn Magnet Fidget Spinner Set"
+  },
+  {
+   "recall_id": 10655,
+   "title": "Cubimana Island Storm 3 In 1 Building Sets Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Toys; Sold on Amazon by RBS Toys",
+   "query_key": "10655_1",
+   "query_url": "https://www.cpsc.gov/s3fs-public/cubimana-2.jpg",
+   "query_caption": "Recalled Cubimana Pirate Ship Building Set box (back)"
+  },
+  {
+   "recall_id": 9919,
+   "title": "Red Land Cotton Recalls Quilts and Shams Due to Laceration Hazard",
+   "query_key": "9919_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/bankhead-basic.png",
+   "query_caption": "Recalled \"Bankhead Basic Classic Quilt\" white"
+  },
+  {
+   "recall_id": 10765,
+   "title": "EVLWZL and Gunugu Mattresses Recalled Due to Risk of Serious Injury or Death from Fire Hazard; Violates Mandatory Standard for Mattress Flammability",
+   "query_key": "10765_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/evlwzl-1.png",
+   "query_caption": "Recalled EVLWZL Mattress"
+  },
+  {
+   "recall_id": 10264,
+   "title": "Yamaha Corporation of America Recalls Power Adaptors for Digital Pianos and Music Workstations Due to Burn and Fire Hazards",
+   "query_key": "10264_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/yamaha-1.jpg",
+   "query_caption": "Recalled Yamaha PA-300C AC Adaptor"
+  },
+  {
+   "recall_id": 9938,
+   "title": "Children's Dressers Sold Exclusively at Rooms To Go Recalled Due to Tip-Over and Entrapment Hazards; Violation of Federal Regulation for Clothing Storage Units; Imported by LFN Limited",
+   "query_key": "9938_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/dresser-white.jpg",
+   "query_caption": "Recalled Mill Valley Jr. six-drawer youth dresser (White)"
+  },
+  {
+   "recall_id": 10551,
+   "title": "RH Recalls Natural Antler Chandeliers Due to Impact Hazard",
+   "query_key": "10551_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/RHAntler-1.png",
+   "query_caption": "Recalled RH 48\" Natural Antler Chandelier"
+  },
+  {
+   "recall_id": 10526,
+   "title": "Pacific Cycle Recalls Schwinn Ovation Bicycle Child Carriers Due to Fall Hazard",
+   "query_key": "10526_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/schwinn-1.png",
+   "query_caption": "Recalled Schwinn Ovation Bicycle Child Carrier, Model SW80356"
+  },
+  {
+   "recall_id": 10202,
+   "title": "Gerolsteiner Sparkling Water Bottles Recalled Due to Laceration Hazard; Manufactured by Gerolsteiner",
+   "query_key": "10202_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/gerol-1.png",
+   "query_caption": "Recalled Gerolsteiner Sparkling Water (750ml)"
+  },
+  {
+   "recall_id": 11046,
+   "title": "Gourmia Recalls 9-Slice Digital Air Fryer Ovens Due to Burn Hazard",
+   "query_key": "11046_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Gourmia1.png",
+   "query_caption": "Recalled Gourmia Air Fryer Oven"
+  },
+  {
+   "recall_id": 10416,
+   "title": "In Motion Design Recalls Evermore Surprise Eggs Due to Risk of Serious Injury; Violates Federal Lead Content Ban",
+   "query_key": "10416_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/egg-1.jpg",
+   "query_caption": "Recalled Evermore Surprise Egg – Yellow Wrap"
+  },
+  {
+   "recall_id": 10004,
+   "title": "TonGass Pool Drain Covers Recalled Due to Violation of the Virginia Graeme Baker Pool and Spa Safety Act and Entrapment Hazard; Sold Exclusively on Amazon.com by TonGass",
+   "query_key": "10004_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/TonGass1.png",
+   "query_caption": "Recalled TonGass pool drain cover (top view)"
+  },
+  {
+   "recall_id": 10958,
+   "title": "Diamond Wipes International Recalls MD Wipe Outz Numbing Tattoo Wipes Due to Risk of Serious Injury or Death from Child Poisoning; Violate Mandatory Standard for Child-Resistant Packaging",
+   "query_key": "10958_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/numn.jpg",
+   "query_caption": "Recalled MD Wipe Outz Numbing Tattoo Wipe (front)"
+  },
+  {
+   "recall_id": 10663,
+   "title": "Specialized Bicycle Components Recalls Specialized Turbo Como SL Electric Bicycles Due to Risk of Serious Injury or Death from Fall Hazard",
+   "query_key": "10663_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/comoebike-1.png",
+   "query_caption": "Como SL e-bike with recalled fork steerer tube - Model 4.0 in Raspberry"
+  },
+  {
+   "recall_id": 10741,
+   "title": "Thermos Recalls 8.2 Million Stainless King Food Jars and Bottles Due to Serious Impact Injury and Laceration Hazards",
+   "query_key": "10741_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/thermos-1.png",
+   "query_caption": "Recalled Thermos 16-oz Stainless King Food Jar (SK3000), 40-oz Sportsman Food & Beverage Bottle (SK3010), and 24-oz Stainless King Food Jar (SK3020)"
+  },
+  {
+   "recall_id": 10756,
+   "title": "EEMB USA Recalls Battery Pouches Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Coin Batteries",
+   "query_key": "10756_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/eemb-1.jpg",
+   "query_caption": "Recalled CR2025 Lithium Battery – As appears in pouch"
+  },
+  {
+   "recall_id": 10579,
+   "title": "AiTuiTui Pull String Teething Toys Recalled Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Standard for Toys; Sold on Amazon by Vanfun",
+   "query_key": "10579_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/teethertoy-1.jpg",
+   "query_caption": "Recalled Teether Toy – Red"
+  },
+  {
+   "recall_id": 10225,
+   "title": "Polaris Industries Recalls RZR Pro R and Pro R 4 Recreational Off-Road Vehicles (ROVs) Due to Injury Hazard",
+   "query_key": "10225_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Polaris-RZR-1.png",
+   "query_caption": "Recalled Polaris Model Year 2022 RZR Pro R"
+  },
+  {
+   "recall_id": 9846,
+   "title": "Electrolux Group Recalls Frigidaire Side by Side Refrigerators with Slim Ice Buckets Due to Choking and Laceration Hazards",
+   "query_key": "9846_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Frigidaire-1.png",
+   "query_caption": "Recalled Production Year 2015-2019 Frigidaire Branded Side by Side Refrigerators with Slim Ice Buckets"
+  },
+  {
+   "recall_id": 10922,
+   "title": "GigaCloud Technology USA Recalls Merax Murphy Beds Due to Risk of Serious Injury or Death from Impact and Crush Hazards",
+   "query_key": "10922_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/merax-1.jpg",
+   "query_caption": "Recalled Merax Full-Size Murphy Bed - Model Number GX000392AAK (SKU Codes: WF530245, WF530246, WF530247, WF530248)"
+  },
+  {
+   "recall_id": 10750,
+   "title": "Acer America Corporation Recalls Two-Wheeled Folding Electric Due to Risk of Injury from Fall Hazard",
+   "query_key": "10750_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/acerscoot-1.jpg",
+   "query_caption": "Recalled AES015 Folding Electric Scooter"
+  },
+  {
+   "recall_id": 10302,
+   "title": "Apollo America Recalls Combination Smoke and Carbon Monoxide (CO) Detectors Due to Failure to Alert Consumers to a Fire or Carbon Monoxide Leak; Risk of Serious Injury or Death; Sold Exclusively by Vivint",
+   "query_key": "10302_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Apollo-2.png",
+   "query_caption": "Recalled Apollo America Smoke and Carbon Monoxide Detector"
+  },
+  {
+   "recall_id": 10295,
+   "title": "ZHORANGE Portable Bassinets Recalled Due to Risk of Serious Injury or Death from Fall Hazard; Violation of Federal Standard for Infant Sleep Products; Sold on Amazon.com by DFD Trading",
+   "query_key": "10295_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/ZHORANGE-1.png",
+   "query_caption": "Recalled ZHORANGE Baby portable bassinet"
+  },
+  {
+   "recall_id": 10420,
+   "title": "Dissolved Oxygen Test Kits Recalled Due to Risk of Serious Injury or Death from Poisoning to Young Children; Violates Mandatory Standard for Child-Resistant Packaging; Sold on Amazon by Almpal",
+   "query_key": "10420_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/almpal-1.png",
+   "query_caption": "Recalled Almpal Dissolved Oxygen Test Kit - Closed"
+  },
+  {
+   "recall_id": 10370,
+   "title": "Baby Loren Recalls Morning Children's Loungewear Due to Serious Risk of Injury or Death from Burns; Violation of Federal Flammability Standards for Children's Sleepwear",
+   "query_key": "10370_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Loren-1.png",
+   "query_caption": "Recalled Baby Loren Children's Joy Loungewear"
+  },
+  {
+   "recall_id": 9939,
+   "title": "Polaris Recalls Prostar S4 Titan Adventure Snowmobiles Due to Fire Hazard",
+   "query_key": "9939_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/polaris-prostar.png",
+   "query_caption": "Recalled Polaris Model Year 2024 Prostar S4 Titan Adventure 155 ES Snowmobile"
+  },
+  {
+   "recall_id": 10339,
+   "title": "Giant Bicycle Recalls Momentum Vida E+ E-Bikes Due to Crash Hazard",
+   "query_key": "10339_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Momentum-1.png",
+   "query_caption": "Recalled Momentum Vida E+ E-Bike (metallic green)"
+  },
+  {
+   "recall_id": 11039,
+   "title": "Fashion Brand Apparel Recalls QZH.DUAO Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standards for Children’s Sleepwear",
+   "query_key": "11039_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/QZHDUAO1.png",
+   "query_caption": "Recalled QZH.DUAO Children's Pajama Sets - Pink Bow"
+  },
+  {
+   "recall_id": 10587,
+   "title": "Viofairy Hair Growth Serum Bottles Recalled Due to Risk of Serious Injury or Death from Child Poisoning; Violates Mandatory Standard for Child-Resistant Packaging; Sold on Amazon by FDA",
+   "query_key": "10587_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/viofairy-1.png",
+   "query_caption": "Recalled VIOFAIRY Hair Growth Serum bottle and packaging"
+  },
+  {
+   "recall_id": 10548,
+   "title": "Vasicar 18-Drawer Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment; Violates Mandatory Standard for Clothing Storage Units",
+   "query_key": "10548_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/vasicar-1.jpg",
+   "query_caption": "Recalled Vasicar 18-Drawer Dresser in black"
+  },
+  {
+   "recall_id": 10473,
+   "title": "Umeyda Nightgowns Recalled Due to Risk of Serious Injury or Death from Burns; Violate Mandatory Standards for Children's Sleepwear; Sold on Amazon by Umeyda Company",
+   "query_key": "10473_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture1_147.png",
+   "query_caption": "Recalled Umeyda Shortsleeve Nightgown – Baby Pink Stripe"
+  },
+  {
+   "recall_id": 10945,
+   "title": "GIHNJSI Squeezy Dumplings Toys Recalled Due to Serious Ingestion, Choking and Obstruction Hazards; Sold on Amazon by Chenyuanhui",
+   "query_key": "10945_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture28_3.png",
+   "query_caption": "Recalled GIHNJSI Squeezy Dumpling and plastic container"
+  },
+  {
+   "recall_id": 9973,
+   "title": "Magnetic Chess Games Recalled Due to Ingestion Hazard; Violation of Federal Regulations for Toy Magnets; Sold Exclusively on Temu.com through Outad Good Life",
+   "query_key": "9973_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/0BattleChess.png",
+   "query_caption": "Recalled 1 Set Puzzle Magnetic Battle Chess with 20 Magnetic Pieces"
+  },
+  {
+   "recall_id": 10374,
+   "title": "Fieldsheer Apparel Technologies Recalls Heated Socks Due to Injury Hazard",
+   "query_key": "10374_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Fieldsheer-1.png",
+   "query_caption": "Recalled Fieldsheer Apparel Technologies Heated Socks – Model MWMS05 – Merino in black/gray"
+  },
+  {
+   "recall_id": 10483,
+   "title": "Great Lakes Wholesale International Recalls Select Battery Packs Due to Battery Ingestion; Violates Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+   "query_key": "10483_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Lit-Coin-1.png",
+   "query_caption": "Recalled CR2032 Lithium Coin Batteries, Item 00263"
+  },
+  {
+   "recall_id": 10868,
+   "title": "Madewell Recalls Women's Sweaters Due to Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Clothing Textiles",
+   "query_key": "10868_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/madewellsweat-1.png",
+   "query_caption": "Recalled Madewell Sweater – without buttons"
+  },
+  {
+   "recall_id": 10799,
+   "title": "Tiny Land Children's Play Tents Recalled Due to Risk of Injury from Irritation to Skin and Eyes",
+   "query_key": "10799_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/tinyland-1.jpg",
+   "query_caption": "Recalled Tiny Land Play Tent"
+  },
+  {
+   "recall_id": 10944,
+   "title": "Branch Recalls Ergonomic Chairs Due to Fall Hazard",
+   "query_key": "10944_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture19_7.png",
+   "query_caption": "Recalled Ergonomic Chair Black / Black Standard – SKU 11-01-00-50-V5"
+  },
+  {
+   "recall_id": 10604,
+   "title": "Clark Associates Recalls Lancaster Table & Seating Powder-Coated Aluminum Outdoor Restaurant Chairs and Barstools Due to Fall Hazard",
+   "query_key": "10604_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture1_49.jpg",
+   "query_caption": "Recalled arm chair - gray"
+  },
+  {
+   "recall_id": 10957,
+   "title": "Walmart Reannounces Recall of Mainstays Nine-Drawer Fabric Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Walmart Distributed Recalled Dressers Post-Recall; Sold to Consumers Through Liquidators",
+   "query_key": "10957_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/wmms-1.jpg",
+   "query_caption": "Recalled Mainstays 9-Drawer Fabric Dresser"
+  },
+  {
+   "recall_id": 11037,
+   "title": "PILLANI Recalls Nursing Pillows Due to Risk of Serious Injury or Death from Suffocation; Violate Mandatory Standards for Nursing Pillows",
+   "query_key": "11037_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/PILLANI1.png",
+   "query_caption": "Recalled PILLANI Nursing Pillow – sold in varying prints and colors"
+  },
+  {
+   "recall_id": 10338,
+   "title": "WLIVE Fabric Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violations of Federal Standard for Clothing Storage Units; Sold on Amazon by WLIVE",
+   "query_key": "10338_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/WLIVE-1.jpg",
+   "query_caption": "Recalled WLIVE Fabric 15-Drawer Dresser in Rustic Brown"
+  },
+  {
+   "recall_id": 10509,
+   "title": "Casaottima 13-Drawer Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violates Mandatory Standard for Clothing Storage Units; Sold on Amazon by Casaottima",
+   "query_key": "10509_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Picture11_6.jpg",
+   "query_caption": "Recalled Casaottima 13-Drawer Dresser (front view)"
+  },
+  {
+   "recall_id": 10151,
+   "title": "Jazwares Recalls America's Got Talent Microphones with Lithium-Ion Batteries Due to Fire Hazard",
+   "query_key": "10151_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/AGT-1.png",
+   "query_caption": "Recalled America's Got Talent microphone"
+  },
+  {
+   "recall_id": 10917,
+   "title": "TooyBing Wooden Bead Stacking Toys Recalled Due to Risk of Serious Injury or Death from Choking; Violate Small Parts Ban",
+   "query_key": "10917_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/tooybing01.png",
+   "query_caption": "Recalled TooyBing Wooden Bead Stacking Toy"
+  },
+  {
+   "recall_id": 11066,
+   "title": "Hultafors Group North America Recalls Lighted Portfolios, Angle Locators, Calipers and Calculators Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+   "query_key": "11066_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/Hultafors1.png",
+   "query_caption": "Recalled CLC Lighted Portfolio, Model L217"
+  },
+  {
+   "recall_id": 10560,
+   "title": "Yixing Trading Recalls KEAWIS Crib Mattresses Due to Risk of Serious Injury or Death from Entrapment and Suffocation; Violates Mandatory Standard for Crib Mattresses",
+   "query_key": "10560_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/keawis-1.png",
+   "query_caption": "Recalled KEAWIS Crib Mattress"
+  },
+  {
+   "recall_id": 10445,
+   "title": "Sauna360 Recalls Tylö Halmstad and Kiruna Hybrid Saunas Due to Fall Hazard",
+   "query_key": "10445_0",
+   "query_url": "https://www.cpsc.gov/s3fs-public/sauna-1.png",
+   "query_caption": "Recalled Sauna Model Tylö Halmstad 2"
+  }
+ ]
+}
