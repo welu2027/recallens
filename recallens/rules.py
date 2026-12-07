@@ -54,24 +54,42 @@ def extract(recall: dict) -> dict:
     return data
 
 
-def build(recalls: list[dict], out_path: str | Path, limit: int | None = None) -> list[dict]:
-    """Extract rules for each recall, reusing anything already in out_path (so reruns are cheap)."""
+def build(recalls: list[dict], out_path: str | Path, limit: int | None = None, workers: int = 1) -> list[dict]:
+    """Extract rules for each recall, reusing anything already in out_path (so reruns are cheap).
+
+    workers > 1 sends several notices to the model at once (8 turns a ~1 hour run into ~10 minutes).
+    """
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    from threading import Lock
+
     out_path = Path(out_path)
     book = {e["recall_id"]: e for e in (json.loads(out_path.read_text()) if out_path.exists() else [])}
     todo = [r for r in recalls if r["recall_id"] not in book]
     if limit is not None:
         todo = todo[: max(0, limit - len(book))]
-    for i, r in enumerate(todo, 1):
-        try:
-            rules = extract(r)
-        except Exception as err:  # keep going; report at the end
-            print(f"  [{i}/{len(todo)}] {r['recall_id']} FAILED: {err}")
-            continue
-        book[r["recall_id"]] = {"recall_id": r["recall_id"], "title": r["title"], "date": r["date"], "rules": rules}
-        print(f"  [{i}/{len(todo)}] {r['title'][:70]} -> {rules['checkability']}")
-        if i % 10 == 0:
-            _write(book, out_path)
+    lock, done, failed = Lock(), 0, 0
+
+    def one(r):
+        return r, extract(r)
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        futures = [pool.submit(one, r) for r in todo]
+        for fut in as_completed(futures):
+            try:
+                r, rules = fut.result()
+            except Exception as err:  # keep going; report at the end
+                failed += 1
+                print(f"  FAILED: {err}")
+                continue
+            with lock:
+                book[r["recall_id"]] = {"recall_id": r["recall_id"], "title": r["title"], "date": r["date"], "rules": rules}
+                done += 1
+                print(f"  [{done}/{len(todo)}] {r['title'][:70]} -> {rules['checkability']}")
+                if done % 20 == 0:
+                    _write(book, out_path)
     _write(book, out_path)
+    if failed:
+        print(f"{failed} recalls failed; rerun the same command to retry just those.")
     return list(book.values())
 
 

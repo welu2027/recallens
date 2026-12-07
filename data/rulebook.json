@@ -1,0 +1,1929 @@
+[
+ {
+  "recall_id": 10992,
+  "title": "5Color Recalls Children’s Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "5Color",
+   "product_type": "children's bicycle helmet and pads set",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "YD-001",
+     "upcs": [],
+     "serial_rule": "Lot/Ref: YD-260320",
+     "date_rule": "Date 2026/03/20"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "lot/ref number",
+    "date"
+   ],
+   "label_location": "On a label on the inside of the helmet (also on the product packaging)",
+   "checkability": "label",
+   "checkability_reason": "Model No. YD-001, Lot/Ref YD-260320 and Date 2026/03/20 are printed on a label inside the helmet, so someone holding the helmet can check it.",
+   "hazard": "The helmets violate the mandatory bicycle helmet standard and can fail to protect in a crash, risking serious injury or death from head injury.",
+   "what_to_do": "Stop using the helmet immediately and contact 5Color for a full refund. Destroy the helmet by cutting the straps, email a photo of it to FiveColorCS@163.com, then dispose of it; the pads may be kept."
+  }
+ },
+ {
+  "recall_id": 10999,
+  "title": "ABC Trading Recalls Light-Up Children’s Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "ABC Trading",
+   "product_type": "light-up children's toys (glasses, headbands, ties)",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "6502",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HD-10",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "L-508",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The identifiers (6502 for ties, HD-10 for headbands, L-508 for glasses) are printed on a white label on the large clear plastic bag the toys came in, not on the toys themselves, so the packaging is needed to tell.",
+   "hazard": "Children can easily access the button cell battery compartments, and swallowed batteries can cause serious internal chemical burns and death.",
+   "what_to_do": "Stop using the toys immediately and keep them away from children. Contact ABC Trading (323-581-3688 or recallabc@gmail.com) for a refund, which requires emailing a photo of the product being thrown away."
+  }
+ },
+ {
+  "recall_id": 10996,
+  "title": "Hyperfuels Recalls Methanol and Ethanol Fuel Containers Due to Risk of Serious Injury or Death from Child Poisoning and Flame Jetting; Violates Multiple Federal Safety Standards",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "Hyperfuels",
+   "product_type": "methanol and ethanol fuel containers",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All Hyperfuels methanol and ethanol containers are recalled, and the notice describes their distinctive labels (Hyperfuels logo, 'Methanol' / 'E98', '1 US Quart'), so no model or serial codes are needed.",
+   "hazard": "The containers lack required flame mitigation devices (flame jetting hazard), the methanol container is not child-resistant (poisoning risk), and labeling violates federal requirements.",
+   "what_to_do": "Stop using the containers immediately and contact Hyperfuels for a full refund or replacement. Write 'RECALLED' on the container in permanent marker, email a photo to sales@hyperfuels.com, and dispose of it according to local hazardous waste rules."
+  }
+ },
+ {
+  "recall_id": 10995,
+  "title": "INMO International Technology Limited Recalls INMO Air3 Smart Glasses Due to Risk of Serious Injury or Death from Burn Hazard",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "INMO",
+   "product_type": "smart glasses",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "AIR3",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "brand name"
+   ],
+   "label_location": "Label on the right temple (inner side of the right leg) of the glasses",
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the single INMO AIR3 model are recalled, and the black glasses carry an identifying 'AIR3' and 'INMO' label on the right temple, so no serial or date code is needed.",
+   "hazard": "The left temple can overheat during extended use, posing a risk of serious injury or death from burns.",
+   "what_to_do": "Stop using the glasses immediately and contact INMO at 888-212-9620 or inmoxr.com/pages/recall for a free repair, which updates the system to version V3.16 online."
+  }
+ },
+ {
+  "recall_id": 11001,
+  "title": "Love To Dream Recalls Portable Sleep Machines Due to Risk of Injury from Fire and Burn Hazards",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "Love To Dream",
+   "product_type": "portable sleep machine",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "LTD-SM23",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date code 7W15TN only"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "date code"
+   ],
+   "label_location": "On the side of the sleep machine (also on the back of the box)",
+   "checkability": "label",
+   "checkability_reason": "The model number LTD-SM23 and date code 7W15TN are printed on the side of the unit, so someone holding it can check without a website lookup or packaging.",
+   "hazard": "The lithium-ion battery can overheat if the charger is not compatible with the unit, risking fire and burn injuries.",
+   "what_to_do": "Stop using the sleep machine immediately if its model number is LTD-SM23 and date code is 7W15TN, and register at https://lovetodream.com/recall for a full refund. Do not put the device in the trash or regular recycling; dispose of it as lithium-ion waste, for example via a household hazardous waste center."
+  }
+ },
+ {
+  "recall_id": 11000,
+  "title": "NEWDERY Power Banks Recalled Due to Fire and Burn Hazards; Risk of Serious Injury; Sold on Amazon",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "NEWDERY",
+   "product_type": "power bank",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "ZHX-PB22",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name \"NEWDERY\" (engraved on front)",
+    "model number"
+   ],
+   "label_location": "Brand name engraved on the front; model number \"ZHX-PB22\" printed on the back",
+   "checkability": "label",
+   "checkability_reason": "All power banks with model number ZHX-PB22 printed on the back are recalled, so someone holding the product can check the model number without a serial number, date code, packaging or receipt.",
+   "hazard": "The lithium-ion battery can explode or ignite, posing fire and burn hazards.",
+   "what_to_do": "Stop using the power bank immediately and contact NEWDERY for refund instructions. Do not put it in the trash, curbside recycling or store battery drop-off boxes; contact your household hazardous waste center about disposal."
+  }
+ },
+ {
+  "recall_id": 10993,
+  "title": "Style Homeware Recalls Emerspring Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "Emerspring",
+   "product_type": "mattress",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufacture date 6/2025 (Prototype ID: EMERS-12)"
+    }
+   ],
+   "identifiers_on_product": [
+    "Prototype ID",
+    "manufacture date"
+   ],
+   "label_location": "Sewn-in white label located on one side of the mattress",
+   "checkability": "label",
+   "checkability_reason": "The Prototype ID \"EMERS-12\" and manufacture date \"6/2025\" are printed on a sewn-in label on the mattress, so a person with the mattress can check it.",
+   "hazard": "The mattresses violate the mandatory flammability standard, posing a risk of serious injury or death from fire.",
+   "what_to_do": "Stop using the mattress immediately and email Style Homeware at EmerspringMattressRecall@outlook.com to get a free fitted cover that brings it into compliance."
+  }
+ },
+ {
+  "recall_id": 10997,
+  "title": "The Blue Cactus Company Reclining Chair Battery Packs Recalled Due to Fire and Burn Hazards; Sold on Amazon",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "The Blue Cactus Company",
+   "product_type": "reclining chair battery pack",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "RWX-RBP02",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number"
+   ],
+   "label_location": "rear of the product",
+   "checkability": "label",
+   "checkability_reason": "The model number RWX-RBP02 is printed on the rear of the battery pack, and all units with that model are affected, so a person holding the product can check it.",
+   "hazard": "The lithium-ion battery can overheat, posing fire and burn hazards.",
+   "what_to_do": "Stop using the battery pack immediately and contact The Blue Cactus Company at recall@thebluecactuscompany.com or via its website for a replacement. Do not put the battery in the trash or regular recycling; contact your household hazardous waste center about disposal."
+  }
+ },
+ {
+  "recall_id": 10994,
+  "title": "Xinan Home Recalls WinxMatrs Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "WinxMatrs",
+   "product_type": "mattress",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold on Amazon.com from August 2025 through November 2025; no manufacture date codes given"
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name",
+    "size"
+   ],
+   "label_location": "Sewn-in label on the side of the mattress",
+   "checkability": "by_appearance",
+   "checkability_reason": "All units are black, 10-inch-thick twin WinxMatrs mattresses, identifiable by the brand and size on the sewn-in label, with no model, serial or date codes needed.",
+   "hazard": "The mattresses violate the mandatory flammability standard, posing a risk of serious injury or death from fire.",
+   "what_to_do": "Stop using the mattress immediately and contact Xinan Home at WinxMatrsMattressRecall@outlook.com for a full refund. Write \"RECALLED\" in permanent marker on the top surface and on the label, then email photos of the marked mattress and label showing Xinan Home."
+  }
+ },
+ {
+  "recall_id": 10998,
+  "title": "Yuyitop Recalls Aitjunz 8-Drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "Aitjunz",
+   "product_type": "8-drawer dresser",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The SKUs (LDQMFJ8D-BR, -CM, -WH, -BK, -NA) are said to be printed only on the product packaging, not on the dresser itself, and no model number, serial number or date code is listed for the product.",
+   "hazard": "The dressers are unstable if not anchored to the wall, creating tip-over and entrapment hazards that can seriously injure or kill children, and they violate the mandatory clothing storage unit standard.",
+   "what_to_do": "Stop using the dressers unless they are anchored to the wall, and keep them where children cannot reach them. Contact Aitjunz at recall.aitjunz@outlook.com or 986-305-9671 for a free retrofit kit with counterweight blocks."
+  }
+ },
+ {
+  "recall_id": 10991,
+  "title": "ZCK01 Recalls Kesyup Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+  "date": "2026-09-24",
+  "rules": {
+   "brand": "Kesyup",
+   "product_type": "mattress",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold on Amazon.com from December 2024 through April 2026; no manufacture date codes given"
+    }
+   ],
+   "identifiers_on_product": [
+    "Prototype ID: PU-US"
+   ],
+   "label_location": "Sewn-in white label on one side of the mattress",
+   "checkability": "label",
+   "checkability_reason": "The notice describes a Kesyup mattress, 12 inches thick, with a white top and blue sides, and a sewn-in label reading 'Prototype ID: PU-US', so someone with the mattress can check it without packaging or a receipt.",
+   "hazard": "The mattresses violate the mandatory flammability standard, posing a risk of serious injury or death from fire.",
+   "what_to_do": "Stop using the mattress immediately and contact ZCK01 at keysup123@163.com for a full refund. Write 'Recalled', your name and the date on the mattress top with permanent marker, email a photo of it to that address, then dispose of it per local rules."
+  }
+ },
+ {
+  "recall_id": 10986,
+  "title": "Char-Broil Recalls Bistro Pro Electric Grills Due to Risk of Electric Shock",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Char-Broil",
+   "product_type": "electric grill",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "25302145",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302146",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302147",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302148",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302149",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302150",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302151",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302159",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    },
+    {
+     "model": "25302163",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes 2510 (Oct-2025), 2511 (Nov-2025) and 2512 (Dec-2025) only"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number",
+    "date code (YYMM)"
+   ],
+   "label_location": "Product label on the bottom shelf of full-size grills and on the side bar of tabletop models",
+   "checkability": "label",
+   "checkability_reason": "The label on the grill shows the model number and a YYMM date code, which can be compared with the listed models and the 2510–2512 date codes.",
+   "hazard": "The heating element's grounding wire can disconnect and lose fault protection, posing an electric shock hazard.",
+   "what_to_do": "Stop using the grill immediately and check the label for a listed model number and a date code of 2510, 2511 or 2512. If it matches, register at www.charbroil.com/BistroProFix or call Char-Broil at 866-671-7988 for a free repair kit."
+  }
+ },
+ {
+  "recall_id": 10974,
+  "title": "Colerinsec Recalls Jerify Magnetic Stick Figure Toy Sets Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Jerify",
+   "product_type": "magnetic stick figure toy set",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable Jerify 30-piece magnetic humanoid toy set are recalled, and the toys themselves have no labeling, so they are identified by their appearance (human-shaped figures in ten colors, about 2.7 inches tall) and the brown box sticker reading 'Jerify' and 'X003ADA3TD'.",
+   "hazard": "The toys can release loose high-powered magnets that, if swallowed, can attract each other and cause serious internal injuries or death.",
+   "what_to_do": "Take the toys away from children immediately and stop using them. Email Colerinsec at coushdwugintwer@163.com for a full refund; you will be asked to throw the toys away and send a photo of the disposed toys."
+  }
+ },
+ {
+  "recall_id": 10982,
+  "title": "Esjay US Recalls Toddler Busy Board Montessori Toys Due to Risk of Serious Injury or Death from Choking; Violates Small Parts Ban",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Esjay",
+   "product_type": "toddler busy board",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Esjay busy board are recalled and the notice describes a recognizable product (blue felt, dinosaur front, alphabet squares on back, page with red knobs), with no codes needed.",
+   "hazard": "The red knobs can detach, posing a deadly choking hazard to children under three, and the product violates the small parts ban.",
+   "what_to_do": "Take the busy board away from children and stop using it immediately. Contact Esjay at 888-206-9309 or esjay-service@outlook.com: unzip the red-knob page, write \"RECALLED\" on both sides, throw it away, and email a photo to get a replacement page."
+  }
+ },
+ {
+  "recall_id": 10985,
+  "title": "Friedrich Air Conditioning Recalls KÜHL Window Air Conditioners Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Friedrich",
+   "product_type": "window air conditioner",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "KCVQ08B10A",
+     "upcs": [],
+     "serial_rule": "Only some serial numbers have motors included in the recall; check the serial number on the recall web page or by calling Friedrich",
+     "date_rule": null
+    },
+    {
+     "model": "KHVQ10B11A",
+     "upcs": [],
+     "serial_rule": "Only some serial numbers have motors included in the recall; check the serial number on the recall web page or by calling Friedrich",
+     "date_rule": null
+    },
+    {
+     "model": "KCVS08B10A",
+     "upcs": [],
+     "serial_rule": "Only some serial numbers have motors included in the recall; check the serial number on the recall web page or by calling Friedrich",
+     "date_rule": null
+    },
+    {
+     "model": "KCVS12B10A",
+     "upcs": [],
+     "serial_rule": "Only some serial numbers have motors included in the recall; check the serial number on the recall web page or by calling Friedrich",
+     "date_rule": null
+    },
+    {
+     "model": "KCVS12B30A",
+     "upcs": [],
+     "serial_rule": "Only some serial numbers have motors included in the recall; check the serial number on the recall web page or by calling Friedrich",
+     "date_rule": null
+    },
+    {
+     "model": "KCVS16B30A",
+     "upcs": [],
+     "serial_rule": "Only some serial numbers have motors included in the recall; check the serial number on the recall web page or by calling Friedrich",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number"
+   ],
+   "label_location": "Inside the air conditioner",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The model and serial number are printed inside the unit, but only some serial numbers are covered, so the owner must check the serial number on Friedrich's recall page or by phone.",
+   "hazard": "The control board inside the motor can fail, posing a risk of serious injury or death from fire and burns.",
+   "what_to_do": "Stop using the air conditioner immediately and find the serial number inside the unit. Check it at www.friedrich.com/product-recall or call 800-541-6645; if it is covered, Friedrich will provide a refund or free replacement."
+  }
+ },
+ {
+  "recall_id": 10987,
+  "title": "Hayward Industries Recalls Universal Pool Heaters Due to Risk of Serious Injury or Death from Carbon Monoxide Poisoning Hazard.",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Hayward",
+   "product_type": "pool heater",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "HDFS400",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "name plate with the word \"Hayward\""
+   ],
+   "label_location": "Name plate below the vent; the model number \"HDFS400\" is at the top of the name plate",
+   "checkability": "label",
+   "checkability_reason": "All units of model HDFS400 are affected, and the model number is printed on the name plate below the vent, so someone with the heater can check it.",
+   "hazard": "During operation the heaters can produce high levels of carbon monoxide, risking serious injury or death from CO poisoning.",
+   "what_to_do": "Stop using the pool heater immediately. Contact Hayward Industries at 855-500-5288 or www.hayward.com/productrecall to schedule a free in-home inspection and repair."
+  }
+ },
+ {
+  "recall_id": 10975,
+  "title": "JKMAX Recalls Heated Blankets and Heating Pads Due to Fire and Burn Hazards",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "JKMAX",
+   "product_type": "heated blanket and heating pad",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "JKMAX-002",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "JKMAX-7284B",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "JKMAX-6284B",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "JKMAX-10090B",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "JKMAX-8490B",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number"
+   ],
+   "label_location": "On the back of the detachable remote (the model number is also on a white label on the packaging, along with the brand name)",
+   "checkability": "label",
+   "checkability_reason": "All JKMAX heating pads and heated blankets are recalled, and the model number printed on the back of the remote shows which model a person has.",
+   "hazard": "The internal wire heating elements can overheat, posing fire and burn hazards.",
+   "what_to_do": "Stop using the blankets and pads immediately. Contact JKMAX at 800-917-5732, JkmaxRecall@outlook.com or www.jkmaxrecall.com for a full refund."
+  }
+ },
+ {
+  "recall_id": 10983,
+  "title": "LANCHEZ Pressure Washers Recalled Due to Serious Risk of Injury or Death from Shock and Electrocution Hazards",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "LANCHEZ",
+   "product_type": "electric pressure washer",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "KLC-BULL135C",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "LANCHEZ brand name"
+   ],
+   "label_location": "Model number is on a label on top of the unit near the handle; \"LANCHEZ\" is printed on the front.",
+   "checkability": "label",
+   "checkability_reason": "The model number is printed on the unit's label, and the unit is only included if it lacks a GFCI or adequate-length power cord, which can be seen by looking at the product.",
+   "hazard": "The pressure washers lack an integral GFCI and an adequate-length power cord, which may encourage use of an extension cord and risk serious injury or death from shock and electrocution.",
+   "what_to_do": "Stop using the pressure washer immediately and contact LANCHEZ at service@lanchezpumps.com for a full refund. Unplug it, cut the power cord in half, and email a photo of the destroyed unit showing the model number. Then dispose of it."
+  }
+ },
+ {
+  "recall_id": 10976,
+  "title": "Melissa & Doug Recalls Fire Truck Activity Board Toys Due to Risk of Serious Injury from Choking Hazard; Sold Exclusively at Target",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Melissa & Doug",
+   "product_type": "fire truck activity board toy",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date wheels on the bottom of the toy (on the battery compartment) with one arrow pointing to 25 and the other to 4 or 5, or one arrow pointing to 26 and the other to 3. Packaging date codes OET 25100, OET 25150 or OET 26064."
+    }
+   ],
+   "identifiers_on_product": [
+    "date wheels showing year and month of manufacture",
+    "\"Melissa & Doug\" embossed on battery compartment box"
+   ],
+   "label_location": "On the bottom of the toy, on the battery compartment box/cover",
+   "checkability": "label",
+   "checkability_reason": "The date wheels embossed on the bottom of the toy show the year and month, so someone holding only the toy can compare them to the affected settings without needing the packaging.",
+   "hazard": "The fire hose port can come loose and detach, posing a choking hazard that could cause serious injury.",
+   "what_to_do": "Stop using the toy immediately and register at www.melissaanddoug.com/recall for a free replacement, a $30 refund, or a $40 store credit. You will need to remove the batteries, mark the toy \"RECALL\" with the code provided, cut off the black hose, and upload a photo before throwing it away."
+  }
+ },
+ {
+  "recall_id": 10981,
+  "title": "Regfear Recalls BedsPick Mattresses Due to Risk of Serious Injury or Death from Fire; Violate Mandatory Flammability Standard for Mattresses",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "BedsPick",
+   "product_type": "mattress",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "SME004",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "AMG005197_12_Q_GLT",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "prototype ID (AMGSW066 or AMGSW067)",
+    "model number"
+   ],
+   "label_location": "On a sewn-in white label on one side of the mattress",
+   "checkability": "label",
+   "checkability_reason": "The prototype ID and model number are printed on a sewn-in label on the mattress, so someone holding the product can check them against the notice.",
+   "hazard": "The mattresses violate the mandatory flammability standard and pose a risk of serious injury or death from fire.",
+   "what_to_do": "Stop using the mattress immediately and contact Regfear (800-614-1901 or BedsPickRecall@outlook.com) for a full refund. You will need to destroy the mattress, write \"Recalled\" on its top surface in permanent marker, email a photo of it to Regfear, and then dispose of it."
+  }
+ },
+ {
+  "recall_id": 10979,
+  "title": "Sauna360 Expands Recall of Tylö Halmstad and Kiruna Hybrid Saunas Due to Fall Hazard; New Remedy Provided",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Tylö",
+   "product_type": "sauna room",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "Tylö Halmstad 2",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "Tylö Halmstad 3",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "Tylö Halmstad 4",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "Tylö Kiruna Hybrid 2",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "Tylö Kiruna Hybrid 3",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "serial number"
+   ],
+   "label_location": "Halmstad 2, 3 and 4: serial number label beneath the upper bench on the left side, directly above the electrical contactor box. Kiruna Hybrid 2 and 3: serial number label on the right wall, beneath the right side of the upper bench.",
+   "checkability": "by_appearance",
+   "checkability_reason": "The notice names the recalled sauna models (Halmstad 2, 3, 4 and Kiruna Hybrid 2, 3) and gives no serial or date ranges, so the models themselves are what identify an affected unit. The model number is printed only in the manual, not on the product.",
+   "hazard": "The sauna bench can collapse, posing a fall hazard.",
+   "what_to_do": "Stop using the sauna immediately, even if you received the 2025 recall repair. Contact Sauna360 at 866-936-5962 or recall@sauna360.com for a free professional retrofit of the benches."
+  }
+ },
+ {
+  "recall_id": 10984,
+  "title": "Sauna360 Recalls Infrared Saunas, Hybrid Infrared Saunas and Infrared Kits Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Sauna360 (also Saunalogic, Infralogic, Carbonflex, Tylö)",
+   "product_type": "infrared sauna",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "Not specified; consumers are told to give Sauna360 the serial number so the company can determine whether the sauna is recalled",
+     "date_rule": "Sold May 2013 through July 2026; no manufacture date codes given"
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name (Saunalogic, Infralogic, Carbonflex or Tylö) on the control panel",
+    "brand badge on the front frame panel",
+    "logo handle",
+    "serial number"
+   ],
+   "label_location": "Serial number is under the lower bench or on the wall under the upper bench, depending on the unit. Brand names appear on the control panel, the front frame panel badge and the logo handle.",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The notice gives no list of affected model numbers or serial ranges. Owners find the brand marking and serial number on the unit, then give the serial number to Sauna360 to confirm whether the sauna is recalled.",
+   "hazard": "The infrared panels can short circuit and overheat, risking serious injury or death from fire and burns.",
+   "what_to_do": "Stop using the infrared or hybrid sauna immediately. Contact Sauna360 at 866-936-5962 or recall@sauna360.com, or visit https://sauna360.com/product-recall, with your serial number to schedule a free in-home repair."
+  }
+ },
+ {
+  "recall_id": 10977,
+  "title": "SHEIN Distribution Corporation Recalls Pull and Chew Montessori Teething Toys Due to Risk of Serious Injury or Death from Choking Hazard; Violate Mandatory Standard for Toys",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": null,
+   "product_type": "silicone teething toy",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The SKUs (sa25092843915310553, sa2404237092800828, sa251115653050553503), product date and batch code are printed only on the packaging, not on the toy, and the toy was sold only on SHEIN.com, so the packaging or purchase record is needed to confirm it.",
+   "hazard": "The silicone strings are smaller and longer than the toy standard allows, so they can lodge at the back of a child's throat and cause choking, which can be fatal.",
+   "what_to_do": "Stop using the toy now and take it away from children. Contact SHEIN for a refund: cut the silicone strings, email a photo of the destroyed toy to productrecall@shein.com, then dispose of it."
+  }
+ },
+ {
+  "recall_id": 10978,
+  "title": "Tongyang Cycling Recalls Basecamp Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": "Basecamp",
+   "product_type": "bicycle helmet",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "HT-10",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name \"Basecamp\" printed on the sides",
+    "model number \"HT-10\" on a label"
+   ],
+   "label_location": "Model number HT-10 is on a label inside the helmet; \"Basecamp\" is printed on the sides of the helmet",
+   "checkability": "by_appearance",
+   "checkability_reason": "All Basecamp HT-10 helmets in size M/L (green and black with red padding, black and red straps, buckle and knob) are recalled, and the model number is on a label inside the helmet, so no serial or date code is needed.",
+   "hazard": "The helmets violate the mandatory bicycle helmet standard and can fail to protect in a crash, risking serious injury or death, and the button cell battery lacks the Reese's Law warning labels, posing an ingestion hazard.",
+   "what_to_do": "Stop using the helmets immediately and contact Tongyang Cycling for a full refund. Destroy the helmet by cutting the straps, email a photo of it to tongyangshangwuus@hotmail.com, then dispose of it, handling the button cell battery as hazardous waste."
+  }
+ },
+ {
+  "recall_id": 10980,
+  "title": "Toyworld168 Recalls Rainbow Mystery Squishy Bun Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-09-17",
+  "rules": {
+   "brand": null,
+   "product_type": "squishy bun toy with water beads",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable translucent green squishy bun toy in a tan bamboo-steamer-shaped container are recalled, and the product has no markings other than the cartoon face.",
+   "hazard": "Water beads inside the toy expand larger than the standard permits, posing ingestion, choking and intestinal obstruction hazards that can cause death to a child.",
+   "what_to_do": "Stop using the toy immediately and contact Toyworld168 by email for a full refund. Write \"RECALLED\" on the toy and its container, throw it away, and email a photo of the disposed toy to toyworld16850@gmail.com."
+  }
+ },
+ {
+  "recall_id": 10964,
+  "title": "Cade California Electronic Recalls Finger Light Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "California Cade Electronic",
+   "product_type": "finger light toy",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable California Cade Electronic finger lights (50-piece box in white, blue, red and green, labeled on the package front) are recalled, with no model, serial or date codes needed.",
+   "hazard": "The toys contain button cell batteries that children can easily access; if swallowed they can cause internal chemical burns and death.",
+   "what_to_do": "Stop using the finger lights immediately and keep them away from children. Contact Cade California Electronic at ccecamazonservice@gmail.com for a full refund, which requires disposing of the lights in the trash and emailing a photo of the disposed product."
+  }
+ },
+ {
+  "recall_id": 10968,
+  "title": "Dual Fuel Ranges Recalled Due to Risk of Serious Injury or Death from Fire or Explosion Hazards; Manufactured by AGA Rangemaster",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "AGA / La Cornue",
+   "product_type": "freestanding dual fuel range",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "AEL361DF",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured between March 19, 2025 and July 24, 2026"
+    },
+    {
+     "model": "AMC36DF",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured between March 19, 2025 and July 24, 2026"
+    },
+    {
+     "model": "AMC48DF",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured between March 19, 2025 and July 24, 2026"
+    },
+    {
+     "model": "LAC9",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured between March 19, 2025 and July 24, 2026"
+    },
+    {
+     "model": "LAC1",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured between March 19, 2025 and July 24, 2026"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number"
+   ],
+   "label_location": "Rating plate on the bottom panel of the unit, under the storage drawer",
+   "checkability": "label_plus_website",
+   "checkability_reason": "Consumers must find the model/serial number on the rating plate and then check it on the company's recall webpage to determine whether their range is affected.",
+   "hazard": "A missing cap on the gas test port can cause a gas leak, risking serious injury or death from fire or explosion.",
+   "what_to_do": "Shut off the gas supply immediately and check the model/serial number on the rating plate at the recall webpage (agarangeusa.com/testcap-recall or lacornueusa.com/testcap-recall). If affected, call AGA Rangemaster at 888-257-7912 for a free inspection and repair; only the electric ovens may be used meanwhile."
+  }
+ },
+ {
+  "recall_id": 10973,
+  "title": "FJTJBSI Recalls Six-Drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "FJTJBSI",
+   "product_type": "six-drawer dresser",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "LBS-XD-4-2-BLK-023",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "LBS-XD-4-2-WIT-024",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the FJTJBSI six-drawer dresser (black or white, six drawers, silver or black handles) are recalled, and the model numbers appear only on the packaging label, not on the product itself.",
+   "hazard": "The dressers are unstable if not anchored to the wall, posing tip-over and entrapment hazards that can seriously injure or kill children, and they violate the mandatory STURDY Act standard.",
+   "what_to_do": "Stop using the dressers immediately if they are not anchored to the wall, move them where children cannot access them, and contact FJTJBSI at FJTJBSIrecall@outlook.com for a full refund. You will need to write \"RECALLED\" on the dresser in permanent marker, email a photo, and then dispose of it."
+  }
+ },
+ {
+  "recall_id": 10967,
+  "title": "Guang Zhou Recalls Wantefully Hair Dryer Brushes Due to Risk of Serious Injury or Death from Electrocution, Shock and Burn Hazards; Violate Federal Regulations",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "Wantefully",
+   "product_type": "hair dryer brush",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "XR-8801",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The notice says the XRUI name and model XR-8801 are printed on the product packaging, not on the dryer itself, and the only description of the dryer is a generic look (black paddle brush with pink stripes), so the box or the Amazon purchase record is needed to confirm.",
+   "hazard": "The hair dryer brushes lack an integrated immersion protection device, risking electrocution or shock if they fall into water while plugged in, and they can overheat and cause burns.",
+   "what_to_do": "Unplug the hair dryer and stop using it right away. Email Guang Zhou at wantefully@163.com for a full refund; you will need to cut the power cord and send a photo of the destroyed product."
+  }
+ },
+ {
+  "recall_id": 10971,
+  "title": "Junkins Recalls DHASUWT Hair Dryer Brushes Due to Risk of Serious Injury or Death from Electrocution, and Shock Hazards; Violate Federal Regulations; Smoking and Fire Hazards",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "DHASUWT",
+   "product_type": "hair dryer brush",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "XR-8801",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The notice says the model number XR-8801 (and the XRUI label) appears on the product packaging, not on the product itself, and the black-and-pink paddle brush look is too generic to identify the product reliably.",
+   "hazard": "The hair dryer brushes lack an integrated immersion protection device, so they can cause fatal or serious electrocution or shock if dropped in water while plugged in, and they also pose smoking and fire hazards.",
+   "what_to_do": "Unplug the hair dryer and stop using it immediately. Email Junkins at DHASUWT_recall@163.com for a full refund; you will be asked to cut the power cord and send a photo of the destroyed product."
+  }
+ },
+ {
+  "recall_id": 10963,
+  "title": "Prepared Hero Recalls Fire Spray Canisters Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "Hero Fire Spray",
+   "product_type": "fire spray canister",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date code \"09/2024\" marked on the base of the canister"
+    }
+   ],
+   "identifiers_on_product": [
+    "date code"
+   ],
+   "label_location": "On the base (bottom) of the canister",
+   "checkability": "label",
+   "checkability_reason": "The affected batch is identified by the date code \"09/2024\" printed on the base of the canister, so someone holding the product can check it.",
+   "hazard": "The canister can deteriorate over time, rupture, and fail to operate during a fire, risking serious injury or death from fire and burn hazards.",
+   "what_to_do": "Stop using the canister immediately and go to www.preparedhero.com/pages/recall for a free replacement and disposal instructions. Do not put it in the trash or curbside recycling; box it, label it \"RECALLED\", and take it to a household hazardous waste center after calling ahead to confirm they accept pressurized canisters."
+  }
+ },
+ {
+  "recall_id": 10962,
+  "title": "Ricky Joy Recalls More Than 2.3 Million Sour Crush Candy Bottles Due to Risk of Serious Injury or Death from Choking Hazard",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "Ricky Joy",
+   "product_type": "rolling liquid candy bottle",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "Ricky Joy logo",
+    "\"EXTREME SOUR\"",
+    "\"SOUR CRUSH\"",
+    "flavor name",
+    "image of a green monster"
+   ],
+   "label_location": "front of the bottle",
+   "checkability": "by_appearance",
+   "checkability_reason": "All Ricky Joy Sour Crush Rolling Liquid Candy bottles are recalled, and they can be recognized by the branding, name, flavor and green monster image printed on the front, with no model, serial or date codes needed.",
+   "hazard": "The rolling ball on the candy bottle can detach, posing a risk of serious injury or death from choking.",
+   "what_to_do": "Stop using the candy bottles immediately and keep them away from children. Contact The Ricky Joy Company for a refund; a pre-paid shipping label will be provided to return the product."
+  }
+ },
+ {
+  "recall_id": 10965,
+  "title": "SQT Recalls Lontcs Busy Boards Due to Risk of Serious Injury from Lead Poisoning; Violate Federal Lead Paint Ban",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "Lontcs",
+   "product_type": "busy board toy",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "The notice lists no model, serial or date codes; all Lontcs Busy Boards, recognizable by the described wood board with attached components, are recalled.",
+   "hazard": "The zipper contains lead levels exceeding the federal lead paint ban standard, and lead is toxic to young children if ingested.",
+   "what_to_do": "Stop using the busy board immediately and email SQT at Lontcs@163.com for a full refund. Destroy it by unscrewing the components, write \"RECALLED\" on the board in permanent marker, send a photo to that email, then dispose of it."
+  }
+ },
+ {
+  "recall_id": 10972,
+  "title": "Sweet Cubby Recalls Children's Loungewear Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Children's Sleepwear",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "Sweet Cubby",
+   "product_type": "children's loungewear set",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "batch number (Batch No.: 272779)",
+    "size"
+   ],
+   "label_location": "Sewn-in neck label and seam label",
+   "checkability": "by_appearance",
+   "checkability_reason": "The notice says all Sweet Cubby children's loungewear sets (two-piece short-sleeve shirt and shorts, sizes 5-6Y to 13-14Y) are recalled, so any set with the Sweet Cubby name is affected whatever its batch number.",
+   "hazard": "The sets violate the mandatory flammability standard for children's sleepwear, posing a risk of serious burn injuries or death.",
+   "what_to_do": "Stop using the sets immediately, take them away from children, and contact Sweet Cubby at SweetCubby@163.com for a full refund. You will be asked to cut the sets in half, email a photo of them to that address, and then dispose of them."
+  }
+ },
+ {
+  "recall_id": 10966,
+  "title": "Triumph Motorcycles Recalls Closed Course Competition Motorcycles Due to Risk of Serious Injury or Death from Crash Hazard",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "Triumph",
+   "product_type": "closed course competition motorcycle",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "TF450-C",
+     "upcs": [],
+     "serial_rule": "VIN range XXXXXXXXXXXCD4981 to and including XXXXXXXXXXXCP1597",
+     "date_rule": "2025 and 2026 model years; sold January 2025 through July 2026"
+    },
+    {
+     "model": "TF450-E",
+     "upcs": [],
+     "serial_rule": "VIN range XXXXXXXXXXXCD4981 to and including XXXXXXXXXXXCP1597",
+     "date_rule": "2025 and 2026 model years; sold January 2025 through July 2026"
+    },
+    {
+     "model": "TF450-X",
+     "upcs": [],
+     "serial_rule": "VIN range XXXXXXXXXXXCD4981 to and including XXXXXXXXXXXCP1597",
+     "date_rule": "2025 and 2026 model years; sold January 2025 through July 2026"
+    },
+    {
+     "model": "TF450RC Edition",
+     "upcs": [],
+     "serial_rule": "VIN range XXXXXXXXXXXCD4981 to and including XXXXXXXXXXXCP1597",
+     "date_rule": "2025 and 2026 model years; sold January 2025 through July 2026"
+    }
+   ],
+   "identifiers_on_product": [
+    "VIN (Vehicle Identification Number)"
+   ],
+   "label_location": "On the vehicle identification plate on the left side of the steering head",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The VIN on the vehicle identification plate falls within a stated range, and the notice also directs consumers to check their VIN on Triumph's recall website.",
+   "hazard": "The engine rocker arm can seize or stick and exhaust valves can stay open or break, risking a crash with serious injury or death.",
+   "what_to_do": "Stop using the motorcycle immediately and check your VIN at triumphmotorcycles.com/owners/recalls. If affected, contact an authorized Triumph dealer for a free engine inspection and cylinder head replacement."
+  }
+ },
+ {
+  "recall_id": 10969,
+  "title": "Victgoal Recalls Bicycle Helmets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "Victgoal",
+   "product_type": "bicycle helmet",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "HT-006",
+     "upcs": [],
+     "serial_rule": "Ref/Lot# 2025A1101",
+     "date_rule": "Manufactured in November 2025 (Production: 2025/11)"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "production date",
+    "Ref/Lot number"
+   ],
+   "label_location": "On a label on the inside of the helmet",
+   "checkability": "label",
+   "checkability_reason": "The model, production date and lot number are printed on a label inside the helmet, so someone holding the helmet can check them against the notice.",
+   "hazard": "The helmets violate the mandatory bicycle helmet standard (retention system, positional stability, certification) and can fail to protect in a crash, risking serious injury or death from head injury.",
+   "what_to_do": "Stop using the helmets immediately and contact Victgoal at walmart@victgoal.com for a full refund. Destroy the helmet by cutting the straps, email a photo showing the production date, then dispose of it."
+  }
+ },
+ {
+  "recall_id": 10970,
+  "title": "ZMC Group Expands Recall of Light-Up Children’s Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-09-10",
+  "rules": {
+   "brand": "ZMC Group",
+   "product_type": "battery-operated light-up toys",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "SS041-M",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "G02-UN",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PS270",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PS271",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "777-1",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The notice says the item number, production date and batch number are on the packaging label, and it does not say they are printed on the toys themselves, so the packaging is needed to confirm the item number.",
+   "hazard": "The toys have easily accessed button cell batteries that children can swallow, which can cause internal chemical burns and death, and they violate the mandatory toy standard.",
+   "what_to_do": "Stop using the toys now and take them away from children. Remove the batteries, write \"RECALLED\" or a large \"X\" on the toy, email a photo to recallzmctoy@gmail.com for a full refund, and dispose of the batteries as hazardous waste."
+  }
+ },
+ {
+  "recall_id": 10949,
+  "title": "Adult Portable Bed Rails Recalled Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; Sold on Amazon by Loyoda Direct and Loyoda",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Loyoda",
+   "product_type": "adult portable bed rail",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "FBL140202",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured before December 15, 2025 (manufacture date in YYYY-MM-DD format printed on the product packaging)"
+    }
+   ],
+   "identifiers_on_product": [
+    "Loyoda brand name",
+    "model number"
+   ],
+   "label_location": "Labels on the product (the manufacture date is printed on the packaging, not the product)",
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The model number is on the product label, but the manufacture date that determines whether a unit is recalled is printed only on the product packaging.",
+   "hazard": "The bed rails violate the mandatory standard, posing entrapment and asphyxiation risk, plus fall and laceration hazards, and lack required warning labels.",
+   "what_to_do": "Stop using the bed rails immediately and check the packaging for a manufacture date before 2025-12-15. To get a refund, cut the black safety strap in half, write \"RECALLED\" on the upper and lower rails, and email a photo to support@loyoda.com."
+  }
+ },
+ {
+  "recall_id": 10948,
+  "title": "Audio Partnership Recalls Cambridge Audio Yoyo (M) Portable Bluetooth Speakers Due to Fire Hazard",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Cambridge Audio",
+   "product_type": "portable Bluetooth speaker",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "Only units with specific FD numbers on the underside are affected. The notice says the FD numbers are listed, but the list is not in the text provided.",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "product name \"Yoyo (M)\"",
+    "FD number"
+   ],
+   "label_location": "FD number is on the underside (bottom) of the speaker",
+   "checkability": "label",
+   "checkability_reason": "The notice says affected speakers are identified by the \"Yoyo (M)\" name and an FD number printed on the underside, so someone holding the speaker can check, although the FD number list is missing from the provided text.",
+   "hazard": "The lithium-ion batteries can overheat, posing a fire hazard.",
+   "what_to_do": "Stop using and charging the speakers right away, unplug them, and store them away from combustible materials. Contact Audio Partnership for a $218 cash refund or a $350 store voucher, then dispose of the speaker as a recalled lithium-ion device, not in the trash or regular recycling."
+  }
+ },
+ {
+  "recall_id": 10944,
+  "title": "Branch Recalls Ergonomic Chairs Due to Fall Hazard",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Branch",
+   "product_type": "ergonomic office chair",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured between September 10, 2025 and April 22, 2026, and only chairs whose backrest anchors were incorrectly installed at manufacture"
+    }
+   ],
+   "identifiers_on_product": [
+    "manufacture date label"
+   ],
+   "label_location": "On the label underneath the chair's seat cushion",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The manufacture date on the label narrows it down, but only chairs with incorrectly installed backrest anchors are recalled, so consumers must follow Branch's instructions (and submit photos) to confirm; the SKUs are on the packaging, not the chair.",
+   "hazard": "The chair's backrest can detach, posing a fall hazard.",
+   "what_to_do": "Stop using the chair immediately and contact Branch (customersupport@branchfurniture.com or branchfurniture.com/recall) for instructions to check whether your chair is included. If it is, submit photos of the manufacture label and removed backrest to get a free repair kit."
+  }
+ },
+ {
+  "recall_id": 10940,
+  "title": "Clorox Puerto Rico Recalls 6 Million Scented Mistolin and Lestoil Multi-Purpose Cleaners Due to Risk of Exposure to Bacteria",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Mistolin and Lestoil (Clorox Puerto Rico)",
+   "product_type": "multi-purpose household cleaner",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date code beginning with prefix \"PR01\" followed by a five-digit number between 25091 and 26168 (produced April 1, 2025 to June 17, 2026); scented products only: Mistolin Dilutable Cleaners in Alegra tu Día, Espíritu Play, Flores de Primavera, Fresco Despertar, Frescura de Lavanda, Frescura Tropical, Manzana y Canela, Pino y Especias, Sólo para Ti; Lestoil Heavy Duty Multi-Purpose Cleaners in Energía del Yunque, Fuerza de Lavanda Tropical, Intenso Limon Boricua, Olas de Rincón; bottle sizes 28, 40, 64 and 128 fl oz"
+    }
+   ],
+   "identifiers_on_product": [
+    "date code",
+    "12-digit UPC code"
+   ],
+   "label_location": "Date code is printed on the side of the bottle; UPC code is printed on the label",
+   "checkability": "label",
+   "checkability_reason": "A person holding the bottle can check the scent and the date code printed on the side of the bottle (PR01 followed by a number from 25091 to 26168) to tell if it is affected.",
+   "hazard": "The cleaners may contain Pseudomonas aeruginosa bacteria, which can cause serious infections in people with weakened immune systems or external medical devices.",
+   "what_to_do": "Stop using the recalled scented cleaners immediately and check the date code on the bottle. Register at mistolinrecall.expertinquiry.com with photos of the UPC and date code, dispose of the product in household trash, and get a refund."
+  }
+ },
+ {
+  "recall_id": 10947,
+  "title": "Daikin Comfort Technologies Manufacturing Recalls Amana Through-The-Wall Air Conditioners and Heat Pumps Due to Risk of Serious Injury from Fire",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Amana",
+   "product_type": "through-the-wall air conditioner and heat pump",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold April 2025 through June 2026; no manufacture date codes given"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number"
+   ],
+   "label_location": "On a white sticker on the front of the unit, on the front edge of the base pan",
+   "checkability": "label",
+   "checkability_reason": "Recalled units have a model number beginning with PB, which is printed on a label on the unit, so a person holding the unit can check it without packaging or a receipt.",
+   "hazard": "The snubber circuit can emit flames if it shorts, posing a risk of serious injury from fire.",
+   "what_to_do": "Stop using the unit immediately and check the label on the front of the base pan for a model number beginning with PB. If it matches, contact Daikin Comfort Technologies at 833-730-0939 or amana-ptac.com to request a full refund, which requires cutting the cord and uploading a photo of the serial number and the cut cord."
+  }
+ },
+ {
+  "recall_id": 10945,
+  "title": "GIHNJSI Squeezy Dumplings Toys Recalled Due to Serious Ingestion, Choking and Obstruction Hazards; Sold on Amazon by Chenyuanhui",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "GIHNJSI",
+   "product_type": "squeezy water bead toy",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable Squeezy Dumplings toy (translucent squishy balls with cartoon faces in a tan bamboo-steamer-shaped container) are recalled, and the product has no markings, so identification is by appearance.",
+   "hazard": "The toys contain water beads that expand if ingested, posing deadly ingestion, choking and intestinal obstruction hazards to children.",
+   "what_to_do": "Stop using the toys immediately and keep them away from children. Contact Chenyuanhui at GIHNJSI_recall@163.com for a full refund; you'll be asked to write \"RECALLED\" on the toy and container in permanent marker, throw it away, and email a photo of the disposed toy."
+  }
+ },
+ {
+  "recall_id": 10942,
+  "title": "Gizoon Direct Recalls Six-Drawer Double Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violates Mandatory Standard for Clothing Storage Units",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Gizoon",
+   "product_type": "six-drawer double dresser",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "AP47-W",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "AP47-B",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The notice says the model codes AP47-W or AP47-B are printed on the product packaging, not on the dresser itself, so the packaging (or purchase info) is needed to confirm; only the description (white/black, size, Amazon sale) is otherwise given.",
+   "hazard": "The dressers are unstable if not anchored to the wall, posing tip-over and entrapment hazards that can seriously injure or kill children, and they violate the STURDY Act mandatory standard.",
+   "what_to_do": "Stop using the dressers immediately if they are not anchored to the wall, keep them where children cannot reach them, and contact Gizoon Direct (office@gizoon.com) for a full refund. You will need to write \"RECALLED\" in permanent marker on the top and all sides, email a photo, and then dispose of the dresser."
+  }
+ },
+ {
+  "recall_id": 10946,
+  "title": "MONDRAKER USA Recalls Mountain Bicycles Equipped with ONOFF S9 Carbon MTB Handlebars Due to Risk of Serious Injury or Death from Fall Hazard",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Mondraker",
+   "product_type": "mountain bicycle (with ONOFF S9 Carbon MTB handlebar)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "CRAFTY CARBON RR S (MY2026)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "CRAFTY CARBON XR (MY2025-MY2026)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "CRAFTY CARBON RR SL (MY2025-MY2026)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "CRAFTY UNLIMITED GULF (MY2026)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "DUNE CARBON XR (MY2025)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "FOXY CARBON RR (MY2025-MY2026)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "LEVEL XR (MY2026)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "NEAT RR SL (MY2025)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "ZENDIT R (MY2027)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "ZENDIT RR (MY2027)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "ZENDIT RR S (MY2027)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "ZENDIT XR (MY2027)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "RAZE CARBON RR (MY2026)",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    },
+    {
+     "model": "S9 Carbon MTB Handlebar",
+     "upcs": [],
+     "serial_rule": "Determined with the serial number verification tool on the Mondraker recall website",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number"
+   ],
+   "label_location": null,
+   "checkability": "label_plus_website",
+   "checkability_reason": "The notice says consumers must verify their bicycle's serial number using Mondraker's online serial number verification tool, so the model and serial number plus a website lookup are needed.",
+   "hazard": "The handlebars may crack or fracture during use, causing loss of control and risk of serious injury or death from a fall.",
+   "what_to_do": "Stop using the bicycle immediately and check its serial number with the tool at https://mondraker.com/wo/en/recall-s9. If affected, contact an authorized Mondraker dealer for a free handlebar replacement."
+  }
+ },
+ {
+  "recall_id": 10941,
+  "title": "Nanjing Wu Hai Smart Home Appliance Store Recalls Alanca 6-Drawer Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Alanca",
+   "product_type": "6-drawer dresser",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "WH-DS02-6W",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "WH-DS02-6GE",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The model numbers are printed only on the product packaging, not on the dresser itself, so a person needs the box (or purchase records showing it was bought on Wayfair) to identify an affected unit.",
+   "hazard": "The dressers are unstable if not anchored to the wall, creating tip-over and entrapment hazards that can seriously injure or kill children, and they violate the mandatory STURDY Act standard.",
+   "what_to_do": "Stop using the dresser immediately if it is not anchored to the wall, and keep it where children cannot reach it. Email Nanjing Wu Hai Smart Home at Nanjingdresserrecall@NanjingWuhai.com for a full refund; you will be asked to write \"RECALLED\" on it, remove the drawers and send photos."
+  }
+ },
+ {
+  "recall_id": 10950,
+  "title": "OKK Trading Recalls Rainbow Mystery Squishy Bun Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": null,
+   "product_type": "squishy bun toy with water beads",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "D08004",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable Rainbow Mystery Squishy Bun toy (translucent pink with glitter, cartoon face, tan bamboo-steamer-shaped container) are recalled, and the product itself has no markings other than the cartoon face.",
+   "hazard": "Water beads inside the toy expand larger than permitted, posing a deadly ingestion, choking and intestinal obstruction hazard to children.",
+   "what_to_do": "Stop using the toy immediately and contact OKK Trading at recall@okktoys.com for a full refund. Write \"RECALLED\" on the toy and its container in permanent marker, throw it away, and email a photo of the disposed toy."
+  }
+ },
+ {
+  "recall_id": 10938,
+  "title": "SHEIN Distribution Corporation Recalls Spiral Toys Due to Risk of Serious Injury or Death from Choking Hazard; Violate Small Ball Ban",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "SHEIN",
+   "product_type": "spiral spinning toy with small balls",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Spiral Toy sold on SHEIN.com are recalled and can be recognized by their stackable colored platforms and small yellow balls with a bear head (or bull head) and basket; the batch code and SKU code are on the packaging label, not the toy.",
+   "hazard": "The toys contain small balls and are intended for children under three, posing a deadly choking hazard and violating the small ball ban.",
+   "what_to_do": "Stop using the toys immediately and take them away from children. Contact SHEIN at 833-853-8668 or uscsteam@shein.com for a full refund; you will be asked to affirm you disposed of the entire toy, including the small balls."
+  }
+ },
+ {
+  "recall_id": 10943,
+  "title": "Skip Hop Recalls Baby Sesame Street Elmo Silicone Teethers Due to Risk of Serious Injury or Death from Choking Hazard",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "Skip Hop",
+   "product_type": "silicone teether",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "9R263210",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "Skip Hop brand name",
+    "model number"
+   ],
+   "label_location": "On a red tag attached to the side of the crayon box",
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Elmo-face teether with the crayon box and key are recalled, and the model number 9R263210 is also on the red tag attached to the crayon box.",
+   "hazard": "The black eyes can detach if the teether is frozen, posing a choking hazard that could cause serious injury or death.",
+   "what_to_do": "Stop using the teether immediately and take it away from children. Go to www.skiphoprecall.com or call 800-692-4674 for a gift card refund and disposal instructions."
+  }
+ },
+ {
+  "recall_id": 10939,
+  "title": "Truststone Group Recalls XO Poppy Power Trip Magnetic Wireless Power Banks Due to Fire and Burn Hazards; Sold Exclusively at TJX and Marshalls Stores",
+  "date": "2026-09-03",
+  "rules": {
+   "brand": "XO Poppy",
+   "product_type": "magnetic wireless power bank",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "PY-PBK5M-CR2",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PY-PBK5M-BW8",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PY-PBK5M-TB2",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "The notice says the three colorways (cream, cream with pink bow print, black with teddy bear print) can be identified by appearance and packaging, and the model numbers are printed only on the original packaging, not on the product, so all units of these recognizable designs are affected.",
+   "hazard": "The lithium-ion battery can overheat and ignite, posing fire and burn hazards.",
+   "what_to_do": "Stop using the power bank immediately and contact Truststone Group for a full refund as a virtual gift card. Do not put it in the trash or curbside or retail battery recycling; contact your household hazardous waste center to ask whether it accepts recalled lithium-ion batteries."
+  }
+ },
+ {
+  "recall_id": 10882,
+  "title": "15-Drawer Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units; Sold on Amazon by Enhomee-Direct",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "EnHomee",
+   "product_type": "15-drawer dresser",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Only orders placed on or before April 10, 2026 are part of this recall"
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The notice mentions no printed codes on the dresser, and says only orders placed on or before April 10, 2026 are affected, so the buyer needs their order or purchase information, and the company must be contacted for instructions on identifying affected units.",
+   "hazard": "The dressers are unstable if not anchored to the wall, posing tip-over and entrapment hazards that can seriously injure or kill children, and they violate the mandatory STURDY Act standard.",
+   "what_to_do": "Stop using the dresser immediately if it is not anchored to the wall and keep it where children cannot reach it. Contact EnHomee-Direct (enhomeestore@gmail.com or https://www.enhomee.store/recall.html) to confirm whether your unit is affected, then dispose of it and submit a photo of the disposal for a full refund."
+  }
+ },
+ {
+  "recall_id": 10883,
+  "title": "5-Drawer Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violate Mandatory Standard for Clothing Storage Units; Sold on Amazon by KAIFAM",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "KAIFAM",
+   "product_type": "5-drawer dresser",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The only identifiers (SKU N-YSXR0055B and Item: Steel Cabinet) are printed on the product packaging, not the dresser, and the notice says to contact KAIFAM for instructions on how to identify affected units.",
+   "hazard": "The dressers are unstable if not anchored to the wall and violate the STURDY Act standard, posing tip-over and entrapment hazards that can seriously injure or kill children.",
+   "what_to_do": "Stop using the dressers immediately if they are not anchored to the wall and keep them where children cannot access them. Contact KAIFAM at KAIFAM_recall@outlook.com for instructions on identifying affected units and getting a full refund."
+  }
+ },
+ {
+  "recall_id": 10884,
+  "title": "BenQ America Recalls GV31 Portable Projectors Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "BenQ",
+   "product_type": "portable projector",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "GV31",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name",
+    "model number"
+   ],
+   "label_location": "On the label on the underside of the projector's gray base",
+   "checkability": "label",
+   "checkability_reason": "All GV31 units are affected, and the model number is printed on the label under the gray base, so a person holding the projector can confirm it.",
+   "hazard": "The lithium-ion battery can overheat, posing a risk of serious injury or death from fire and burn hazards.",
+   "what_to_do": "Stop using the projector immediately and register at benq.com/en-us/support/gv31recall.html or call BenQ at 866-600-2367 for a free battery repair or replacement projector. Do not put the recalled battery or device in the trash or regular recycling; contact your household hazardous waste center for disposal guidance."
+  }
+ },
+ {
+  "recall_id": 10885,
+  "title": "Galanz Americas Recalls Retro Refrigerators Due to Risk of Serious Injury or Death from Fire and Burn Hazards; One Death Reported",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "Galanz",
+   "product_type": "retro refrigerator",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "BCD-215V-62H",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes (YYYYMM) from December 2018 through December 2020 (201812 to 202012)"
+    },
+    {
+     "model": "GLR76TRDER",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes (YYYYMM) from December 2018 through December 2020 (201812 to 202012)"
+    },
+    {
+     "model": "GLR76TBKER",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes (YYYYMM) from December 2018 through December 2020 (201812 to 202012)"
+    },
+    {
+     "model": "GLR76TBEER",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes (YYYYMM) from December 2018 through December 2020 (201812 to 202012)"
+    },
+    {
+     "model": "GLR76TWEER",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes (YYYYMM) from December 2018 through December 2020 (201812 to 202012)"
+    }
+   ],
+   "identifiers_on_product": [
+    "Galanz name",
+    "model number",
+    "date code (YYYYMM format)"
+   ],
+   "label_location": "White label on the upper left-hand corner on the back of the unit",
+   "checkability": "label",
+   "checkability_reason": "The model number and YYYYMM date code are printed on a label on the back of the refrigerator, so someone with the unit can check both against the notice.",
+   "hazard": "Internal electrical components can short circuit and ignite, posing a risk of serious injury or death from fire and burns.",
+   "what_to_do": "Check the label on the back for a listed model number and a date code from 201812 to 202012. If it matches, unplug it and stop using it immediately, then contact Galanz at 888-462-0579 to schedule a free in-home repair."
+  }
+ },
+ {
+  "recall_id": 10886,
+  "title": "Golden Link Recalls Fantastic Four Cups and Captain America Popcorn Helmet Containers with LED Lights Due to Risk of Serious Injury or Death from Battery Ingestion Hazard; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": null,
+   "product_type": "LED drinking cups and popcorn helmet containers",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable Fantastic Four Invisible Woman (blue) and Human Torch (red) cups and the navy blue and silver Captain America popcorn helmet containers with LED lights are recalled, with no model or code needed.",
+   "hazard": "The products contain easily accessible button cell batteries and lack required warning labels, posing a risk of serious injury or death if children swallow the batteries.",
+   "what_to_do": "Stop using the cups and containers immediately and keep them away from children. Dispose of the product, then email a photo showing proof of disposal to productrecall@goldenlinkinc.com to get a refund."
+  }
+ },
+ {
+  "recall_id": 10887,
+  "title": "HARPPA Recalls Nordi Toddler Tower Stools Due to Risk of Serious Injury and Death from Entrapment and Fall Hazards",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "HARPPA",
+   "product_type": "foldable toddler tower stool",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "HANS0002",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number"
+   ],
+   "label_location": "On a label on the underside of the stool's platform",
+   "checkability": "label",
+   "checkability_reason": "The model number HANS0002 is printed on a label under the platform, and the notice lists it as the only affected model with no serial or date restrictions, so holding the product is enough to check.",
+   "hazard": "The stools can collapse or tip over, and a child's torso can fit through openings on the front and back, risking serious injury or death from tip-over, falls and entrapment.",
+   "what_to_do": "Stop using the stool immediately and store it away from children. Contact HARPPA at 833-471-9321, recall@harppababy.com or harppababy.com/recall for a free repair kit with protective nets and stabilizing feet."
+  }
+ },
+ {
+  "recall_id": 10888,
+  "title": "Heated Sherpa Throws and Blankets Recalled Due to Risk of Serious Injury or Death from Fire and Burn Hazards; Sold on Amazon by OCTROT",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "OCTROT",
+   "product_type": "heated sherpa throw/blanket",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "OCT-5060",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "OCT-5062",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "OCT-6248",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "OCT-7284",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "OCT-8490",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The brand name and model numbers are said to be printed on the product packaging, not on the product itself, so the box or Amazon purchase record is needed (the cord with two or four small holes at the controller connection is a physical clue).",
+   "hazard": "The electrical cord can detach and ignite, posing a risk of serious injury or death from fire, burn and shock.",
+   "what_to_do": "Stop using the throw or blanket immediately and contact OCTROT for a full refund. Unplug the cord, cut it in half, email a photo of the cut cord to OctrotRecall@gmail.com, then dispose of the product."
+  }
+ },
+ {
+  "recall_id": 10889,
+  "title": "Jake's Fireworks Recalls World Class Fireworks \"Skull Strobe\" Rockets Due to Risk of Serious Injury from Explosion and Burn Hazards",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "World Class Fireworks",
+   "product_type": "fireworks rocket",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [
+      "805253435117"
+     ],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable 'Skull Strobe' rocket (wooden stick, black box with skull picture and brand/product name) are recalled, with no serial or date code subsets, though the SKU 1004351 is printed on the packaging rather than the product.",
+   "hazard": "The rockets can explode prematurely before reaching their intended height, posing explosion and burn hazards.",
+   "what_to_do": "Stop using the rockets immediately and contact Jake's Fireworks for a full refund. Return the fireworks to the retailer where you bought them or the nearest Jake's Fireworks location."
+  }
+ },
+ {
+  "recall_id": 10890,
+  "title": "Joyin Expands Recall of Sloosh Dive Sticks Due to Risk of Serious Injury from Impalement; Violate Federal Dive Sticks Ban",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "Sloosh",
+   "product_type": "dive sticks (pool diving toys)",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "40041",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold prior to October 23, 2025 (sold February 2019 through October 2025)"
+    },
+    {
+     "model": "40003",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold prior to December 31, 2025 (sold January 2017 through December 2025)"
+    },
+    {
+     "model": "16154",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold prior to December 31, 2025 (sold October 2023 through December 2025)"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "Joyin name",
+    "tracking information"
+   ],
+   "label_location": "Printed on top of one end of the dive stick; the model number is also on the back of the box next to the bar code (40041, 40003) or on the polybag above the barcode (16154).",
+   "checkability": "label",
+   "checkability_reason": "The model number is printed on the dive stick itself, and the sale-date cutoffs match the end of each model's sales period, so a person holding a stick can tell if it is affected.",
+   "hazard": "The dive sticks exceed the federal compress limit and violate the dive sticks ban, posing an impalement hazard that can cause serious piercing, facial and eye injuries to children.",
+   "what_to_do": "Stop using the dive sticks immediately, take them away from children and dispose of them. Photograph the disposed sticks in the trash and email the photo to support@joyin.com to receive redesigned replacement dive sticks."
+  }
+ },
+ {
+  "recall_id": 10891,
+  "title": "Mangohood Direct Kids Kitchen Standing Towers Recalled Due to Risk of Serious Injury and Death from Entrapment and Fall Hazards; Imported by Hangzhou Xinyanchuangxin",
+  "date": "2026-07-30",
+  "rules": {
+   "brand": "Mangohood Direct",
+   "product_type": "children's kitchen tower stool",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "LT003",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Mangohood Direct model LT003 tower stool (natural bamboo, gray, white; about 35 x 16 x 18 inches) are recalled, and the notice mentions no printed codes, so it can be identified by its appearance and brand.",
+   "hazard": "The tower stools can collapse or tip over, and a child's torso can fit through the front and back openings, risking serious injury or death from tip-over, falls and entrapment.",
+   "what_to_do": "Stop using the tower stool immediately and store it away from children. Email Hangzhou Xinyanchuangxin at mangohood2021@163.com for free repair parts (stabilizing feet and installation instructions)."
+  }
+ }
+]

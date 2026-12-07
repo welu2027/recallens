@@ -1,0 +1,366 @@
+[
+ {
+  "recall_id": 10992,
+  "title": "5Color Recalls Children’s Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+  "image": "https://www.cpsc.gov/s3fs-public/5Color2.jpg",
+  "read": {
+   "brand": null,
+   "product_type": "bicycle helmet",
+   "model_numbers": [
+    "YD-001"
+   ],
+   "serial_numbers": [],
+   "date_codes": [
+    "2026/03/20"
+   ],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "No brand name is printed; the manufacturer is Hengqin ?hangwei Consulting Co., Ltd., and its second word is partly cut off. The label also has a Lot/Ref of YD-260320, which has no field of its own here. It looks like it encodes the date 2026-03-20."
+  },
+  "verdict": "Possible match",
+  "hit": true
+ },
+ {
+  "recall_id": 10995,
+  "title": "INMO International Technology Limited Recalls INMO Air3 Smart Glasses Due to Risk of Serious Injury or Death from Burn Hazard",
+  "image": "https://www.cpsc.gov/s3fs-public/INMOAir3-2.png",
+  "read": {
+   "brand": "INMO",
+   "product_type": "smart glasses temple arm (AR glasses)",
+   "model_numbers": [
+    "IMA301"
+   ],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "Product name reads 'INMO AIR3'. Input reads '5V=2A' (DC symbol). The model number 'IMA301' is small, so the 0 could be an O, though 0 is more likely. Manufacturer is printed as 'Sichuan INMO Technology Co., Ltd.'. No serial number, date code, or barcode is visible."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "recall_id": 11001,
+  "title": "Love To Dream Recalls Portable Sleep Machines Due to Risk of Injury from Fire and Burn Hazards",
+  "image": "https://www.cpsc.gov/s3fs-public/Love1.png",
+  "read": {
+   "brand": "Love to Dream",
+   "product_type": "Heart-shaped portable sound machine / sleep aid with strap",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "Only the brand name 'LOVE to DREAM' is embossed on the front of the device and on the tan strap. The brand is legible but the 'to' is small. No model numbers, serial numbers, date codes, or barcodes are visible in the photo. The back and underside of the device, where such labels would normally be, are not shown."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "recall_id": 10993,
+  "title": "Style Homeware Recalls Emerspring Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+  "image": "https://www.cpsc.gov/s3fs-public/Emerspring2.png",
+  "read": {
+   "brand": null,
+   "product_type": "mattress",
+   "model_numbers": [
+    "EMERS",
+    "EMERS-12\""
+   ],
+   "serial_numbers": [],
+   "date_codes": [
+    "6/2025"
+   ],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "Brand and manufacturer name/address are covered by a redaction box and cannot be read. 'EMERS-12\"' is the Prototype ID; it is listed under model_numbers because no separate model number is printed. No serial number or UPC is visible."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "recall_id": 10994,
+  "title": "Xinan Home Recalls WinxMatrs Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+  "image": "https://www.cpsc.gov/s3fs-public/Xinan2.png",
+  "read": {
+   "brand": "WinxMatrs",
+   "product_type": "mattress",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "The brand text 'WinxMatrs' is legible, but the image is low resolution and slightly stretched. The tagline 'Comfort & Support' and three small feature icons are visible. No model numbers, serial numbers, date codes or UPC digits are visible."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "recall_id": 10991,
+  "title": "ZCK01 Recalls Kesyup Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+  "image": "https://www.cpsc.gov/s3fs-public/Picture2_146.png",
+  "read": {
+   "brand": "Stitch Line",
+   "product_type": "mattress",
+   "model_numbers": [
+    "<PUA-US>"
+   ],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "Brand is read from the line 'Stitch Line Manufactured by', so it may be the manufacturer name rather than the brand. The Importer/US Records Location box is grayed out and unreadable. Prototype ID '<PU-US>' is printed but is not a model number, so it is not listed under model_numbers."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "recall_id": 10986,
+  "title": "Char-Broil Recalls Bistro Pro Electric Grills Due to Risk of Electric Shock",
+  "image": "https://www.cpsc.gov/s3fs-public/LabelLocationwithModelSerialNum.png",
+  "read": {
+   "brand": "Char-Broil",
+   "product_type": "electric outdoor grill",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "The rating label is too small and low-resolution to read the model number in the 'Model / Modelo' box, so I left it out. The element and controller part numbers look like E0212... but I could not read them. The red serial box seems to show a format template (about 'C?????? YYMM ??????'), not a real serial number, so I recorded none. No manufacture date or UPC is visible. Legible text: Outdoor Brands, LLC, Columbus, GA; 120V ~ 60Hz; CSA US mark."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "recall_id": 10985,
+  "title": "Friedrich Air Conditioning Recalls KÜHL Window Air Conditioners Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "image": "https://www.cpsc.gov/s3fs-public/ModelSerialKÜHLQAirConditioner.png",
+  "read": {
+   "brand": null,
+   "product_type": "room air conditioner",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "unreadable",
+   "uncertain": "The red-boxed label under the coil is too small and low-resolution to read, so no model, serial, or date code could be made out. The printed text on the front panel (filter removal positions, safety warning, control guide) shows no legible brand or identifiers. Brand not visible."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "recall_id": 10975,
+  "title": "JKMAX Recalls Heated Blankets and Heating Pads Due to Fire and Burn Hazards",
+  "image": "https://www.cpsc.gov/s3fs-public/JKMAX6.png",
+  "read": {
+   "brand": null,
+   "product_type": "electric heated blanket controller",
+   "model_numbers": [
+    "CB-25B",
+    "JKWAX-6284B"
+   ],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "The 3rd and 4th digits of the product model (JKWAX-6284B) are slightly blurry and could be read as 6264B. I chose 6284B because it matches the printed size 62\"x84\". The label also gives 120Vac, 60Hz, 135W and Made in China."
+  },
+  "verdict": "Possible match",
+  "hit": true
+ },
+ {
+  "recall_id": 10983,
+  "title": "LANCHEZ Pressure Washers Recalled Due to Serious Risk of Injury or Death from Shock and Electrocution Hazards",
+  "image": "https://www.cpsc.gov/s3fs-public/LANCHEZ1.png",
+  "read": {
+   "brand": "LANCHEZ",
+   "product_type": "electric pressure washer",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "The brand name is small and stylized on the front of the unit. It appears to read 'LANCHEZ', but it could be 'LANCHEZ' or a similar spelling. The only other printed text is '500ml' on the foam bottle. No model number, serial number, date code or barcode digits are visible."
+  },
+  "verdict": "No match found",
+  "hit": false
+ },
+ {
+  "negative": "ac_l20_adapter.png",
+  "read": {
+   "brand": null,
+   "product_type": "AC adapter (camcorder power adapter)",
+   "model_numbers": [
+    "AC-L20/L25/L200"
+   ],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "No brand name is printed on the label. The model line reads 'AC-L20/L25/L200' and is treated as one model string. Electrical ratings printed on the label (not identifiers): Input 100-240V AC 50/60Hz, Output 8.4V DC 1.5A/1.7A."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "amazon_ac_adapter_small_print.png",
+  "read": {
+   "brand": null,
+   "product_type": "AC adapter (laptop power adapter with 3-prong power cord)",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "The label reads 'AC ADAPTER', 'INPUT: 100-240V~50-60HZ 1.8A', 'MADE IN CHINA', with an address (Building 3, No. 8, Shatang Street, Piazza, Dongguan City, Guangdong Province China 523330) that is small and partly unreadable. The MODEL: field is blank and the OUTPUT specs are cut off, so no model number is visible. No brand, serial number, date code, or UPC is visible."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "anker_511_a2147_chinese.png",
+  "read": {
+   "brand": "Anker",
+   "product_type": "USB-C wall charger",
+   "model_numbers": [
+    "A2147",
+    "Anker 511 Charger (Nano 3, 30W)"
+   ],
+   "serial_numbers": [
+    "AGDZE50046507371"
+   ],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": null
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "anker_a121b_charger.png",
+  "read": {
+   "brand": "Anker",
+   "product_type": "USB wall charger (100W, 3 ports, Smart Display)",
+   "model_numbers": [
+    "A121B"
+   ],
+   "serial_numbers": [
+    "AOFDKAY1G15500320"
+   ],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "The second character of the serial number could be the letter O or the digit 0. The 'I' in 'AOFDKAY1G...' is read as the digit 1. The number 251141-11 under the Safety Mark is a certification number, so I did not list it as a model or serial number."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "panasonic_microwave.png",
+  "read": {
+   "brand": "Panasonic",
+   "product_type": "Microwave oven",
+   "model_numbers": [
+    "NN-ST665B"
+   ],
+   "serial_numbers": [
+    "5EN412006?"
+   ],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "The last character of the serial number is unclear (looks like 7, but I'm not confident). The small print at the top right and the code near 'Made in China' (possibly '01163-EA') are too blurry to read, so I left them out. The final character of the model number (B) is read with moderate confidence."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "smeg_toaster.png",
+  "read": {
+   "brand": "smeg",
+   "product_type": "toaster",
+   "model_numbers": [
+    "TSF01CREU"
+   ],
+   "serial_numbers": [
+    "31101"
+   ],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "The S/N field appears split into boxes reading '31101', '0043' and '1', so the full serial number may be longer than '31101'. The UID line below is small and cut off, and I read it as roughly 'UID:1892971I1101?', so I did not list it. No manufacture date is clearly printed. The rating is 220-240 V~ 50/60 Hz, 870-1035 W."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "syk_charger.png",
+  "read": {
+   "brand": null,
+   "product_type": "Battery charger (DC 5V input, 4.2V output)",
+   "model_numbers": [
+    "SYK",
+    "1102-2"
+   ],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "No brand name is printed. 'SYK' is labeled Model; '1102-2' has no label and could be a model revision or a date/batch code. Its role is unclear."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "toaster_box_packaging.png",
+  "read": {
+   "brand": null,
+   "product_type": "2-slice toaster",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [
+    "09/2023"
+   ],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "No brand, model number, serial number or UPC is visible on this side of the box. The only identifiers are the UL listing file number E207393 and the date 09/2023, which sits beside the UL mark. That date is probably the UL listing date and may not be a manufacture date. The E207393 file number is not a model number, so I left it out of model_numbers. Clear packing tape and creases cover part of the text."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "waring_blender.png",
+  "read": {
+   "brand": "Waring Commercial",
+   "product_type": "Blender",
+   "model_numbers": [
+    "51BL16 (WPB05)"
+   ],
+   "serial_numbers": [],
+   "date_codes": [
+    "051027"
+   ],
+   "upcs": [],
+   "legibility": "clear",
+   "uncertain": "The number 051027 sits at the top right of the label with no caption. It may be a date code or a lot number, so I listed it under date_codes. No serial number or UPC is visible. The label also shows UL Listed 821 A, 120 volts, 60 Hz, 3.0 amps."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ },
+ {
+  "negative": "white_charger_no_label.png",
+  "read": {
+   "brand": null,
+   "product_type": "USB wall charger (dual-port, USB-C PD and USB-A QC)",
+   "model_numbers": [],
+   "serial_numbers": [],
+   "date_codes": [],
+   "upcs": [],
+   "legibility": "partial",
+   "uncertain": "The only markings visible are the port labels 'PD' (next to the USB-C port) and 'QC' (next to the USB-A port). This is a product render with no brand, model number, serial number, date code, barcode, or regulatory label visible. The back and underside, where those labels would normally be, are not shown."
+  },
+  "verdict": "No match found",
+  "false_alarm": false
+ }
+]
