@@ -6,7 +6,7 @@ from pathlib import Path
 
 import streamlit as st
 
-st.set_page_config(page_title="Recallens: is it recalled?", page_icon="🔎", layout="centered")
+st.set_page_config(page_title="Recallens: photo-based recall checker", page_icon="🔎", layout="centered")
 
 # Hosted copy: the API key comes from the host's Secrets panel, never from the code.
 try:
@@ -47,15 +47,15 @@ if not ss.get("visit_logged"):
     usage.log_event("visit", saved_items=len(saved), returning=bool(saved))
     ss.visit_logged = True
 
-st.title("🔎 Recallens")
+st.title("Recallens")
 st.write("Is this product recalled? Snap its label, and Recallens checks it against U.S. CPSC recalls.")
 
 if not book:
     st.error("No rulebook yet. Run scripts/fetch_recalls.py and scripts/build_rulebook.py first.")
     st.stop()
 
-newest = max((e.get("date") or "" for e in book), default="")
-st.caption(f"{len(book)} recalls in the rulebook · newest from {newest} · photos are never stored")
+st.caption("Why it matters: only 22% of children's products recalled in 2022 were returned, replaced or destroyed "
+           "(Kids In Danger). The rest are still in homes and resold secondhand.")
 
 
 def save_item(reading: dict, verdict: str) -> None:
@@ -128,7 +128,7 @@ def show_result(last: dict) -> None:
         st.rerun()
 
 
-tab_check, tab_search, tab_saved = st.tabs(["📷 Check a label", "🔍 Search recalls", f"⭐ My saved items ({len(saved)})"])
+tab_check, tab_search, tab_saved = st.tabs(["Check a label", "Search recalls", f"My saved items ({len(saved)})"])
 
 with tab_check:
     with st.expander("Where's the label? Tips for a good photo"):
@@ -236,4 +236,4 @@ with st.sidebar:
     )
 
 st.divider()
-st.caption(DISCLAIMER)
+st.caption(DISCLAIMER + " Photos aren't saved.")
