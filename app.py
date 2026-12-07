@@ -6,7 +6,7 @@ from pathlib import Path
 
 import streamlit as st
 
-st.set_page_config(page_title="Recallens: is it recalled?", page_icon="🔎", layout="centered")
+st.set_page_config(page_title="Recallens: photo-based recall checker", page_icon="🔎", layout="centered")
 
 # Hosted copy: the API key comes from the host's Secrets panel, never from the code.
 try:
@@ -16,7 +16,7 @@ try:
 except Exception:  # running locally without a secrets file: .env is used instead
     pass
 
-from recallens import DISCLAIMER, cpsc, label, match, rules, search, usage, watchlist  # noqa: E402
+from recallens import DISCLAIMER, cpsc, label, match, search, usage, watchlist  # noqa: E402
 
 RULEBOOK = Path("data/rulebook.json")
 RECALLS = Path("data/recalls.json")
@@ -47,15 +47,15 @@ if not ss.get("visit_logged"):
     usage.log_event("visit", saved_items=len(saved), returning=bool(saved))
     ss.visit_logged = True
 
-st.title("🔎 Recallens")
+st.title("Recallens")
 st.write("Is this product recalled? Snap its label, and Recallens checks it against U.S. CPSC recalls.")
 
 if not book:
     st.error("No rulebook yet. Run scripts/fetch_recalls.py and scripts/build_rulebook.py first.")
     st.stop()
 
-newest = max((e.get("date") or "" for e in book), default="")
-st.caption(f"{len(book)} recalls in the rulebook · newest from {newest} · photos are never stored")
+st.caption("Why it matters: only 22% of children's products recalled in 2022 were returned, replaced or destroyed "
+           "(Kids In Danger). The rest are still in homes and resold secondhand.")
 
 
 def save_item(reading: dict, verdict: str) -> None:
@@ -128,7 +128,7 @@ def show_result(last: dict) -> None:
         st.rerun()
 
 
-tab_check, tab_search, tab_saved = st.tabs(["📷 Check a label", "🔍 Search recalls", f"⭐ My saved items ({len(saved)})"])
+tab_check, tab_search, tab_saved = st.tabs(["Check a label", "Search recalls", f"My saved items ({len(saved)})"])
 
 with tab_check:
     with st.expander("Where's the label? Tips for a good photo"):
@@ -222,18 +222,13 @@ with tab_saved:
 
 with st.sidebar:
     st.header("About Recallens")
-    s = rules.summarize(book)
-    st.metric("Recalls in the rulebook", s["recalls"])
-    st.caption(f"{s['checkable_from_product']}% of them can be checked from the product itself. "
-               "The rest need the box, the receipt or a company website.")
     st.markdown(
         "**How it works:** an AI model reads the codes printed on your label, then Recallens compares them "
         "with rules extracted from every CPSC recall notice.\n\n"
         "**Privacy:** photos are sent to the AI model only to read the label, and Recallens never stores them. "
         "No account, no tracking cookies.\n\n"
-        "**Data:** [CPSC Recalls API](https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information). "
-        "Built by a high school student with Claude. [Code on GitHub](https://github.com/welu2027/recallens)"
+        "**Data:** [CPSC Recalls API](https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information)."
     )
 
 st.divider()
-st.caption(DISCLAIMER)
+st.caption(DISCLAIMER + " Photos aren't saved.")
