@@ -37,7 +37,7 @@ python scripts/evaluate.py --split data/test_split.json --negatives my_labels/ -
 python -m pytest -q                      # offline unit tests
 ```
 
-The held-out set was frozen and committed before any results on it were seen. It excludes the 10 recalls used for tuning in week 1. Model calls use temperature 0, and each evaluation runs 3 times and reports the range.
+The held-out set was frozen and committed before any results on it were seen. It excludes the 10 recalls used for tuning in week 1. Current Claude models don't take a temperature setting, so each evaluation runs 3 times and reports the range.
 
 ## Deploy (Streamlit Community Cloud)
 
