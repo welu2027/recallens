@@ -1,0 +1,20 @@
+# Render blueprint for the Telegram bot (free plan). See README > Telegram bot.
+services:
+  - type: web
+    name: recallens-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn bot.telegram_bot:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: TELEGRAM_WEBHOOK_SECRET
+        generateValue: true
+      - key: STATS_GIST_ID
+        sync: false
+      - key: STATS_TOKEN
+        sync: false

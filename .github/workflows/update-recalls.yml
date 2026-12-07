@@ -22,7 +22,7 @@ concurrency: update-recalls
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -48,6 +48,10 @@ jobs:
           fi
           python scripts/build_rulebook.py --workers 8
 
+      - name: Add new recalls' photos to the photo index
+        continue-on-error: true   # no-label matching keeps working with yesterday's index if this fails
+        run: python scripts/build_photo_index.py
+
       - name: Keep a copy of the data from this run
         if: always()
         uses: actions/upload-artifact@v4
@@ -61,6 +65,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/recalls.json data/rulebook.json data/rulebook_summary.json
+          git add data/photo_index.npz data/thumbs 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Daily recall update"
           # main may have moved while this ran (e.g. a merged PR): replay the data commit on top and retry

@@ -1,0 +1,94 @@
+# One click runs every test and analysis, then commits the results:
+#   photo index (for no-label matching) -> interface translations -> test photos of ordinary products
+#   -> label test -> no-label test -> "knows when it can't tell" -> identifiability audit -> open dataset
+# Needs the ANTHROPIC_API_KEY Actions secret. Roughly $3-5 in API per run of the tests.
+name: Evaluate
+
+on:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: "How many times to repeat each test (results report the range)"
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+
+concurrency: evaluate
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      RUNS: ${{ inputs.runs }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt matplotlib
+
+      - name: Check the API key is there
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::Add ANTHROPIC_API_KEY under Settings > Secrets and variables > Actions"; exit 1; fi
+
+      - name: Photo index for no-label matching (adds only new photos)
+        run: python scripts/build_photo_index.py
+
+      - name: Interface translations
+        run: python scripts/translate_ui.py
+
+      - name: Photos of ordinary products and labels (false-alarm tests)
+        run: |
+          [ -f data/negatives/manifest.json ] || python scripts/fetch_negatives.py
+
+      - name: Hand-check sample (blind)
+        run: |
+          [ -f research/handcheck.csv ] || python scripts/make_handcheck.py
+
+      - name: Save setup before testing (so test sets are on record before any results)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/photo_index.npz data/thumbs data/i18n data/negatives research/handcheck.csv research/handcheck_key.json || true
+          git diff --cached --quiet || (git commit -m "Evaluation setup: photo index, translations, test photos" && \
+            for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done)
+
+      - name: Label test (held-out CPSC label photos + ordinary labels)
+        run: python scripts/evaluate.py --split data/test_split.json --negatives data/negatives/labels --runs "${RUNS:-3}"
+
+      - name: No-label test (held-out product photos + ordinary products)
+        run: python scripts/evaluate_nolabel.py --runs "${RUNS:-3}"
+
+      - name: Analyses
+        run: |
+          python scripts/calibration.py
+          python scripts/audit_identifiability.py
+          python scripts/export_dataset.py
+
+      - name: Language-access audit (Spanish recall notices; no AI)
+        continue-on-error: true
+        run: python scripts/language_access_audit.py
+
+      - name: Keep a copy of everything from this run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evaluation
+          path: |
+            RESULTS.md
+            data/*_results.json
+            research/
+            dataset/
+          retention-days: 30
+
+      - name: Commit results
+        run: |
+          git add RESULTS.md data/heldout_results.json data/nolabel_results.json research dataset
+          git diff --cached --quiet && exit 0
+          git commit -m "Evaluation results"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1
