@@ -138,3 +138,13 @@ def test_bot_language_and_message(monkeypatch):
     res = {"verdict": match.POSSIBLE, "reason": "Looks the same.", "candidates": [{"entry": ENTRY}]}
     text = b.format_result(res, "en")
     assert "Possible match" in text and "Suffocation risk." in text and "https://www.cpsc.gov/x" in text
+
+
+def test_thumb_falls_back_to_cpsc_url(monkeypatch, tmp_path):
+    monkeypatch.setattr(appearance, "THUMBS", tmp_path)
+    monkeypatch.setattr(appearance, "_photo_urls", lambda: {42: ["u0", "u1"]})
+    monkeypatch.setattr(appearance, "_download", lambda url: b"img:" + url.encode())
+    assert appearance.thumb("42_1") == b"img:u1"
+    assert appearance.thumb("42_5") is None and appearance.thumb("bad") is None
+    (tmp_path / "42_0.jpg").write_bytes(b"local")
+    assert appearance.thumb("42_0") == b"local"

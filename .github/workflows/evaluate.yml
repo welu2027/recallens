@@ -53,7 +53,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/photo_index.npz data/thumbs data/i18n data/negatives research/handcheck.csv research/handcheck_key.json || true
+          for f in data/photo_index.npz data/thumbs data/i18n data/negatives research/handcheck.csv research/handcheck_key.json; do
+            [ -e "$f" ] && git add "$f"
+          done
           git diff --cached --quiet || (git commit -m "Evaluation setup: photo index, translations, test photos" && \
             for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done)
 
@@ -87,7 +89,9 @@ jobs:
 
       - name: Commit results
         run: |
-          git add RESULTS.md data/heldout_results.json data/nolabel_results.json research dataset
+          for f in RESULTS.md data/heldout_results.json data/nolabel_results.json research dataset; do
+            [ -e "$f" ] && git add "$f"
+          done
           git diff --cached --quiet && exit 0
           git commit -m "Evaluation results"
           for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 10; done

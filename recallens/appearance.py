@@ -136,9 +136,47 @@ def retrieve_by_words(photo: bytes, book: list[dict], top: int = TOP_K) -> list[
     return out[:top]
 
 
+@lru_cache(maxsize=1)
+def _photo_urls() -> dict:
+    """recall_id -> list of CPSC photo URLs (only needed when a thumbnail isn't on disk)."""
+    import json
+
+    f = Path("data/recalls.json")
+    if not f.exists():
+        return {}
+    return {r["recall_id"]: [i["url"] for i in r.get("images", [])] for r in json.loads(f.read_text())}
+
+
+@lru_cache(maxsize=256)
+def _download(url: str) -> bytes | None:
+    import requests
+
+    from .cpsc import HEADERS
+
+    try:
+        r = requests.get(url, headers={**HEADERS, "Accept": "image/*"}, timeout=10)
+        if r.status_code == 200 and r.headers.get("Content-Type", "").startswith("image"):
+            img = _pil(r.content)
+            img.thumbnail((320, 320))
+            buf = io.BytesIO()
+            img.save(buf, "JPEG", quality=75)
+            return buf.getvalue()
+    except Exception:
+        pass
+    return None
+
+
 def thumb(photo_key: str) -> bytes | None:
+    """The recall photo for a key like "9975_1": from data/thumbs, or downloaded from CPSC if missing."""
     f = THUMBS / f"{photo_key}.jpg"
-    return f.read_bytes() if f.exists() else None
+    if f.exists():
+        return f.read_bytes()
+    try:
+        rid, i = photo_key.rsplit("_", 1)
+        url = _photo_urls().get(int(rid), [])[int(i)]
+    except (ValueError, IndexError):
+        return None
+    return _download(url)
 
 
 def compare(photo: bytes, cands: list[tuple[dict, bytes]]) -> dict:
@@ -161,6 +199,8 @@ def verdict(photo: bytes, book: list[dict], exclude_photos: set[str] | None = No
     """Same shape as match.verdict(), with kind="appearance" on the candidate."""
     by_id = {e["recall_id"]: e for e in book}
     try:
+        if os.getenv("RECALLENS_DISABLE_IMAGE_MODEL") == "1":  # small hosts: skip the image model
+            raise RuntimeError("image model disabled")
         found = retrieve(photo, exclude_photos=exclude_photos)
         method = "image model"
     except Exception:

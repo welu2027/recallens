@@ -65,7 +65,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/recalls.json data/rulebook.json data/rulebook_summary.json
-          git add data/photo_index.npz data/thumbs 2>/dev/null || true
+          for f in data/photo_index.npz data/thumbs; do [ -e "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "Daily recall update"
           # main may have moved while this ran (e.g. a merged PR): replay the data commit on top and retry

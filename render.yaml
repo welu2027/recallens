@@ -14,6 +14,8 @@ services:
         sync: false
       - key: TELEGRAM_WEBHOOK_SECRET
         generateValue: true
+      - key: RECALLENS_DISABLE_IMAGE_MODEL   # the free plan has 512 MB of memory; use the word-search fallback
+        value: "1"
       - key: STATS_GIST_ID
         sync: false
       - key: STATS_TOKEN
