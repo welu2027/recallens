@@ -1,0 +1,8 @@
+[theme]
+primaryColor = "#d62828"
+
+[server]
+maxUploadSize = 15
+
+[browser]
+gatherUsageStats = false

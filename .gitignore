@@ -12,3 +12,7 @@ __pycache__/
 my_labels/
 *.HEIC
 .DS_Store
+
+# local demo recordings and photo cache
+demo/
+data/photo_cache/
