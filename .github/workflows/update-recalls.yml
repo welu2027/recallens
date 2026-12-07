@@ -24,8 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
@@ -41,7 +41,12 @@ jobs:
       - name: Turn new recalls into rules
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/build_rulebook.py --workers 8
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::No ANTHROPIC_API_KEY secret. Add it under Settings > Secrets and variables > Actions > Repository secrets."
+            exit 1
+          fi
+          python scripts/build_rulebook.py --workers 8
 
       - name: Commit the updated data
         run: |
