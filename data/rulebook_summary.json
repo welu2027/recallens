@@ -1,18 +1,18 @@
 {
  "all": {
-  "recalls": 3342,
+  "recalls": 3351,
   "counts": {
-   "label": 1642,
+   "label": 1650,
    "label_plus_website": 157,
-   "needs_packaging_or_receipt": 247,
+   "needs_packaging_or_receipt": 248,
    "by_appearance": 1244,
    "unclear": 52
   },
   "percent": {
-   "label": 49.1,
+   "label": 49.2,
    "label_plus_website": 4.7,
    "needs_packaging_or_receipt": 7.4,
-   "by_appearance": 37.2,
+   "by_appearance": 37.1,
    "unclear": 1.6
   },
   "checkable_from_product": 86.4

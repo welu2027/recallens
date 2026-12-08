@@ -25053,6 +25053,33 @@
   }
  },
  {
+  "recall_id": 10301,
+  "title": "Yamaha Expands Recall of Golf Car Vehicles Due to Crash Hazard; Additional Models and New Repair to Replace Accelerator Pedal Spring Assembly",
+  "date": "2025-06-05",
+  "rules": {
+   "brand": "Yamaha",
+   "product_type": "golf car vehicle",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "The notice gives no model numbers. Affected units are identified by model year, model name, serial number prefix and a serial number range (From–To), listed in a table in the notice. Examples: 2016 DRIVE PTV (EFI) prefix JC0, serials 0700101–0706598; 2019 UMAX One EFI prefix J0F, serials 000101–001110; 2024 Drive 2 EFI prefix J0K, serials 0500439–0510891. The serial number must have the listed prefix and fall within the range for its model year and model name. Covered lines are Drive Gas/Electric (2016), Drive 2 Gas/Electric (2017-2024), Adventurer (2016-2018), UMAX (2019-2024), plus Concierge 4 and Gator GS models in the table.",
+     "date_rule": "Model years 2016 through 2024 only, within the serial ranges in the table. Sold July 2015 through December 2024."
+    }
+   ],
+   "identifiers_on_product": [
+    "model name",
+    "serial number"
+   ],
+   "label_location": "The model name is on the left and right side of the vehicle. Serial numbers are in various locations depending on the vehicle model.",
+   "checkability": "label",
+   "checkability_reason": "The owner can compare the model name on the vehicle sides and the serial number (prefix and range) with the notice's table without needing packaging or a receipt.",
+   "hazard": "The accelerator pedal spring can fail to return to idle when the pedal is released, posing a crash hazard.",
+   "what_to_do": "Stop using the golf car right away, even if it was repaired under a prior recall. Contact an authorized Yamaha Golf Car dealer (or Yamaha at 866-747-4027) to schedule a free replacement of the accelerator pedal spring assembly."
+  }
+ },
+ {
   "recall_id": 10287,
   "title": "BASDEHEN Brand Kitchen Faucets Recalled Due to Dangerous Lead Exposure for Young Children; Sold on Amazon.com by Chenfeng Store",
   "date": "2025-05-29",
@@ -43767,6 +43794,75 @@
    "checkability_reason": "The model name on the side and the serial number under the charger receptacle can be compared with the listed models and serial numbers.",
    "hazard": "Internal motor wiring can become damaged over time, which can cause the vehicle to move unintentionally and crash.",
    "what_to_do": "Stop using the vehicle immediately and check the serial number and model name. If affected, contact your dealer or Textron Specialized Vehicles at 888-525-6040 for a free repair."
+  }
+ },
+ {
+  "recall_id": 9752,
+  "title": "DR Power Equipment Recalls Tow-Behind Field & Brush Mowers Due to Fire and Burn Hazards",
+  "date": "2023-11-09",
+  "rules": {
+   "brand": "DR Power Equipment (also sold under the Generac brand)",
+   "product_type": "tow-behind field and brush mower",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "TB 25044B EN",
+     "upcs": [],
+     "serial_rule": "All serial numbers beginning with TB2, plus 3002188267 to 30024310751",
+     "date_rule": null
+    },
+    {
+     "model": "TB 25044B ENC",
+     "upcs": [],
+     "serial_rule": "30030052232 to 3004525033",
+     "date_rule": null
+    },
+    {
+     "model": "TB 25044B ENR",
+     "upcs": [],
+     "serial_rule": "3004734233, 3004835965, 3005064288, 3005471720, 3005548665, 3007678624, 3008122643",
+     "date_rule": null
+    },
+    {
+     "model": "TBM 20A ED TDVE OF1",
+     "upcs": [],
+     "serial_rule": "All serial numbers beginning with TB; in addition, 300275210",
+     "date_rule": null
+    },
+    {
+     "model": "TBM 20A EN TDVE OD3",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "TBM 20A EN TDVE OF3",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "TBM20AENTDVEOF3",
+     "upcs": [],
+     "serial_rule": "3002188263 to 3002490281",
+     "date_rule": null
+    },
+    {
+     "model": "TB 25044GENG",
+     "upcs": [],
+     "serial_rule": "3003540054 to 3004428691",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number"
+   ],
+   "label_location": "White label on the rear frame of the mower near the right rear tire",
+   "checkability": "label",
+   "checkability_reason": "The model and serial numbers are printed on a label on the mower's rear frame, so someone with the mower can compare them to the listed ranges.",
+   "hazard": "The exhaust pipe can break and cause excessive heat damage, posing fire and burn hazards.",
+   "what_to_do": "Stop using the recalled mower immediately and contact DR Power Equipment at 800-854-1565 or recalls@DRPower.com for a prorated refund or credit toward a new DR Power product."
   }
  },
  {
@@ -64886,6 +64982,106 @@
   }
  },
  {
+  "recall_id": 9167,
+  "title": "Usines Giant Factories Recalls Gas Water Heaters with Emerson Control Valves Due to Risk of Carbon Monoxide Poisoning",
+  "date": "2021-11-03",
+  "rules": {
+   "brand": "Giant",
+   "product_type": "gas water heater",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "UG40-38LFPV2-P1U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG40-40LFPV2-N1U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG50-38LFPV2-P1U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG50-38LFPV2-P2U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG50-38TFPDV1-N2U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG50-40LFPV2-N1U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG50-40LFPV2-N2U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG75-76MEPV1-N2U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    },
+    {
+     "model": "UG75-76MEPV1-P2U-US",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Emerson control valve date code between 1821 and 1839 (valve models 37H73A-301P1 natural gas, 37H74A-301P1 propane)"
+    }
+   ],
+   "identifiers_on_product": [
+    "water heater model number (nameplate)",
+    "Emerson control valve model number",
+    "control valve date code"
+   ],
+   "label_location": "Heater nameplate is near the Emerson gas control valve; the valve model number and date code are on a label on the right-hand side of the bracket holding the control valve to the water heater.",
+   "checkability": "label",
+   "checkability_reason": "The heater model number, valve model number and date code are all printed on labels on the heater, so a person can check the product itself.",
+   "hazard": "The control valve's power handle can short circuit and overheat, posing fire and burn hazards (the notice's title also cites carbon monoxide poisoning risk).",
+   "what_to_do": "Check the nameplate and the control valve label to see if your heater and valve match, then contact Giant at 800 363-9354 or recall@giantinc.com for a free valve replacement by a certified technician. Until it is repaired, have working carbon monoxide alarms outside sleeping areas and on every level of the home."
+  }
+ },
+ {
+  "recall_id": 9165,
+  "title": "Design Within Reach Recalls Arc Collection Furniture Due to Violation of the Federal Lead Paint Ban (Recall Alert)",
+  "date": "2021-10-28",
+  "rules": {
+   "brand": "Design Within Reach",
+   "product_type": "furniture (chairs, barstools and tables)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "No model numbers or serial numbers are given. Affected units are identified by SKU code on the packaging label: Arc Café Chair Frame (Graphite Blue 100193490, Sunrise Yellow 100193491, Ghost White 100193492); Arc Lounge Chair Frame (100193495, 100193496, 100193497); Arc Barstool Frame (100193498, 100193499, 100193500); Arc Café Table (100193502, 100193503, 100193504); Arc Coffee Table (100193505, 100193506, 100193507); Arc Bar Table (100193508, 100193509, 100193510), in the same Graphite Blue, Sunrise Yellow, Ghost White order.",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The SKU codes that identify affected pieces are on a white label on the product packaging, not on the furniture itself, so the packaging or purchase records are needed.",
+   "hazard": "Surface paint contains lead above the federal lead paint ban limit, risking lead poisoning, especially if ingested by young children.",
+   "what_to_do": "Stop using the furniture right away and check the SKU on the packaging label or your purchase records. Contact Design Within Reach at 800-338-2107 or recall_info@hermanmiller.com for return instructions and a full refund."
+  }
+ },
+ {
   "recall_id": 9162,
   "title": "Liberty Hardware Recalls Glass Cabinet Knobs Due to Laceration Hazard",
   "date": "2021-10-27",
@@ -78252,6 +78448,56 @@
    "checkability_reason": "The model and serial numbers are printed on a white label on the engine cover, so someone holding the product can compare them to the listed models and serial range.",
    "hazard": "The head of the trimmers and polesaws can keep rotating after the throttle is released, posing a laceration hazard.",
    "what_to_do": "Stop using the product immediately and check the model and serial number on the white engine-cover label. If it is affected, contact MTD Southwest at 888-848-6038 or www.mtdproducts.com for a free replacement."
+  }
+ },
+ {
+  "recall_id": 8799,
+  "title": "Polaris Recalls PRO XD and Ranger Utility Vehicles Due to Injury Hazard (Recall Alert)",
+  "date": "2020-04-16",
+  "rules": {
+   "brand": "Polaris",
+   "product_type": "utility vehicle (UTV)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "2019 PRO XD 4000D AWD",
+     "upcs": [],
+     "serial_rule": "Non-sequential VINs from 4XABEPD40K8940052 through 4XABEPD4XK8940172, 4XARRB990L8930682 through 4XARSW99XL8932306, 4XAT6A990L8881136 through 4XATAU99XL8884593, 3NSM4A570LE764085 through 3NSMAE57XLE767012, 3NSMAA500LE763806 through 3NSMAA50XLE768821, and 3NSMAAE40LE765283 through 3NSMAAE4XLE768742 (the notice lists these ranges for the models collectively)",
+     "date_rule": "Model year 2019"
+    },
+    {
+     "model": "2020 RANGER 500, 570 and 1000",
+     "upcs": [],
+     "serial_rule": "Non-sequential VINs from 4XABEPD40K8940052 through 4XABEPD4XK8940172, 4XARRB990L8930682 through 4XARSW99XL8932306, 4XAT6A990L8881136 through 4XATAU99XL8884593, 3NSM4A570LE764085 through 3NSMAE57XLE767012, 3NSMAA500LE763806 through 3NSMAA50XLE768821, and 3NSMAAE40LE765283 through 3NSMAAE4XLE768742 (the notice lists these ranges for the models collectively)",
+     "date_rule": "Model year 2020"
+    },
+    {
+     "model": "2020 RANGER CREW 570 and CREW XP 1000",
+     "upcs": [],
+     "serial_rule": "Non-sequential VINs from 4XABEPD40K8940052 through 4XABEPD4XK8940172, 4XARRB990L8930682 through 4XARSW99XL8932306, 4XAT6A990L8881136 through 4XATAU99XL8884593, 3NSM4A570LE764085 through 3NSMAE57XLE767012, 3NSMAA500LE763806 through 3NSMAA50XLE768821, and 3NSMAAE40LE765283 through 3NSMAAE4XLE768742 (the notice lists these ranges for the models collectively)",
+     "date_rule": "Model year 2020"
+    },
+    {
+     "model": "2020 RANGER EV",
+     "upcs": [],
+     "serial_rule": "Non-sequential VINs from 4XABEPD40K8940052 through 4XABEPD4XK8940172, 4XARRB990L8930682 through 4XARSW99XL8932306, 4XAT6A990L8881136 through 4XATAU99XL8884593, 3NSM4A570LE764085 through 3NSMAE57XLE767012, 3NSMAA500LE763806 through 3NSMAA50XLE768821, and 3NSMAAE40LE765283 through 3NSMAAE4XLE768742 (the notice lists these ranges for the models collectively)",
+     "date_rule": "Model year 2020"
+    },
+    {
+     "model": "2020 RANGER XP 1000",
+     "upcs": [],
+     "serial_rule": "Non-sequential VINs from 4XABEPD40K8940052 through 4XABEPD4XK8940172, 4XARRB990L8930682 through 4XARSW99XL8932306, 4XAT6A990L8881136 through 4XATAU99XL8884593, 3NSM4A570LE764085 through 3NSMAE57XLE767012, 3NSMAA500LE763806 through 3NSMAA50XLE768821, and 3NSMAAE40LE765283 through 3NSMAAE4XLE768742 (the notice lists these ranges for the models collectively)",
+     "date_rule": "Model year 2020"
+    }
+   ],
+   "identifiers_on_product": [
+    "vehicle identification number (VIN)"
+   ],
+   "label_location": "On a label affixed to the vehicle frame in the left front wheel well",
+   "checkability": "label",
+   "checkability_reason": "The owner can read the VIN from the label on the vehicle frame and compare it to the listed VIN ranges and model/year.",
+   "hazard": "Seat belts can fail, posing an injury risk to occupants in a collision or tip-over.",
+   "what_to_do": "Stop using the vehicle immediately and check its VIN against the recall ranges. If affected, contact a Polaris dealer to schedule a free inspection and repair, or call Polaris at 800-765-2747."
   }
  },
  {
@@ -95557,6 +95803,86 @@
   }
  },
  {
+  "recall_id": 8303,
+  "title": "Group Rossignol Recalls LOOK Pivot Ski Bindings Due to Fall Hazard",
+  "date": "2018-04-16",
+  "rules": {
+   "brand": "LOOK",
+   "product_type": "ski bindings",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "FCFA002",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA003",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA004",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA006",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA008",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA013",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA014",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA016",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA017",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    },
+    {
+     "model": "FCFA018",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes H7, I7 or J7, without the letter \"V\" stamped on the black plastic piece behind the turntable heel unit"
+    }
+   ],
+   "identifiers_on_product": [
+    "date code"
+   ],
+   "label_location": "On the bottom of the heel piece, stamped on the black plastic piece behind the turntable heel unit; rotate the turntable heel unit 90 degrees to view it",
+   "checkability": "label",
+   "checkability_reason": "The bindings are recognizable as LOOK Pivot, and the affected date codes (H7, I7 or J7, without a \"V\") are stamped on the heel piece, so someone holding the product can check.",
+   "hazard": "The heel piece can loosen and let the boot detach from the ski, posing a fall hazard.",
+   "what_to_do": "Stop using the recalled bindings immediately and contact LOOK at 888-243-6722 to arrange a free inspection and replacement."
+  }
+ },
+ {
   "recall_id": 8302,
   "title": "L.L.Bean Recalls Knife with Sheath Due to Laceration Hazard (Recall Alert)",
   "date": "2018-04-12",
@@ -104657,6 +104983,153 @@
   }
  },
  {
+  "recall_id": 8046,
+  "title": "Snowmobiles Recalled by Polaris Due to Crash Hazard (Recall Alert)",
+  "date": "2017-05-09",
+  "rules": {
+   "brand": "Polaris",
+   "product_type": "snowmobile",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "S17EFK8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFK6PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFK6PSL",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFK8PSA",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EGK8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EGM8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFS8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EGP8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFP8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFT8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFS8PSL",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EGK8PSL",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFK6PSA",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EGK8PSA",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFT8PSP",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFT8PSD",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFT8PSA",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFM8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFK8PSL",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EFN8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "S17EHP8PS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "VIN"
+   ],
+   "label_location": "Right side of the tunnel",
+   "checkability": "label",
+   "checkability_reason": "The model number is printed on the right side of the tunnel and every unit of the listed model-year 2017 models is recalled, so the owner can check the product itself (a VIN lookup at polaris.com is also offered).",
+   "hazard": "A weld on the steering post can separate, causing loss of steering control and a crash hazard.",
+   "what_to_do": "Stop using the snowmobile immediately and check the model number or VIN on the right side of the tunnel. If it is affected, contact Polaris at 800-765-2747 or www.polaris.com to schedule a free repair."
+  }
+ },
+ {
   "recall_id": 8044,
   "title": "Springs Window Fashions Recalls Lithium Batteries Sold with Motorized Window Coverings Due to Fire and Burn Hazards (Recall Alert)",
   "date": "2017-05-05",
@@ -107175,6 +107648,33 @@
    "checkability_reason": "The model number and lot number are printed on the back of the power supply, so a person can check for lot #150113 without any other documents.",
    "hazard": "The power supply cover can crack and detach, exposing electrical components and posing a shock hazard.",
    "what_to_do": "Stop using the power supply to power the lift chair right away and contact La-Z-Boy at 855-592-9087 or www.la-z-boy.com for a free replacement power supply."
+  }
+ },
+ {
+  "recall_id": 7974,
+  "title": "Sony Expands Recall of VAIO Laptop Computer Battery Packs Due to Burn and Fire Hazards (Recall Alert)",
+  "date": "2017-02-07",
+  "rules": {
+   "brand": "Sony",
+   "product_type": "laptop computer battery pack",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "VGP-BPS26",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "part number"
+   ],
+   "label_location": "On the back of the battery pack",
+   "checkability": "label",
+   "checkability_reason": "The recalled battery packs are identified by model number VGP-BPS26 and part numbers 1-853-237-11 or 1-853-237-21 printed on the back of the pack, so someone holding the battery can check it.",
+   "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards.",
+   "what_to_do": "Stop using the battery pack right away, power off the laptop, remove the battery and run the laptop on AC power only. Contact Sony at 888-476-6988 or www.sony.com (Support > Support Alerts) to get a free replacement."
   }
  },
  {
@@ -111086,6 +111586,128 @@
    "checkability_reason": "All units of the gray PoolEye PE12 alarm are recalled, and the siren is marked PoolEye, so the product can be recognized by appearance, though the PE12 and UPC are only on the manual and packaging.",
    "hazard": "The ON/OFF switch is reversed, so the alarm may fail to alert if a child enters the water.",
    "what_to_do": "Contact SmartPool right away for a free replacement alarm. Always supervise children in and around water."
+  }
+ },
+ {
+  "recall_id": 7862,
+  "title": "Advanced Sports International Recalls Bicycles Due to Fall Hazard",
+  "date": "2016-09-27",
+  "rules": {
+   "brand": "Fuji and Breezer",
+   "product_type": "bicycle",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "Absolute 1.3 Disc",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Absolute 1.7 Disc",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Absolute 1.7 Disc ST",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Absolute 2.1",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Addy 27.5 1.3",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Addy 27.5 1.5",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Addy 27.5 1.7",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Nevada 27.5 1.5",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Nevada 27.5 1.7",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Nevada 27.5 1.9",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Traverse 1.9 ST",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Police Special 29",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Downtown 3 ST",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Downtown 7+",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Downtown 7+ ST",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Downtown 8",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    },
+    {
+     "model": "Downtown 8 ST",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "2017 model year"
+    }
+   ],
+   "identifiers_on_product": [
+    "model name"
+   ],
+   "label_location": "Printed on the frame of the bicycle",
+   "checkability": "label",
+   "checkability_reason": "The model name is printed on the bicycle frame, so an owner can compare it to the list of recalled 2017 models.",
+   "hazard": "The top clamp of the seat post can crack, posing a fall hazard to the user.",
+   "what_to_do": "Stop riding the bicycle immediately and check the model name on the frame against the recalled list. If it matches, take it to a Breezer or Fuji dealer or contact Advanced Sports International at 888-286-6263 for a free replacement top seat clamp."
   }
  },
  {
