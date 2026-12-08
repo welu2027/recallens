@@ -35224,6 +35224,68 @@
   }
  },
  {
+  "recall_id": 10010,
+  "title": "Kawasaki USA Recalls Mule PRO 1000 Off-Highway Utility Vehicles Due to Fire Hazard",
+  "date": "2024-07-25",
+  "rules": {
+   "brand": "Kawasaki",
+   "product_type": "off-highway utility vehicle",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "KAT1000ARFNN / ARFNL",
+     "upcs": [],
+     "serial_rule": "VIN starting at JKAATCA12RB500001 (MULE PRO-FXT 1000 LE); the notice gives no end of range",
+     "date_rule": "Assembly date listed as 5/10/2023; sold June 2023 through April 2024"
+    },
+    {
+     "model": "KAF1000LRFNN/LRFNL",
+     "upcs": [],
+     "serial_rule": "VIN starting at JKAAFCL17RB500001 (MULE PRO-FX 1000 HD Edition); the notice gives no end of range",
+     "date_rule": "Assembly date listed as 5/16/2023; sold June 2023 through April 2024"
+    },
+    {
+     "model": "KAF1000MRFNN/MRFNL",
+     "upcs": [],
+     "serial_rule": "VIN starting at JKAAFCM19RB500001 (MULE PRO-FXR 1000); the notice gives no end of range",
+     "date_rule": "Assembly date listed as 5/23/2023; sold June 2023 through April 2024"
+    },
+    {
+     "model": "KAF1000NRFNN/NRFNL",
+     "upcs": [],
+     "serial_rule": "VIN starting at JKAAFCN10RB500001 (MULE PRO-FXR 1000 LE); the notice gives no end of range",
+     "date_rule": "Assembly date listed as 5/23/2023; sold June 2023 through April 2024"
+    },
+    {
+     "model": "KAT1000BRFNN/BRFNL",
+     "upcs": [],
+     "serial_rule": "VIN starting at JKAATCB14RB500001 (MULE PRO-FXT 1000 LE Camo); the notice gives no end of range",
+     "date_rule": "Assembly date listed as 5/10/2023; sold June 2023 through April 2024"
+    },
+    {
+     "model": "KAT1000CRFNN/CRFNL",
+     "upcs": [],
+     "serial_rule": "VIN starting at JKAATCC16RB500001 (MULE PRO-FXT 1000 LE Ranch Edition); the notice gives no end of range",
+     "date_rule": "Assembly date listed as 5/9/2023; sold June 2023 through April 2024"
+    },
+    {
+     "model": "KAT1000DRFNN/DRFNL",
+     "upcs": [],
+     "serial_rule": "VIN starting at JKAATCD18RB500001 (MULE PRO-FXT 1000 Platinum Ranch Edition); the notice gives no end of range",
+     "date_rule": "Assembly date listed as 5/9/2023; sold June 2023 through April 2024"
+    }
+   ],
+   "identifiers_on_product": [
+    "Vehicle Identification Number (VIN)"
+   ],
+   "label_location": "VIN is on the forward frame rail below the seat",
+   "checkability": "label",
+   "checkability_reason": "The VIN is printed on the vehicle's frame rail and the notice lists the model and VIN prefixes, so an owner can compare them directly, though the model name and code are printed in the owner's manual rather than on the vehicle.",
+   "hazard": "When starting the engine, improper combustion can occur, posing a fire hazard.",
+   "what_to_do": "Stop using the recalled vehicles immediately and contact a Kawasaki dealer to schedule a free repair (ECU reprogramming and sub-harness installation). Kawasaki is also contacting known purchasers directly; you can call 866-802-9381 or visit www.kawasaki.com/en-us/owner-center/recalls."
+  }
+ },
+ {
   "recall_id": 10005,
   "title": "CFMOTO Recalls ZFORCE 950 Recreational Off-Highway Vehicles (ROVs) Due to Crash and Tip-Over Hazards",
   "date": "2024-07-18",
@@ -66566,6 +66628,92 @@
    "checkability_reason": "The model name is printed on the top tube, so someone holding the bike can compare it to the list of 20 recalled Model Year 2021 models.",
    "hazard": "The bottom bracket can break during use, causing loss of control and fall and crash hazards.",
    "what_to_do": "Stop using the bicycle immediately and check the model name on the top tube against the recalled list. If it matches, contact Marin Bikes at 800-222-7557 or www.marinbikes.com for a free replacement bottom bracket and free repair."
+  }
+ },
+ {
+  "recall_id": 9124,
+  "title": "Hallmark Recalls Teethers Due to Choking Hazard",
+  "date": "2021-08-18",
+  "rules": {
+   "brand": "Hallmark",
+   "product_type": "wooden baby teether with plush or fabric attachment",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "1BBY4166",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1BBY4167",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1BBY4168",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1BBY4250",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1BBY4251",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1BBY4252",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1VTD1635",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1MJB3514",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1MJB3515",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1MJB3516",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    },
+    {
+     "model": "1MJB3517",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Date codes JUL15, 1117, 0618, 0719, or 1020 (manufactured 2015-2020)"
+    }
+   ],
+   "identifiers_on_product": [
+    "date code"
+   ],
+   "label_location": "Sewn-in white label on the teether",
+   "checkability": "label",
+   "checkability_reason": "The affected teethers carry a sewn-in white label with one of the listed date codes, and the 11 styles are described by appearance, so a person holding the product can check it.",
+   "hazard": "The finished wooden ring can break into small parts, posing a choking hazard.",
+   "what_to_do": "Immediately take the recalled teether away from children. Contact Hallmark at 800-425-5627 or www.hallmark.com/recall to receive a $25 gift card."
   }
  },
  {
@@ -114381,6 +114529,141 @@
    "checkability_reason": "The affected units can be identified by the batch code (six characters, starting with a number and ending in \"GY\") and the dial marking stamped on the product itself.",
    "hazard": "The warmers can overheat and catch fire.",
    "what_to_do": "Immediately unplug and stop using the warmer if it has \"Min\" or \"0\" on the dial and a batch code ending in \"GY\" on the underside. Complete the free replacement registration form at www.tommeetippee.us/bottle-warmer or call Mayborn at 844-340-3420."
+  }
+ },
+ {
+  "recall_id": 7772,
+  "title": "Sony Recalls VAIO Laptop Computer Battery Packs Due to Burn and Fire Hazards",
+  "date": "2016-06-15",
+  "rules": {
+   "brand": "Sony",
+   "product_type": "laptop computer battery pack",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "VGP-BPS26",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE15132CXW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513KCXS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE15134CXP",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513MCXB",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE15134CXS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513MCXW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE15134CXW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513MPXS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE15135CXW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513RCXB",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE151390X",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513RCXS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513APXS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513RCXW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513BCXS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513TCXW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE1513JCXW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "SVE171390X",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "battery pack model number",
+    "battery pack part number"
+   ],
+   "label_location": "Printed on the back of the battery pack",
+   "checkability": "label",
+   "checkability_reason": "The battery pack model number (VGP-BPS26) and part numbers (1-853-237-11 and 1-853-237-21) are printed on the back of the battery pack, so a person holding it can compare them to the notice.",
+   "hazard": "The lithium-ion battery packs can overheat, posing burn and fire hazards.",
+   "what_to_do": "Stop using the recalled battery pack, power off the laptop and remove the battery. Contact Sony Electronics at 888-476-6988 or www.sony.com for a free replacement, and use the laptop on AC power only until it arrives."
   }
  },
  {
