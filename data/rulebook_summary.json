@@ -1,9 +1,9 @@
 {
  "all": {
-  "recalls": 3354,
+  "recalls": 3358,
   "counts": {
-   "label": 1653,
-   "label_plus_website": 157,
+   "label": 1655,
+   "label_plus_website": 159,
    "needs_packaging_or_receipt": 248,
    "by_appearance": 1244,
    "unclear": 52
@@ -12,10 +12,10 @@
    "label": 49.3,
    "label_plus_website": 4.7,
    "needs_packaging_or_receipt": 7.4,
-   "by_appearance": 37.1,
-   "unclear": 1.6
+   "by_appearance": 37.0,
+   "unclear": 1.5
   },
-  "checkable_from_product": 86.4
+  "checkable_from_product": 86.3
  },
  "kids": {
   "recalls": 962,

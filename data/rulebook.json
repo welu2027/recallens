@@ -40266,6 +40266,45 @@
   }
  },
  {
+  "recall_id": 9868,
+  "title": "Polaris Recalls MATRYX Snowmobiles Equipped with PATRIOT 650 and 850 Engines Due to Injury Hazard (Recall Alert)",
+  "date": "2024-02-22",
+  "rules": {
+   "brand": "Polaris",
+   "product_type": "snowmobile",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "No VIN range given. Check the VIN on Polaris's website to see if it is included in a recall.",
+     "date_rule": "Model Year 2022: 650 MATRYX VOYAGEUR 146, 650/850 MATRYX INDY, 650/850 MATRYX SWITCHBACK, 650/850 MATRYX RMK. Model Year 2023: 650/850 MATRYX INDY, 650/850 MATRYX SWITCHBACK, 650 MATRYX VOYAGEUR 146, 650 MATRYX SKS 146, 650/850 MATRYX RMK. Model Year 2024: 850 MATRYX RMK. All have PATRIOT 650 or 850 engines. Sold October 2021 through June 2023."
+    },
+    {
+     "model": "1323613",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Primary (drive) clutch service part, electric start (e-start). This is a part number, not a model number."
+    },
+    {
+     "model": "1323614",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Primary (drive) clutch service part, manual start. This is a part number, not a model number."
+    }
+   ],
+   "identifiers_on_product": [
+    "VIN",
+    "model number"
+   ],
+   "label_location": "Right side of the vehicle's frame",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The VIN and model number are on the right side of the frame, and the notice tells owners to check the VIN on Polaris's recall website to see if it is included.",
+   "hazard": "The primary (drive) clutch can fail, so the clutch or its parts can separate from the vehicle and cause injury.",
+   "what_to_do": "Stop using the snowmobile right away. Contact Polaris or an authorized dealer (800-765-2747) to schedule a free primary clutch replacement, and check your VIN at polaris.com."
+  }
+ },
+ {
   "recall_id": 9854,
   "title": "BRS and BULin Liquid Fuel Bottles Recalled Due to Risk of Poisoning, Burn, and Flash Fire; Violation of the Children's Gasoline Burn Prevention Safety Act and the Portable Fuel Container Safety Act; Sold Exclusively on Amazon.com by WAOLi",
   "date": "2024-02-15",
@@ -59628,6 +59667,70 @@
   }
  },
  {
+  "recall_id": 9319,
+  "title": "Intimidator Recalls Intimidator and Mahindra Utility Vehicles (UTVs) Due to Crash Hazard",
+  "date": "2022-06-09",
+  "rules": {
+   "brand": "Intimidator, Mahindra",
+   "product_type": "utility vehicle (UTV)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "GC1K",
+     "upcs": [],
+     "serial_rule": "Intimidator vehicles: affected serial numbers are listed at www.intimidatorutv.com/recall/",
+     "date_rule": "Intimidator GC1K Classic model years 2018-2022; GC1K Crew and GC1K Truck model years 2019-2022"
+    },
+    {
+     "model": "750",
+     "upcs": [],
+     "serial_rule": "Intimidator vehicles: affected serial numbers are listed at www.intimidatorutv.com/recall/",
+     "date_rule": "Intimidator 750 Classic and Truck model years 2013-2022; 750 Crew model years 2014-2022"
+    },
+    {
+     "model": "800",
+     "upcs": [],
+     "serial_rule": "Intimidator vehicles: affected serial numbers are listed at www.intimidatorutv.com/recall/",
+     "date_rule": "Intimidator 800 Classic and Crew model years 2015-2018; 800 Enforcer model years 2016-2018"
+    },
+    {
+     "model": "1000",
+     "upcs": [],
+     "serial_rule": "Intimidator vehicles: affected serial numbers are listed at www.intimidatorutv.com/recall/",
+     "date_rule": "Intimidator 1000 Series Diesel Classic, Crew and Truck model years 2013-2022"
+    },
+    {
+     "model": "750",
+     "upcs": [],
+     "serial_rule": "Mahindra vehicles: serial numbers 000000 through 010545",
+     "date_rule": "Mahindra 750 Classic, Crew and Truck model years 2015-2020"
+    },
+    {
+     "model": "TGB",
+     "upcs": [],
+     "serial_rule": "Mahindra vehicles: serial numbers 000000 through 010545",
+     "date_rule": "Mahindra TGB Classic and Crew model years 2015-2020"
+    },
+    {
+     "model": "1000",
+     "upcs": [],
+     "serial_rule": "Mahindra vehicles: serial numbers 000000 through 010545",
+     "date_rule": "Mahindra 1000 Diesel Classic, Crew and Truck model years 2015-2020"
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name on front grill",
+    "model series on rear-side panels",
+    "vehicle identification number (VIN)"
+   ],
+   "label_location": "VIN label inside the glove box, inside the hood compartment, and below the driver's seat",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The VIN on the vehicle can be checked against the Mahindra serial range (000000-010545), but Intimidator serial numbers must be looked up at www.intimidatorutv.com/recall/.",
+   "hazard": "The throttle cable can freeze in cold temperatures and stick, causing brake failure and a crash hazard; some 2022 Intimidator GC1K vehicles can also exceed 15 mph with the seatbelt disengaged.",
+   "what_to_do": "Stop using the recalled UTV immediately and contact an Intimidator or Mahindra authorized dealer to schedule a free repair and, if applicable, a speed limiter software update."
+  }
+ },
+ {
   "recall_id": 9316,
   "title": "Asweets Recalls Wood Baby Activity Push Walkers Due to Strangulation Hazard",
   "date": "2022-06-02",
@@ -59810,6 +59913,140 @@
    "checkability_reason": "The notice says only units with serial numbers beginning 21H05 or 21H06 are affected, and the serial number is printed inside the battery compartment, so someone holding the unit can check it.",
    "hazard": "The toggle switch can separate and stop the transceiver from switching to search mode, making it hard to find a buried skier, which can cause severe injury or death.",
    "what_to_do": "Stop using the Tracker4 right away if its serial number begins with 21H05 or 21H06. Contact Backcountry Access at 800-670-8735 or www.backcountryaccess.com for a prepaid shipping label and a free replacement."
+  }
+ },
+ {
+  "recall_id": 9313,
+  "title": "Electrolux Recalls Frigidaire and Electrolux Refrigerators Due to Choking Hazard from Ice Maker",
+  "date": "2022-06-02",
+  "rules": {
+   "brand": "Frigidaire / Electrolux",
+   "product_type": "refrigerator with ice maker",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "PRMC2285AF",
+     "upcs": [
+      "012505647147"
+     ],
+     "serial_rule": "1K90974428 - 1K21374177",
+     "date_rule": null
+    },
+    {
+     "model": "ERMC2295AS",
+     "upcs": [
+      "012505647154"
+     ],
+     "serial_rule": "1K91272383 - 1K21374610",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2323AB",
+     "upcs": [
+      "012505647864"
+     ],
+     "serial_rule": "4A11005907 - 4A21110079",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2323AW",
+     "upcs": [
+      "012505647871"
+     ],
+     "serial_rule": "4A11010081 - 4A21112264",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2323AD",
+     "upcs": [
+      "012505647888"
+     ],
+     "serial_rule": "4A11314335 - 4A21112489",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2323AS",
+     "upcs": [
+      "012505647857"
+     ],
+     "serial_rule": "4A11005673 - 4A21201870",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2333AS",
+     "upcs": [
+      "012505647895"
+     ],
+     "serial_rule": "4A11317863 - 4A21112732",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2623AB",
+     "upcs": [
+      "012505647727"
+     ],
+     "serial_rule": "4A12104890 - 4A21204442",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2623AW",
+     "upcs": [
+      "012505647734"
+     ],
+     "serial_rule": "4A12012169 - 4A12012280",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2623AD",
+     "upcs": [
+      "012505647741"
+     ],
+     "serial_rule": "4A12219737 - 4A20906066",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2623AS",
+     "upcs": [
+      "012505647710"
+     ],
+     "serial_rule": "4A04409324 - 4A21200876",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS2633AS",
+     "upcs": [
+      "012505648762"
+     ],
+     "serial_rule": "4A12012169 - 4A13402496",
+     "date_rule": null
+    },
+    {
+     "model": "FRSS26L3AF",
+     "upcs": [
+      "012505647925"
+     ],
+     "serial_rule": "4A11203977 - 4A21116296",
+     "date_rule": null
+    },
+    {
+     "model": "FFHI1835VS",
+     "upcs": [
+      "012505646805"
+     ],
+     "serial_rule": "BA92424713 - BA21210491",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name",
+    "model number",
+    "serial number"
+   ],
+   "label_location": "On a label on the right panel in the interior of the refrigerator compartment",
+   "checkability": "label",
+   "checkability_reason": "The model and serial number are printed on a label inside the refrigerator, and the notice lists the affected models with their serial number ranges.",
+   "hazard": "The ice level detector arm in the ice maker can break into pieces and fall into the ice bucket, posing a choking hazard.",
+   "what_to_do": "Stop using the ice maker right away, empty the ice bucket, and check the label inside the refrigerator against the listed models and serial ranges. If your unit is affected, contact Electrolux at 833-840-5926 or www.icemakerrecall.com to schedule a free ice maker replacement."
   }
  },
  {
@@ -79163,6 +79400,148 @@
    "checkability_reason": "The model number (4, 5 or 6) is printed on the bike's top tube, and the notice lists no serial or date restrictions, so someone holding the bike can check it.",
    "hazard": "The front fork can loosen and detach, posing fall and injury risks to the rider.",
    "what_to_do": "Stop using the bike right away and contact woom bike USA (855-966-6872 or usa@woombikes.com) for a free front fork repair kit with installation instructions."
+  }
+ },
+ {
+  "recall_id": 8779,
+  "title": "Plant Therapy Recalls Wintergreen Essential Oils and Essential Oil Blends with Wintergreen Due to Failure to Meet Child Resistant Packaging Requirement; Risk of Poisoning (Recall Alert)",
+  "date": "2020-03-19",
+  "rules": {
+   "brand": "Plant Therapy",
+   "product_type": "essential oil (wintergreen and wintergreen-containing blends)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [
+      "610256943879"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "609224262821"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912011082"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912010061"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912021562"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912000543"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "610256944296"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912022699"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912010764"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912022842"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912022859"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "609224263347"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912022903"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912022910"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    },
+    {
+     "model": null,
+     "upcs": [
+      "680912010795"
+     ],
+     "serial_rule": null,
+     "date_rule": "Sold prior to September 20, 2019"
+    }
+   ],
+   "identifiers_on_product": [
+    "product name",
+    "bottle volume",
+    "UPC code"
+   ],
+   "label_location": "Product name and volume are on the front of the bottle label; UPC codes are printed on the back of the label.",
+   "checkability": "label",
+   "checkability_reason": "The product name, size and UPC printed on the bottle label identify the recalled bottles, with no need for packaging or a receipt.",
+   "hazard": "The oils contain methyl salicylate but are not in child-resistant packaging, posing a poisoning risk if swallowed by young children.",
+   "what_to_do": "Immediately store the bottles out of children's reach. Contact Plant Therapy at 800-917-6577 or cs@planttherapy.com for a free replacement child-resistant cap."
   }
  },
  {
