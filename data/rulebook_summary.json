@@ -1,38 +1,38 @@
 {
  "all": {
-  "recalls": 3358,
+  "recalls": 3375,
   "counts": {
-   "label": 1655,
-   "label_plus_website": 159,
-   "needs_packaging_or_receipt": 248,
-   "by_appearance": 1244,
+   "label": 1661,
+   "label_plus_website": 161,
+   "needs_packaging_or_receipt": 249,
+   "by_appearance": 1252,
    "unclear": 52
   },
   "percent": {
-   "label": 49.3,
-   "label_plus_website": 4.7,
+   "label": 49.2,
+   "label_plus_website": 4.8,
    "needs_packaging_or_receipt": 7.4,
-   "by_appearance": 37.0,
+   "by_appearance": 37.1,
    "unclear": 1.5
   },
   "checkable_from_product": 86.3
  },
  "kids": {
-  "recalls": 962,
+  "recalls": 970,
   "counts": {
-   "label": 419,
+   "label": 421,
    "label_plus_website": 9,
-   "needs_packaging_or_receipt": 72,
-   "by_appearance": 456,
+   "needs_packaging_or_receipt": 73,
+   "by_appearance": 461,
    "unclear": 6
   },
   "percent": {
-   "label": 43.6,
+   "label": 43.4,
    "label_plus_website": 0.9,
    "needs_packaging_or_receipt": 7.5,
-   "by_appearance": 47.4,
+   "by_appearance": 47.5,
    "unclear": 0.6
   },
-  "checkable_from_product": 91.0
+  "checkable_from_product": 90.9
  }
 }

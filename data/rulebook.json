@@ -1,5 +1,468 @@
 [
  {
+  "recall_id": 11097,
+  "title": "Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Magnecron",
+   "product_type": "magnetic fidget jewelry (bracelets and necklaces)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Magnecron MAGLEV fidget bracelets and necklaces (original and gold-plated) are recalled, with no model, serial or date codes, so they can be recognized by their appearance and name.",
+   "hazard": "High-powered magnets can break apart or detach and be swallowed, causing intestinal perforation, blockage, blood poisoning and death.",
+   "what_to_do": "Stop using the jewelry immediately and email Magnicore Laboratories for a full refund. A pre-paid shipping label will be provided to return the product."
+  }
+ },
+ {
+  "recall_id": 11088,
+  "title": "Make Believe Ideas Recalls ‘I Spy a Fly!’ Board Books Due to Choking Hazard",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Make Believe Ideas",
+   "product_type": "board book",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "ISBN"
+   ],
+   "label_location": "Below the barcode on the back cover of the book",
+   "checkability": "label",
+   "checkability_reason": "The recalled books are identified by ISBN 9781836422594 or 9781836427131 printed below the barcode on the back cover, so a person holding the book can check it.",
+   "hazard": "The fly's plastic wings on the last page can detach when pulled, posing a choking hazard to small children.",
+   "what_to_do": "Stop using the book immediately and keep it away from children. Pull off the wings, cut each into four pieces, photograph the 16 pieces on or next to the last page, dispose of them out of children's reach, and submit the photos to Make Believe Ideas for a full refund."
+  }
+ },
+ {
+  "recall_id": 11090,
+  "title": "Coleman Recalls Camping Stoves Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Coleman",
+   "product_type": "2 burner camping stove",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "424",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "425",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number"
+   ],
+   "label_location": "On the label on the front of the stoves",
+   "checkability": "label",
+   "checkability_reason": "All units of models 424 and 425 are affected, and the model number is printed on the label on the front of the stove, so a person holding the stove can tell.",
+   "hazard": "The valve assembly within the fuel tank can fail and let excess fuel around the burners, risking serious injury or death from fire and burns.",
+   "what_to_do": "Stop using the stove immediately and register at https://recall.coleman.com/. Then request a free repair kit or a prepaid shipping label to send the tank and valve assembly in for a free repair."
+  }
+ },
+ {
+  "recall_id": 11091,
+  "title": "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "FIODAY",
+   "product_type": "children's bicycle helmet (sold in helmet and pads sets)",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "size (S) printed on a sticker inside the helmet"
+   ],
+   "label_location": "Sticker inside the helmet (shows size only)",
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The identifying codes X004YJZYW3 or X004YK9TTV are printed on the product packaging, not on the helmet, and the sticker inside the helmet shows only the size, so the box is needed to confirm.",
+   "hazard": "The helmets fail to meet the mandatory bicycle helmet standard (impact attenuation, positional stability, labeling, certification) and may not protect in a crash, risking serious injury or death from head injury.",
+   "what_to_do": "Stop using the helmets immediately and contact Min Deal at FIODAYrecall@outlook.com for a full refund. Destroy the helmet by cutting the straps, send a photo of it to that email, then dispose of it; the knee and elbow pads can still be used."
+  }
+ },
+ {
+  "recall_id": 11096,
+  "title": "Bestway Recalls Certain Bestway and Coleman Above-Ground Pools with Compression Straps Due to Drowning Hazard",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Bestway",
+   "product_type": "above-ground pool",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "pool brand",
+    "model name"
+   ],
+   "label_location": "Printed on the pool liner on the outside of the pool",
+   "checkability": "label",
+   "checkability_reason": "The notice says the pool brand and model (Power Steel, Steel Pro, Steel Pro MAX, APX 365, Coleman-licensed Power Steel; 48- or 52-inch wall height) are printed on the outside of the pool liner, so an owner can check the pool itself.",
+   "hazard": "The compression strap on the inside of the pool legs can create a foothold, letting a child climb into the pool and creating a drowning hazard.",
+   "what_to_do": "Contact Bestway at (888) 875-5620 or InsideStrapRecall@bestwaycorp.us for a free repair kit. Until it is installed, keep children from reaching the pool unattended or drain the pool."
+  }
+ },
+ {
+  "recall_id": 11089,
+  "title": "Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Nutribullet",
+   "product_type": "personal blender",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "\"Nutribullet\" printed on the front of the base",
+    "\"600W\" or \"900W\" embossed on the underside of the base"
+   ],
+   "label_location": "\"Nutribullet\" on the front of the blender base; \"600W\" or \"900W\" embossed on the underside",
+   "checkability": "by_appearance",
+   "checkability_reason": "All Nutribullet 600 and 900 series blenders are recalled and can be recognized by the Nutribullet name on the base and the 600W or 900W embossing on the underside; no model, serial, or date codes are given, and only the damage inspection of the cup rim determines whether a replacement is offered.",
+   "hazard": "The blender can over-pressurize and the cup and blade assembly can forcibly separate when the cup rim is damaged, causing burn and laceration injuries.",
+   "what_to_do": "Inspect the cup rim for indentations or notches; if damaged, stop using the blender immediately, keep the cup, and register at www.600-900w-blenderrecall.expertinquiry.com with a photo to get a free replacement cup. Contact Capital Brands at 866-204-6110 for more information."
+  }
+ },
+ {
+  "recall_id": 11092,
+  "title": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "HALO",
+   "product_type": "power bank",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "HAL-PBK-0060",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HAL-PBK-0061",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HAL-PBK-0062",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HAL-PBK-0063",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HAL-PBK-0064",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HAL-PBK-0085",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HAL-PBK-0086",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "HAL-PBK-0087",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "Halo logo"
+   ],
+   "label_location": "Model is on an attached label; the Halo logo is printed on the front of the power bank.",
+   "checkability": "label",
+   "checkability_reason": "All units of the listed models are affected, and the model number is on a label attached to the power bank, so a person holding the product can check it against the list.",
+   "hazard": "The lithium-ion battery can overheat and ignite, risking serious injury or death from fire or burns.",
+   "what_to_do": "Stop using the power bank immediately and contact Alliance Sports Group for a free replacement. Write \"Recalled\" on it in permanent marker, submit a photo at Halo.acgbrands.com/en_US/contact.html#recall, then dispose of it as hazardous lithium-ion battery waste (not in trash or curbside recycling)."
+  }
+ },
+ {
+  "recall_id": 11094,
+  "title": "Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Quince",
+   "product_type": "electric salt and pepper mills",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "\"S\" or \"P\" printed on top of the mill"
+   ],
+   "label_location": "On the top of the mills",
+   "checkability": "by_appearance",
+   "checkability_reason": "All Quince electric stainless-steel salt and pepper mills are recalled, and they can be recognized by their described appearance and the S or P printed on top, with no model or serial codes needed.",
+   "hazard": "The mills can overheat during use, posing a risk of serious burn and fire injury.",
+   "what_to_do": "Stop using the mills immediately and contact Quince for a full refund. You will be asked to write \"RECALL\" on the front of the mills, disassemble them, and upload a photo of the marked mills in the trash to Quince.com/recalls."
+  }
+ },
+ {
+  "recall_id": 11093,
+  "title": "BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "BRIGHTZ",
+   "product_type": "bicycle lighted tassels",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "I2731",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "I2731-AM",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number"
+   ],
+   "label_location": "Printed on the back of the recalled StreamerBrightz lighted tassels (the packaging label also lists the model numbers on its back)",
+   "checkability": "label",
+   "checkability_reason": "All units of models I2731 and I2731-AM are affected, and the model number is printed on the back of the product, so the product alone is enough to check.",
+   "hazard": "The coin batteries are easily accessible to children and the product lacks the warnings required under Reese's Law, so swallowing a battery can cause serious injury, internal chemical burns, or death.",
+   "what_to_do": "Stop using the tassels immediately and keep them away from children. Contact BRIGHTZ for a full refund and a prepaid shipping label to return the product."
+  }
+ },
+ {
+  "recall_id": 11099,
+  "title": "OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Olliege",
+   "product_type": "LED finger light toys",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Olliege Halloween LED Finger Lights 12-piece set are recalled, and the notice describes the product's appearance (six colors, Halloween-themed patterns) without any model, serial or date codes.",
+   "hazard": "The toys have easily accessible button cell batteries that can cause serious injury or death, including internal chemical burns, if swallowed by children.",
+   "what_to_do": "Stop using the finger lights immediately, take them away from children, and email Olliege at lnbeywrecall@outlook.com for a full refund. Send a photo of the finger lights in the trash to that address, then dispose of them, following local hazardous waste procedures for the button cell batteries."
+  }
+ },
+ {
+  "recall_id": 11100,
+  "title": "Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Oitnlaughter",
+   "product_type": "LED finger light toys",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "DM0004",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": "Labels on the outer packaging show \"Oitnlaughter\" and \"DM0004\"",
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the 36-piece Oitnlaughter Video Game LED Finger Lights set are recalled and can be recognized by their description and the brand and DM0004 on the outer packaging labels, with no serial or date codes needed.",
+   "hazard": "The toys contain button cell batteries that children can easily access, and swallowing them can cause serious internal chemical burns or death.",
+   "what_to_do": "Stop using the finger lights immediately and take them away from children. Email Oitnlaughter at delightmi@outlook.com for a full refund, sending a photo of the finger lights in the trash, then dispose of them following local hazardous waste procedures for batteries."
+  }
+ },
+ {
+  "recall_id": 11087,
+  "title": "SRAM Recalls RockShox ZEB Bicycle Forks Due to Risk of Serious Injury or Death from Crash and Fall Hazards",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "RockShox",
+   "product_type": "bicycle fork",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "Serial numbers ranging from 07T6 to 42T6",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "serial number"
+   ],
+   "label_location": "On the back of the fork crown",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The notice says to enter the serial number printed on the back of the fork crown in the look-up tool on SRAM's website, and it also gives the affected serial range 07T6 to 42T6.",
+   "hazard": "The forks can lose air pressure, causing the rider to lose control and risking serious injury or death from a crash or fall.",
+   "what_to_do": "Stop using any bicycle with the recalled fork immediately and take it to a SRAM dealer for a free repair. Check your fork's serial number at https://www.sram.com/en/dealer-locator."
+  }
+ },
+ {
+  "recall_id": 11086,
+  "title": "SHEIN Distribution Corporation Recalls Magnetic Balls Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "SHEIN",
+   "product_type": "magnetic sensory fidget ball set",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable Magnetic Sensory Fidget Ball Set (eight purple silicone balls with a black zippered case) are recalled, and the only identifier, SKU sl25061271077778764, is printed on the packaging rather than on the product itself.",
+   "hazard": "The sets contain high-powered magnets that violate the mandatory toy standard; if swallowed they can cause intestinal injury, blood poisoning and death.",
+   "what_to_do": "Stop using the sets immediately, take them away from children and contact SHEIN for a full refund. You will be asked to confirm that you disposed of the toys to get the refund."
+  }
+ },
+ {
+  "recall_id": 11098,
+  "title": "Trek Bicycle Recalls Marlin Bicycles Due to Risk of Serious Injury from Fall Hazard",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": "Trek",
+   "product_type": "bicycle",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "Marlin 4",
+     "upcs": [],
+     "serial_rule": "Serial number begins with WTU; confirm with the serial number look-up tool",
+     "date_rule": "Model year 2026 and 2027"
+    },
+    {
+     "model": "Marlin 5",
+     "upcs": [],
+     "serial_rule": "Serial number begins with WTU; confirm with the serial number look-up tool",
+     "date_rule": "Model year 2026 and 2027"
+    },
+    {
+     "model": "Marlin 6",
+     "upcs": [],
+     "serial_rule": "Serial number begins with WTU; confirm with the serial number look-up tool",
+     "date_rule": "Model year 2026 and 2027"
+    },
+    {
+     "model": "Marlin 7",
+     "upcs": [],
+     "serial_rule": "Serial number begins with WTU; confirm with the serial number look-up tool",
+     "date_rule": "Model year 2026 and 2027"
+    }
+   ],
+   "identifiers_on_product": [
+    "serial number",
+    "Trek name on downtube",
+    "Marlin name on top tube"
+   ],
+   "label_location": "Serial number is on the bottom bracket near the crankset, underneath the bicycle between the pedals",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The serial number printed on the bike's bottom bracket must be entered into Trek's online look-up tool to confirm whether the bike is included in the recall.",
+   "hazard": "A crack can form in the head tube, allowing the fork to separate from the frame and causing a fall with risk of serious injury.",
+   "what_to_do": "Stop using the bike immediately and check its serial number (begins with WTU) in Trek's look-up tool. If it is included, take it to an authorized Trek dealer for a free replacement bicycle of similar value."
+  }
+ },
+ {
+  "recall_id": 11095,
+  "title": "The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+  "date": "2026-12-10",
+  "rules": {
+   "brand": null,
+   "product_type": "water bead squishy bun toy",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "TC-613",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "02176-7",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of both models are recalled and the notice describes them by appearance (translucent glittery squishy bun with a cartoon face in a tan bamboo-steamer-shaped container; 'Glow in dark' on the package label for TC-613, unicorn horn and ears for 02176-7), with no serial or date codes involved.",
+   "hazard": "The water beads inside expand larger than the mandatory toy standard allows, creating a risk of ingestion, choking, intestinal obstruction and death for children.",
+   "what_to_do": "Stop using the toys immediately and write 'RECALLED' in permanent marker on the bun and its tan container. Email a photo of the marked toys in the trash to tshirtsguys@gmail.com for a full refund, then dispose of them."
+  }
+ },
+ {
   "recall_id": 11082,
   "title": "LeMieux Recalls Children’s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
   "date": "2026-12-03",
@@ -38783,6 +39246,30 @@
   }
  },
  {
+  "recall_id": 9914,
+  "title": "Zazaba International Recalls Grão de Gente Crib Bumpers Due to Suffocation Hazard; Violation of Federal Crib Bumper Ban; Sold Exclusively on Zazaba.com",
+  "date": "2024-04-04",
+  "rules": {
+   "brand": "Grão de Gente",
+   "product_type": "padded crib bumper (in crib bedding sets)",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "The notice lists SKUs and product names but no model, serial or date codes, and padded crib bumpers are a banned product type; the only marking mentioned is a 'Grão de gente' tag sewn onto some pieces of each set.",
+   "hazard": "Infants can suffocate if they roll or move onto the padded crib bumper in a position that blocks breathing.",
+   "what_to_do": "Stop using the crib bumper immediately. Contact Zazaba International Inc. (855-425-4640 or recall@graodegente.com) for disposal instructions and a full refund."
+  }
+ },
+ {
   "recall_id": 9904,
   "title": "BJ's Wholesale Club Recalls Berkley Jensen Citronella 72-inch Tiki Torches Due to Burn Hazard",
   "date": "2024-03-28",
@@ -57426,6 +57913,39 @@
    "checkability_reason": "The notice lists no model, serial or date codes on the seat itself; the only identifier, 'Baby Bath Seat, X002TS8NDN and Made in China', is printed on the packaging, and the seat is otherwise described only by its navy blue and orange color and its Amazon sale (May-Nov 2021).",
    "hazard": "The seats fail the federal infant bath seat standard (stability and leg openings) and can tip over, posing a drowning hazard to babies.",
    "what_to_do": "Stop using the bath seat immediately. Email Yuboloo at suiwenlu1009@sina.com for a pre-paid return label and a full refund."
+  }
+ },
+ {
+  "recall_id": 9383,
+  "title": "Snow Joe Recalls Sun Joe® Cordless Lawn Mowers Due to Laceration Hazard",
+  "date": "2022-09-01",
+  "rules": {
+   "brand": "Sun Joe",
+   "product_type": "cordless lawn mower",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "24V-X2-17LM",
+     "upcs": [],
+     "serial_rule": "Serial numbers in these ranges: 0200920000001-0200920000366; 0200930000001-0200930003294; 0200940000001-0200940002196; 0219250000001-0219250000366; 0219260000001-0219260000366; 0219270000001-0219270000366; 0256230000001-0256230001830; 0258410000001-0258410001464; 0258420000001-0258420001830; 0260770000001-0260770001830; 0260860000001-0260860000732; 0262090000001-0262090002196; 0262860000001-0262860001464; 0262870000001-0262870000366; 0264540000001-0264540000366; 0264550000001-0264550000366; 0264560000001-0264560000366; 0264570000001-0264570000366; 0264580000001-0264580000366; 0302830000001-0302830000366; 0328140000001-0328140000366; 0328150000001-0328150000366; 0328160000001-0328160000366; 0328170000001-0328170000366; 0328180000001-0328180000366; 0328190000001-0328190000366; 0332730000001-0332730000366; 0332740000001-0332740000366; 0332750000001-0332750000366; 0332760000001-0332760000366; 0332770000001-0332770000366; 0332790000001-0332790000366; 0332800000001-0332800000366; 0332810000001-0332810000366; 0332820000001-0332820000366; 0332830000001-0332830000366; 0334620000001-0334620001098; 0200920000367-0200920000732; 0238630000001-0238630000366; 0260850000001-0260850000366; 0334560000001-0334560000350; 0357320000001-0357320000420",
+     "date_rule": null
+    },
+    {
+     "model": "24V-X2-17LM-CT",
+     "upcs": [],
+     "serial_rule": "Serial numbers in these ranges: 0200920000001-0200920000366; 0200930000001-0200930003294; 0200940000001-0200940002196; 0219250000001-0219250000366; 0219260000001-0219260000366; 0219270000001-0219270000366; 0256230000001-0256230001830; 0258410000001-0258410001464; 0258420000001-0258420001830; 0260770000001-0260770001830; 0260860000001-0260860000732; 0262090000001-0262090002196; 0262860000001-0262860001464; 0262870000001-0262870000366; 0264540000001-0264540000366; 0264550000001-0264550000366; 0264560000001-0264560000366; 0264570000001-0264570000366; 0264580000001-0264580000366; 0302830000001-0302830000366; 0328140000001-0328140000366; 0328150000001-0328150000366; 0328160000001-0328160000366; 0328170000001-0328170000366; 0328180000001-0328180000366; 0328190000001-0328190000366; 0332730000001-0332730000366; 0332740000001-0332740000366; 0332750000001-0332750000366; 0332760000001-0332760000366; 0332770000001-0332770000366; 0332790000001-0332790000366; 0332800000001-0332800000366; 0332810000001-0332810000366; 0332820000001-0332820000366; 0332830000001-0332830000366; 0334620000001-0334620001098; 0200920000367-0200920000732; 0238630000001-0238630000366; 0260850000001-0260850000366; 0334560000001-0334560000350; 0357320000001-0357320000420",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number"
+   ],
+   "label_location": "White label on the ejector flap",
+   "checkability": "label",
+   "checkability_reason": "The model and serial numbers are printed on a white label on the ejector flap and can be compared against the listed serial number ranges.",
+   "hazard": "The mower blade can detach unexpectedly, posing a laceration hazard.",
+   "what_to_do": "Immediately stop using the mower and contact Snow Joe at 800-641-2917 or recalls@snowjoe.com for instructions on how to check whether it is included and how to inspect and secure the blade."
   }
  },
  {
