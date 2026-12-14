@@ -88443,6 +88443,240 @@
   }
  },
  {
+  "recall_id": 8546,
+  "title": "Kids II Recalls All Rocking Sleepers Due to Reports of Deaths",
+  "date": "2019-04-26",
+  "rules": {
+   "brand": "Kids II",
+   "product_type": "infant rocking sleeper",
+   "for_children": true,
+   "affected": [
+    {
+     "model": "10081",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10126",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10127",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10148",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10178",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10289",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10292",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10320",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10380",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10568",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10729",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10872",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10888",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "10890",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11021",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11022",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11063",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11164",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11171",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11357",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11429",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11714",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11792",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11894",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11895",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "11962",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "12115",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60130",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60131",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60163",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60327",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60328",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60331",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60401",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60600",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "60635",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All Kids II Rocking Sleepers are recalled regardless of model, so any unit of this recognizable product type is affected; the notice mentions no printed codes needed.",
+   "hazard": "Infants have died in the Rocking Sleepers after rolling from their back to their stomach while unrestrained, or under other circumstances.",
+   "what_to_do": "Stop using the Rocking Sleeper immediately and contact Kids II at 1-866-869-7954 or www.kids2.com for a refund or voucher."
+  }
+ },
+ {
   "recall_id": 8544,
   "title": "Ruggable Recalls Shag Rugs Due to Violation of Federal Flammability Standard (Recall Alert)",
   "date": "2019-04-25",
