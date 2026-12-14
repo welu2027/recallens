@@ -116,8 +116,11 @@ for run in range(1, args.runs + 1):
         top = [c["entry"]["recall_id"] for c in out["candidates"][:1]]
         hit = out["verdict"] != match.NO_MATCH and rid in top
         caught += hit
+        top_score = out["candidates"][0]["score"] if out["candidates"] else 0.0
         results.append({"recall_id": rid, "title": title, "image": url, "read": reading,
-                        "verdict": out["verdict"], "hit": hit, "in_rulebook": rid in in_book})
+                        "verdict": out["verdict"], "hit": hit, "in_rulebook": rid in in_book,
+                        "score": top_score, "legibility": reading.get("legibility"),
+                        "top_id": top[0] if top else None})
         print(f"  run {run} {'CAUGHT' if hit else 'missed'}  {out['verdict']:15s} {title[:60]}")
     for f in negatives:
         try:
@@ -129,7 +132,9 @@ for run in range(1, args.runs + 1):
         out = match.verdict(reading, book)
         alarm = out["verdict"] != match.NO_MATCH
         alarms += alarm
-        results.append({"negative": f.name, "read": reading, "verdict": out["verdict"], "false_alarm": alarm})
+        results.append({"negative": f.name, "read": reading, "verdict": out["verdict"], "false_alarm": alarm,
+                        "score": out["candidates"][0]["score"] if out["candidates"] else 0.0,
+                        "legibility": reading.get("legibility")})
         print(f"  run {run} {'FALSE ALARM' if alarm else 'ok'}  {f.name}")
     n_pos = sum(1 for r in results if "hit" in r)
     n_neg = sum(1 for r in results if "false_alarm" in r)

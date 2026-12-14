@@ -13,6 +13,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 DEFAULT_MODEL = os.getenv("RECALLENS_MODEL", "claude-sonnet-5-5")
+TRANSLATE_MODEL = os.getenv("RECALLENS_TRANSLATE_MODEL", "claude-haiku-5-5")  # cheaper model for translations
 MAX_SIDE = 1568  # longest image side sent to the model; keeps cost down without losing small print
 
 _client = None
