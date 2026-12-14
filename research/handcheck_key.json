@@ -1,0 +1,302 @@
+{
+ "10945": {
+  "checkability": "by_appearance",
+  "reason": "All units of the recognizable Squeezy Dumplings toy (translucent squishy balls with cartoon faces in a tan bamboo-steamer-shaped container) are recalled, and the product has no markings, so identification is by appearance.",
+  "for_children": true
+ },
+ "7754": {
+  "checkability": "label",
+  "reason": "The model number is printed on the specification label on the blower assembly, and any fan with a listed model number is affected.",
+  "for_children": false
+ },
+ "7967": {
+  "checkability": "by_appearance",
+  "reason": "All units of the named Safford and Lakeview bar chair models (brown aluminum frame, beige sling fabric, 360-degree swivel, sold in sets of four) are affected, and the notice mentions no printed codes needed to tell them apart.",
+  "for_children": false
+ },
+ "8232": {
+  "checkability": "by_appearance",
+  "reason": "All Multipro Baby Cradle N Swings are recalled, and the notice describes the product's look (polka dot fabric, mesh side, plastic frame base, metal swing legs) rather than any model or serial codes.",
+  "for_children": true
+ },
+ "7908": {
+  "checkability": "by_appearance",
+  "reason": "The notice identifies all units by appearance (sizes 12M, 18M, 24M; white rubber bottoms; navy/orange, gray/green, or denim/pink fabric and rivet colors) and gives no model numbers or printed codes.",
+  "for_children": true
+ },
+ "8073": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The notice says the model and item number are found on the original packaging, not on the gate itself, so the packaging is needed to identify the model.",
+  "for_children": true
+ },
+ "9823": {
+  "checkability": "label",
+  "reason": "The manufacturing date code (07/22 NH or 08/22 NH) is printed inside the boot shaft, so someone holding the boots can check it against the notice.",
+  "for_children": false
+ },
+ "11040": {
+  "checkability": "unclear",
+  "reason": "The notice says only certain serial number ranges within the FTVN, TFTN and EFTU series are affected, but the ranges are missing from the text, so a owner cannot tell from the notice alone whether a given boiler is included.",
+  "for_children": false
+ },
+ "8121": {
+  "checkability": "unclear",
+  "reason": "The notice does not say how to tell a recalled battery from a good one by printed codes. It says only that the batteries were in refurbished AT&T insurance replacement Galaxy Note 4 phones distributed Dec 2016 to Apr 2017, and that FedEx is contacting consumers directly.",
+  "for_children": false
+ },
+ "9645": {
+  "checkability": "by_appearance",
+  "reason": "The notice recalls the Arctic Cat 8000 Series snowmobiles as a whole, with no model, serial or date restrictions, and the owner can see the brand and model name on the engine cowling.",
+  "for_children": false
+ },
+ "9032": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The notice says the model and UPC numbers are found on the product packaging, receipts or invoices, not on the cable itself.",
+  "for_children": false
+ },
+ "10745": {
+  "checkability": "unclear",
+  "reason": "The notice describes the dresser's size, color and materials but gives no model number, printed codes or other way to identify affected units, and tells consumers to contact UHOMEPRO for instructions on identifying them.",
+  "for_children": false
+ },
+ "10287": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The notice says to identify a recalled faucet by searching Amazon purchase history for \"Basdehen\" and \"kitchen faucet\", and it does not say any identifiers are printed on the faucet.",
+  "for_children": false
+ },
+ "9406": {
+  "checkability": "label_plus_website",
+  "reason": "The brand name is on the controllers and hydraulic power unit, and the notice says the specific elevators subject to the recall are listed on the company's website, so the brand name alone doesn't confirm whether a given elevator is affected.",
+  "for_children": false
+ },
+ "7848": {
+  "checkability": "label_plus_website",
+  "reason": "The serial number on the rear of the mainframe must be matched against the serial prefix and the complete serial number list on the company's website.",
+  "for_children": false
+ },
+ "7901": {
+  "checkability": "label",
+  "reason": "The notice gives an affected serial number range (LLV34601 to LLV39980) printed on the tow bar, so a person with the product can check it.",
+  "for_children": false
+ },
+ "9064": {
+  "checkability": "label_plus_website",
+  "reason": "The notice says owners should check their vehicle identification number (VIN) on Polaris's website to see if the vehicle is included, though the VIN's location on the vehicle is not stated.",
+  "for_children": false
+ },
+ "9306": {
+  "checkability": "label",
+  "reason": "The affected units can be identified by the serial number prefix and the H1-SPFY warning label printed on the bottom of the hoverboard.",
+  "for_children": false
+ },
+ "10255": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The only identifying code (FNSKU X00RCTBRH) is on the label of the plastic storage container, not on the clips, so a person needs that container or Amazon purchase records (sold April\u2013September 2024) to tell if theirs are affected.",
+  "for_children": true
+ },
+ "10327": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The model number is stated to be on the packaging label, while only the \"Vevor\" name is printed on the handrail itself, so the model can't be confirmed from the handrail alone.",
+  "for_children": false
+ },
+ "11098": {
+  "checkability": "label_plus_website",
+  "reason": "The serial number printed on the bike's bottom bracket must be entered into Trek's online look-up tool to confirm whether the bike is included in the recall.",
+  "for_children": false
+ },
+ "7783": {
+  "checkability": "unclear",
+  "reason": "The notice lists brands from 10 firms (only Hover-Way has a model number) and does not say how to tell affected units apart or where any identifying codes are printed.",
+  "for_children": false
+ },
+ "7834": {
+  "checkability": "unclear",
+  "reason": "Only First Snaps have a batch code to check, and the notice gives no printed way to confirm the pre-November 2010 production date for the Baby Builder or First Pops.",
+  "for_children": true
+ },
+ "8543": {
+  "checkability": "label",
+  "reason": "The model number and serial number are printed on the boiler itself, so an owner can compare them to the listed models and serial ranges.",
+  "for_children": false
+ },
+ "10062": {
+  "checkability": "by_appearance",
+  "reason": "All units of the Droyd Fury Youth ATV, model XW-A01, are recalled, and the model name FURY is printed on the ATV and the model number is on the identification plate, so no serial or date code check is needed.",
+  "for_children": true
+ },
+ "10304": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "Model numbers are only found on the purchase receipt or packaging, and both the model and the stamped heat code must match, so the product alone is not enough.",
+  "for_children": false
+ },
+ "8605": {
+  "checkability": "by_appearance",
+  "reason": "The notice recalls all Everbilt 6-1/2 inch stainless steel door pulls (model 14339), described by their rounded bow shape and four screws, and mentions no printed codes or date ranges to check.",
+  "for_children": false
+ },
+ "7970": {
+  "checkability": "label",
+  "reason": "The model name and lot number are printed on the rope's end band label, so someone holding the rope can compare them to the affected models and lot range.",
+  "for_children": false
+ },
+ "8403": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The part number that identifies affected kits is printed on the left end side of the packaging, not on the plate itself (which only has the 'Woodcraft' name printed on it).",
+  "for_children": false
+ },
+ "8895": {
+  "checkability": "unclear",
+  "reason": "The notice lists three model numbers but does not say they are printed on the ball, and the diameter and weight printed near the base are not tied to specific models, so it doesn't say how to tell an affected ball.",
+  "for_children": false
+ },
+ "10122": {
+  "checkability": "unclear",
+  "reason": "The notice lists model numbers and serial ranges but does not say where these are printed on the mower or how an owner should check them, and only says to contact a John Deere dealer.",
+  "for_children": false
+ },
+ "8189": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The notice says the boards have no labels or identifying marks, so a owner can only tell by purchase details (retailer and Feb 2014\u2013June 2017 sale dates) or by Plycem contacting known purchasers.",
+  "for_children": false
+ },
+ "10609": {
+  "checkability": "by_appearance",
+  "reason": "The notice describes a single recognizable product (Ammo Tabs, off-white 2x4 inch tiles) with all units recalled; the model number AMT-010 is printed on the packaging, not on the tile itself.",
+  "for_children": false
+ },
+ "10853": {
+  "checkability": "label_plus_website",
+  "reason": "The model and serial number are printed on the grill's label, but the notice tells consumers to check Conair's website to confirm whether their grill is included.",
+  "for_children": false
+ },
+ "7838": {
+  "checkability": "label_plus_website",
+  "reason": "Model and serial numbers are printed inside the unit, but the notice says a complete list of affected models and serial numbers is on Whirlpool's website, so the listed models may not be the full set.",
+  "for_children": false
+ },
+ "9888": {
+  "checkability": "by_appearance",
+  "reason": "All units of the recognizable SINGES 3-in-1 high chair/booster seat (light blue cushioned seat, detachable legs, adjustable tray, blue or red) are recalled, with no model or serial numbers given.",
+  "for_children": true
+ },
+ "8104": {
+  "checkability": "by_appearance",
+  "reason": "All model year 2015-2017 youth RZR 170 ROVs are recalled, and the notice describes the branding and colors that identify them (with the VIN available as a further check).",
+  "for_children": true
+ },
+ "7981": {
+  "checkability": "label",
+  "reason": "A person holding the bottle can check for the \"4/2020\" expiration date on the warning label, plus the blue tint, blue cap and blue base, one liter size.",
+  "for_children": false
+ },
+ "10791": {
+  "checkability": "label_plus_website",
+  "reason": "The model and serial number are printed on the product, but the notice tells consumers to visit www.tzumi.com/recalls to confirm eligibility.",
+  "for_children": false
+ },
+ "7851": {
+  "checkability": "label",
+  "reason": "The model number and \"Type 1\" are printed on the name plate on the motor housing, so someone holding the product can check them.",
+  "for_children": false
+ },
+ "8147": {
+  "checkability": "unclear",
+  "reason": "The notice lists nine model numbers but does not say they are printed on the product or where to find them; only the resistance level is said to be marked on the strap.",
+  "for_children": false
+ },
+ "10493": {
+  "checkability": "label_plus_website",
+  "reason": "The model and serial number on the metal plate are needed, and the notice says to check the serial range on Spartan's recall website.",
+  "for_children": false
+ },
+ "7789": {
+  "checkability": "unclear",
+  "reason": "The notice gives a model number but does not say it or any other code is printed on the hoverboard itself; only the Hover-Way name is said to be on the packaging.",
+  "for_children": false
+ },
+ "9761": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The model numbers are printed on the shoeboxes, not on the shoes (only the \"Khaite\" name is on the soles), so you need the box or purchase information to match a pair to an affected model.",
+  "for_children": false
+ },
+ "10719": {
+  "checkability": "by_appearance",
+  "reason": "All units of the Patoolio Direct pressure washers (model W8 grey and black, model W6 orange) are recalled and can be recognized by color, size, and the 'Electric Pressure Washer' text on the front, with no serial or date code ranges given.",
+  "for_children": false
+ },
+ "9920": {
+  "checkability": "unclear",
+  "reason": "The notice lists model numbers and photos but never says where or whether the model number is printed on the product, so it does not say how to confirm a unit is affected from the product alone.",
+  "for_children": false
+ },
+ "10618": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The notice says there are no identifying marks on the magnetic toys themselves, and the identifiers ('Magnetic Sticks' and 'Model:20A-13') are only on the 88-piece set's plastic box with a handle, so the box or Amazon purchase record is needed.",
+  "for_children": true
+ },
+ "8985": {
+  "checkability": "by_appearance",
+  "reason": "All units of the Belkin Portable Wireless Charger + Stand Special Edition (black or white, with 'Belkin' printed on the stand and power bank) are recalled, and the notice gives no model, serial or date codes.",
+  "for_children": false
+ },
+ "9245": {
+  "checkability": "label",
+  "reason": "The product ID numbers 1044037001 and 1044037002 are printed on the care label of the garment, so someone holding the pajama set can check it without packaging or a receipt.",
+  "for_children": true
+ },
+ "9768": {
+  "checkability": "label",
+  "reason": "The door label shows series number, performance grade, MTL code and manufacture date, and the notice also describes the aluminum interlock, so someone with the door can check it; however, MI 1615/1617 and Window World 4000 are only affected if impact-resistant or with the DP50 upgrade, which the label codes indicate.",
+  "for_children": false
+ },
+ "8092": {
+  "checkability": "label",
+  "reason": "The notice says affected triggers are identified by the model number and the serial number or date code printed on the trigger, so someone holding the trigger can compare them to the lists.",
+  "for_children": false
+ },
+ "9827": {
+  "checkability": "unclear",
+  "reason": "The notice gives only a manufacture cutoff (before July 2023) and says no model, serial or date code is printed on the bottle, so it does not explain how to tell whether a given bottle is affected.",
+  "for_children": false
+ },
+ "8290": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The notice says brand names and model numbers are printed on the packaging, not on the product itself, so the box is needed to identify the model.",
+  "for_children": false
+ },
+ "9798": {
+  "checkability": "label_plus_website",
+  "reason": "Only certain VINs are affected and the notice doesn't list them, so the owner must read the VIN from the vehicle and check it on Polaris's recall lookup page or by calling Polaris.",
+  "for_children": true
+ },
+ "9268": {
+  "checkability": "label",
+  "reason": "The model, batch code and date are printed on labels inside the helmet, so a person holding it can check whether it matches the affected batch code and August 2020 date.",
+  "for_children": true
+ },
+ "10196": {
+  "checkability": "unclear",
+  "reason": "Only Kaius 01 bikes and framesets with a V5 fork are affected, but the notice gives no model number, serial number, or date code and does not say how to tell a V5 fork from other forks, so an authorized dealer inspection appears to be needed.",
+  "for_children": false
+ },
+ "7892": {
+  "checkability": "label_plus_website",
+  "reason": "The shock can be identified by markings and the missing \"250 psi max\" label, but the notice says recalled shocks and bike models are identified using the lookup at ridefox.com/recall.",
+  "for_children": false
+ },
+ "8449": {
+  "checkability": "label_plus_website",
+  "reason": "The serial number on the data plate shows the production year/week, and the notice directs consumers to enter their model and serial number at www.waterheaterrecall.com to confirm whether the unit is affected.",
+  "for_children": false
+ },
+ "10837": {
+  "checkability": "needs_packaging_or_receipt",
+  "reason": "The notice says the name and model number 2512JX02 are printed on labels on the back of the package, not on the product itself, so someone holding only the toy has no printed code to check.",
+  "for_children": true
+ },
+ "9043": {
+  "checkability": "label_plus_website",
+  "reason": "The serial number is printed on the frame label, but you must compare it with the full serial number list on Brompton's recall website.",
+  "for_children": false
+ }
+}
