@@ -1,0 +1,1876 @@
+[
+ {
+  "run": 1,
+  "caught": 26,
+  "positives": 50,
+  "false_alarms": 1,
+  "negatives": 40,
+  "errors": 0,
+  "results": [
+   {
+    "recall_id": 10182,
+    "title": "Luv n' care Recalls Nuby Stroller Fans Due to Laceration Injury Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/nuby-1.png",
+    "read": {
+     "brand": null,
+     "product_type": "portable handheld fan with flexible tripod legs",
+     "model_numbers": [
+      "25138"
+     ],
+     "serial_numbers": [
+      "N8K10X"
+     ],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The model number 25138 and the code N8K10X come from the callout boxes. The label text on the fan is too small to read. N8K10X may be a serial, lot or other code, and its type is not confirmed. A logo-like text on the label may be a brand name, but it is unreadable, so brand is null."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10182
+   },
+   {
+    "recall_id": 10437,
+    "title": "Yamaha Recalls Model Year 2017-2024 Golf Car Vehicles Due to Risk of Serious Injury or Death from Crash Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/yamahaha-2.jpg",
+    "read": {
+     "brand": "Yamaha",
+     "product_type": "golf car (golf cart)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "This is a manual page showing where the vehicle serial number is located, not an actual product label. The sample label in the diagram has a placeholder-style serial format that is too small to read with confidence (it appears to start with 'JR?-XXXXXX' followed by a barcode). No real serial number, model number, date code or UPC digits are printed."
+    },
+    "verdict": "Possible match",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "partial",
+    "top_id": 10812
+   },
+   {
+    "recall_id": 10723,
+    "title": "Le Hao Tool Recalls Pressure Washers Due to Serious Risk of Injury or Death from Shock and Electrocution Hazards",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture21_4.png",
+    "read": {
+     "brand": null,
+     "product_type": "High pressure washer",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "No brand name, model number, serial number, date code or UPC is visible. The only printed text is 'ELECTRONIC High Pressure Washer' and small control panel labels (1, 2, 3 with tiny captions that are too small to read). 'ELECTRONIC' appears to be a feature label and not a brand."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "partial",
+    "top_id": null
+   },
+   {
+    "recall_id": 10742,
+    "title": "Alliance Chemical Recalls 1-K Kerosene Heater Fluid Containers Due to Risk of Serious Injury or Death from Flash Fire, Burn and Child Poisoning; Violates Mandatory Standards for Portable Fuel Containers",
+    "image": "https://www.cpsc.gov/s3fs-public/1k-4.png",
+    "read": {
+     "brand": "Alliance Chemical",
+     "product_type": "Kerosene 1-K heater fuel",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "LOT#70820796498340925AL"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The only batch code is the lot number, which I listed under date_codes because no other field fits. It may not encode a date. The digits are small, so the lot number should be checked against the physical label. No model number, serial number or UPC is printed. '1-K' is part of the product name, not a model number."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "clear",
+    "top_id": 10742
+   },
+   {
+    "recall_id": 10165,
+    "title": "Nazzaro Recalls Children Bowling Pin Sipper Cups Due to Risk of Lead Poisoning; Violation of Federal Lead Content Ban",
+    "image": "https://www.cpsc.gov/s3fs-public/nazzaro-2.png",
+    "read": {
+     "brand": null,
+     "product_type": "bowling pin shaped bottle with drinking straw/tube",
+     "model_numbers": [
+      "R0164"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The label text is very small and blurry. The item number after 'ITEM NO.' looks like R0164, but I am not confident of every character. A manufacture date line is present but unreadable. A warning block is present but not legible. No brand name or barcode digits are visible."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "partial",
+    "top_id": null
+   },
+   {
+    "recall_id": 10328,
+    "title": "Peg Perego Recalls Tatamia 3-in-1 Recliners, Swings and High Chairs Due to Risk of Suffocation; Violations of Multiple Federal Standards (Recall Alert)",
+    "image": "https://www.cpsc.gov/s3fs-public/Tatamia-4.jpg",
+    "read": {
+     "brand": "Peg Perego",
+     "product_type": "High chair",
+     "model_numbers": [
+      "IMTATANA01BL73"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "2024 05 15"
+     ],
+     "upcs": [
+      "888487047011-1021"
+     ],
+     "legibility": "clear",
+     "uncertain": "The label shows the product name 'HIGHCHAIR TATAMIA ICE'. The number 888487047011-1021 is printed under the barcode, and the part after the hyphen (1021) may be an internal suffix rather than part of the UPC. The model code IMTATANA01BL73 could have 0/O ambiguity in 'A01', but it reads as zero. The Canadian postal code is printed as 'L1W3k1' with a lowercase k."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "clear",
+    "top_id": 10328
+   },
+   {
+    "recall_id": 10972,
+    "title": "Sweet Cubby Recalls Children's Loungewear Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Children's Sleepwear",
+    "image": "https://www.cpsc.gov/s3fs-public/sweetcubby3.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "clothing care label (100% polyester garment, size 11-12Y)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Batch No. 272779 is clearly readable and is not a model, serial or date code. Manufacturer and Address lines are blurred or redacted, so they cannot be read. No brand name is visible. Size printed as 11-12Y."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "partial",
+    "top_id": null
+   },
+   {
+    "recall_id": 10878,
+    "title": "OeyUoc Pool Drain Covers Recalled Due to Risk of Serious Injury or Death from Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act; Sold Exclusively on Amazon by Yuanxinxiang",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture3_105.png",
+    "read": {
+     "brand": "OeyUoc",
+     "product_type": "Skimmer Lid",
+     "model_numbers": [
+      "OY-WG1048E-1P",
+      "WG1048",
+      "SP1030"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Brand read as 'OeyUoc' from the label text and the first letters may be misread. The model 'WG1048...' is truncated on the label, so only 'WG1048' is shown. The last character of 'OY-WG1048E-1P' could be E or F. 'X00501CQ7P' is an Amazon FNSKU-style code, not a model number, so it is left out of model_numbers. The barcode has no digits printed, so upcs is empty. The leading Chinese characters read as '新品' (new item)."
+    },
+    "verdict": "Recalled",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 9398
+   },
+   {
+    "recall_id": 10530,
+    "title": "Currey & Company Recalls Electra Chandeliers Due to Impact Injury Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/electra-chan-1.png",
+    "read": {
+     "brand": null,
+     "product_type": "drum chandelier with vertical glass panels",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The image is a product photo of a chandelier with an antique brass finish and textured glass slats. No label, text, or numbers are visible, so there are no identifiers to read."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 10895,
+    "title": "OCOOPA Direct Recalls 1.5 Million Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards; One Death Reported; Imported by Shenzhen Street Cat Technology",
+    "image": "https://www.cpsc.gov/s3fs-public/ocoopa-1.jpg",
+    "read": {
+     "brand": "Ocoopa",
+     "product_type": "rechargeable hand warmer",
+     "model_numbers": [
+      "ZLS-118",
+      "ZLS-118S",
+      "ZLS-118D",
+      "H01",
+      "H01(PD.)",
+      "UT3056",
+      "UT3053"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The image is a comparison of four hand warmer models with captions below each. There is no product label, serial number, date code or barcode. The 'H01 and H01(PD.)' caption is copied as printed, and the 'ZLS-118' caption has a trailing comma after 'ZLS-118D,'."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "clear",
+    "top_id": 10895
+   },
+   {
+    "recall_id": 10870,
+    "title": "Noerishia Adult Portable Bed Rails Recalled Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violates Mandatory Standard for Adult Portable Bed Rails; Sold on Amazon by Hurzein",
+    "image": "https://www.cpsc.gov/s3fs-public/noerishia-4.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "Bed Rail",
+     "model_numbers": [
+      "KDB-504B"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "202512",
+      "SO20251111004"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "No brand is printed. The manufacturer is Zhongshan Kangdebao (KDB) Rehabilitation Equipment Co., Ltd. The importer is Sun Beyond Consulting Ltd. SO20251111004 is labeled 'Batch', not a date code. I listed it because it appears to contain a date (20251111). Dateofmanufacture is 202512."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "clear",
+    "top_id": 10870
+   },
+   {
+    "recall_id": 10713,
+    "title": "Sanlebi Pet Vet Playsets Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Toys; Sold on Amazon by Letokids",
+    "image": "https://www.cpsc.gov/s3fs-public/sanlebi-5.png",
+    "read": {
+     "brand": null,
+     "product_type": "Pet vet play set (children's toy doctor set)",
+     "model_numbers": [
+      "MX094",
+      "NO.MX094-Doctors Set-Itus"
+     ],
+     "serial_numbers": [
+      "20250416"
+     ],
+     "date_codes": [
+      "20250416"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "No brand is printed. 'PET VET PLAYSET' is the product name, and Sanlebi appears only in the after-sale email (Sanlebi@outlook.com). The barcode's human-readable text is X004NPX8OT, which looks like an Amazon FNSKU and not a UPC. No numeric UPC digits are printed. The label reads 'Series No. 20250416', which could be a date code or a series number, so it is listed in both fields. The small label text, including the 'Itus' in the model line, is low resolution and may be misread."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10713
+   },
+   {
+    "recall_id": 10963,
+    "title": "Prepared Hero Recalls Fire Spray Canisters Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "image": "https://www.cpsc.gov/s3fs-public/PreparedHero2.png",
+    "read": {
+     "brand": null,
+     "product_type": "fire extinguisher",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "Production Date:09/2024",
+      "Expiration Date:09/2029",
+      "OT600 66240. YT"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The brand name on the can body is not legible. The line 'OT600 66240. YT' is a batch or lot code and could be read differently: the first character may be O or 0, and the punctuation after 66240 is unclear. It is not confirmed to be a model or serial number. The text near the bottom of the can body appears to say 'PREPARED FOR...' but is cut off and unreadable."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "partial",
+    "top_id": null
+   },
+   {
+    "recall_id": 10602,
+    "title": "YITA Recalls Multiple Brands of Dressers Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violates Mandatory Standard for Clothing Storage Units",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture13_5.jpg",
+    "read": {
+     "brand": null,
+     "product_type": null,
+     "model_numbers": [
+      "FTBFSD-0162"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "FTBFSD-0162 is the SKU printed on the carton, and I treated it as the model number. The barcode label has bars but no UPC digits, only the SKU text. The product type is not stated on the box. Other printed details: QTY 1 SET/CTN, G.W. 19.5 KG, MEAS 105X31.5X22 CM, Made in China."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "clear",
+    "top_id": null
+   },
+   {
+    "recall_id": 10346,
+    "title": "Deale International Recalls CasaClean Handheld Steamers Due to Risk of Serious Burn Injury; Sold on HSN",
+    "image": "https://www.cpsc.gov/s3fs-public/CasaClean-1.png",
+    "read": {
+     "brand": null,
+     "product_type": "handheld steam cleaner",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The image is a small product photo with no legible label, model number, serial number, date code, or barcode. A small logo near the bottom of the body is too small to read, so the brand cannot be determined."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 9913,
+    "title": "Zazaba International Recalls Grão de Gente Baby Nests Due to Suffocation Risk and Fall and Entrapment Hazards; Violation of the Federal Safety Regulations; Sold Exclusively on Zazaba.com",
+    "image": "https://www.cpsc.gov/s3fs-public/sewntag.png",
+    "read": {
+     "brand": "grão de gente",
+     "product_type": "Textile product with polyester filling (likely a cushion, pillow or similar padded item)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The label has no model, serial, date or UPC codes. The only identifier is the CNPJ (Brazilian company tax ID) 26.384.531/0004-61, which does not fit any of the requested fields. The product type is inferred from the 'enchimento' (filling) text and 'tamanho único' (one size), so it is not stated on the label."
+    },
+    "verdict": "Possible match",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "clear",
+    "top_id": 9914
+   },
+   {
+    "recall_id": 10143,
+    "title": "AMX Global Recalls Portable Folding Stadium Seats Due to Fall and Injury Hazards",
+    "image": "https://www.cpsc.gov/s3fs-public/AMX-5.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "folding seat (polyethylene foam seat cushion tag with warning label)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "05/2022"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "No brand or model number is visible. The manufacturer on the tag is 'AMX GLOBAL, INC.', Troy, Michigan, and it is not clear whether this is the brand. Registration number is printed 'REG. NO. PA 43172 (CN)'. The product type is inferred from the partly covered warning text ('folding the seat', '250LBS /113.6KGS'). The warning label is partly hidden by the tag, so the text is cut off on the left and right."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "partial",
+    "top_id": null
+   },
+   {
+    "recall_id": 10175,
+    "title": "SuperATV Recalls Carrier Bearings for Polaris RZR XP and Turbo S Recreational Off Highway Vehicles Due to Fire and Burn Hazards",
+    "image": "https://www.cpsc.gov/s3fs-public/atv-1.png",
+    "read": {
+     "brand": "SuperATV",
+     "product_type": "Heavy-duty billet aluminum bearing carrier with grease fitting",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The only printed text is the SuperATV logo watermark in the lower right corner. No model, serial, date code or UPC is visible on the product. The sealed bearing has no readable markings in this image."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "clear",
+    "top_id": 10175
+   },
+   {
+    "recall_id": 10397,
+    "title": "URMYWO Baby Loungers Recalled Due to Risk of Serious Injury or Death from Suffocation and Fall Hazard; Violates Mandatory Standard for Infant Sleep Products; Sold on Amazon by Pomona",
+    "image": "https://www.cpsc.gov/s3fs-public/blounger-2.png",
+    "read": {
+     "brand": null,
+     "product_type": "Baby Lounger",
+     "model_numbers": [
+      "UMCZC01AE"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "2024/08"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "No brand is printed on the label. Lamona (Shenzhen) Co.,Ltd is the manufacturer and Rayeetech Inc. is the importer. Batch number YYM24H1A is also printed. It is not a serial number, so it is not listed in any field. All characters are legible."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "clear",
+    "top_id": 10397
+   },
+   {
+    "recall_id": 10162,
+    "title": "Igloo Recalls More Than One Million 90 Quart Rolling Coolers Due to Fingertip Amputation and Crushing Hazards",
+    "image": "https://www.cpsc.gov/s3fs-public/Igloo-7.png",
+    "read": {
+     "brand": null,
+     "product_type": "molded plastic part with date-code clock stamp",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "23 (year) with arrow pointing to 10 (month)"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The dial is a molded date clock. The center reads 23 and the arrow points to 10, which would mean October 2023, but I'm reading that convention rather than seeing it printed. No brand, model or serial number is visible. Faint scratches or marks on the surface at lower left are unreadable."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": false,
+    "score": 0.0,
+    "legibility": "clear",
+    "top_id": null
+   },
+   {
+    "recall_id": 10617,
+    "title": "Vive Health Recalls Adult Portable Bed Rails Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violates Mandatory Standard for Adult Portable Bed Rails",
+    "image": "https://www.cpsc.gov/s3fs-public/viveh-1.png",
+    "read": {
+     "brand": null,
+     "product_type": "bed assist rail (bed safety handrail)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The image shows only the product: a white metal bed rail with a black padded handle. No brand name, label, model number, serial number, date code or barcode is visible, so no identifiers could be read."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 9933,
+    "title": "JAKKS Pacific Recalls Children's Mario Kart Ride-On Racer Car Toys Due to Crash Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/24v-Racer-date-code.png",
+    "read": {
+     "brand": null,
+     "product_type": "ride-on toy vehicle (battery-powered go-kart)",
+     "model_numbers": [
+      "0863VE01",
+      "41401"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The circled code 0863VE01 is clear, but it is unclear whether it is a model number or a production code. #41401 is faint embossed text. The trademark/copyright line at the top is too faint to read, so no brand is given. The 'CAN ICES-3(B)/NMB-3(B)' line is partly obscured."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "partial",
+    "top_id": null
+   },
+   {
+    "recall_id": 10425,
+    "title": "ESR HaloLock Wireless Power Banks Recall Expanded to Include Additional Model Due to Risk of Serious Burn Injury and Fire Hazard Due to Fire and Burn Hazards; Distributed by Waymeet",
+    "image": "https://www.cpsc.gov/s3fs-public/halolock-1.jpg",
+    "read": {
+     "brand": "ESR",
+     "product_type": "magnetic wireless power bank with kickstand",
+     "model_numbers": [
+      "2G505"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The label text is very small. The model number is read as 2G505, but the second character could be G or 6, and the 0 could be O. The FCC ID (2APEW-2G505?) and IC (24790-2G505?) are also uncertain and are not listed as model numbers. No serial number, date code or barcode digits are visible."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10425
+   },
+   {
+    "recall_id": 10318,
+    "title": "MaxKare Electric Blankets Recalled Due to Burn and Fire Hazards; Manufactured by Yumo and Sold Exclusively on Walmart.com",
+    "image": "https://www.cpsc.gov/s3fs-public/MaxKare-1.png",
+    "read": {
+     "brand": null,
+     "product_type": "Electric heated blanket (brown fleece) with dual controllers",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "This is a lifestyle photo of a brown electric blanket draped over a sofa. Two white controllers are visible at the upper left, but their text is too small to read. No brand, model number, serial number, date code or barcode is legible anywhere in the image."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 10505,
+    "title": "Outdoor Master Children's and Youth Helmets Recalled Due to Risk of Serious Injury or Death from Head Injury; Violates Mandatory Standard for Bicycle Helmets; Sold and Imported by Outdoor Master",
+    "image": "https://www.cpsc.gov/s3fs-public/cildrenshelmetmodelOM_TD_BIKE.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "child's bicycle helmet with dinosaur pattern",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The photo shows only the side of a navy helmet with a dinosaur print. No brand, model number, serial number, date code or barcode is visible. A small blue tag or sticker at the bottom has marks that are too small and blurry to read."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 10355,
+    "title": "LED Gloves Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates the Mandatory Toy Standard and Child Resistant Coin Battery Packaging Standard; Sold on Amazon by Minongad",
+    "image": "https://www.cpsc.gov/s3fs-public/LED-Gloves-3.png",
+    "read": {
+     "brand": null,
+     "product_type": "LED gloves",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "No brand, model number, serial number, date code or barcode is visible. The only printed identifiers are the product name 'LED GLOVES', '6 Flash Mode Lighting GLoves', and 'Contenido neto: 68g'."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "clear",
+    "top_id": null
+   },
+   {
+    "recall_id": 10470,
+    "title": "Three-Wheeled Children's Scooters Recalled Due to Fall Hazard; Imported by Konges Sløjd",
+    "image": "https://www.cpsc.gov/s3fs-public/slojd-1.png",
+    "read": {
+     "brand": null,
+     "product_type": "kids 3-wheel kick scooter",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The photo shows a beige/tan 3-wheel kids' scooter with a small repeating pattern on the deck and stem. No brand name, model number, serial number, date code, or barcode is legible. Any text on the wheel hub is too small to read."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 10474,
+    "title": "Sanven Technology Recalls Vevor Baby Swings Due to Risk of Serious Injury from Suffocation Hazard; Violates Mandatory Standard for Infant Sleep Products and Inclined Sleepers Ban",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture12_1.jpg",
+    "read": {
+     "brand": "VEVOR",
+     "product_type": "baby swing / infant bouncer with canopy",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The brand name on the base is very small and reads as 'VEVOR', but the resolution is low. No model numbers, serial numbers, date codes or barcodes are visible in the image."
+    },
+    "verdict": "Possible match",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "partial",
+    "top_id": 10841
+   },
+   {
+    "recall_id": 10493,
+    "title": "Spartan Mowers and UTVs Recalls Riding Mowers Due to Crash Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/spartan-3.png",
+    "read": {
+     "brand": "Spartan",
+     "product_type": "zero-turn riding lawn mower",
+     "model_numbers": [
+      "XTF 72"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Only 'XTF 72' is clearly printed, on the front deck. The brand is inferred from the helmet logo on the seat and the blurry lettering on the deck edge, so it is not fully confirmed. No label, serial number, date code or barcode is visible."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "partial",
+    "top_id": 10493
+   },
+   {
+    "recall_id": 10138,
+    "title": "Johnson Health Tech North America Recalls Matrix-Brand Training Cycles Due to Fall Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/matrix-cycle-1.png",
+    "read": {
+     "brand": "MATRIX",
+     "product_type": "indoor cycling bike (spin bike)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Only the brand name 'MATRIX' is printed on the flywheel cover. No model number, serial number, date code or UPC label is visible in the image."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "partial",
+    "top_id": 10138
+   },
+   {
+    "recall_id": 10463,
+    "title": "DINBooonLUX 12-Inch Full Size Mattresses Recalled Due to Risk of Serious Injury or Death from Fire; Violates Mandatory Standard for Mattress Flammability; Sold on Amazon by DINBooonLUX",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture6_24.png",
+    "read": {
+     "brand": null,
+     "product_type": "mattress",
+     "model_numbers": [
+      "ZC-A-12F"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "09/2024"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "No brand name is visible. The factory code reads 'Factory#2023KZF' but is small and faint, so some characters may be misread. The 'Prototype <ID>' field is a blank template placeholder with no value. The CertiPUR-US seal is a certification mark, not a brand."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10463
+   },
+   {
+    "recall_id": 10150,
+    "title": "Ariens Recalls Snow Throwers Due to Laceration Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/Ariens-3.png",
+    "read": {
+     "brand": "Ariens",
+     "product_type": "snow blower",
+     "model_numbers": [
+      "921069"
+     ],
+     "serial_numbers": [
+      "001472"
+     ],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Only the two numbers 921069 and 001472 are readable. The smaller lines of text above and below them are too blurry to read, so there may be other identifiers such as a model name or date code. I assumed 921069 is the model number and 001472 is the serial number, based on their position and Ariens label layout. The barcode is visible but its digits are not printed legibly."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "partial",
+    "top_id": 10150
+   },
+   {
+    "recall_id": 10884,
+    "title": "BenQ America Recalls GV31 Portable Projectors Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture8_23.png",
+    "read": {
+     "brand": null,
+     "product_type": "portable projector with built-in speaker",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "These are product renders from three angles, with no label or legible printed identifiers. A small logo on the front left of the first view is too small to read, so the brand cannot be confirmed. No model numbers, serial numbers, date codes or barcodes are visible."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 10857,
+    "title": "WonderStone Infant Walkers Recalled Due to Risk of Serious Injury or Death from Fall Hazard; Violate Mandatory Standard for Infant Walkers; Sold on Walmart.com by Wonder Stone Toys",
+    "image": "https://www.cpsc.gov/s3fs-public/wonderstone-3.jpg",
+    "read": {
+     "brand": null,
+     "product_type": null,
+     "model_numbers": [
+      "616"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "20260115"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The batch number is read as 616-LSA-JX1220, but the character after 'LSA-' could be J or something else. The manufacturer and US importer fields are blank or redacted. No brand is visible and the product type cannot be determined from the label alone. The label shows regulatory marks (RCM, UKCA, CE, WEEE) and an address in Xiamen, Fujian, China."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10857
+   },
+   {
+    "recall_id": 10401,
+    "title": "Shierdu Children's Toys Recalled Due to Risk of Serious Injury or Death from Choking Hazard; Violates the Small Parts Ban; Sold on Amazon by Yiwu Shiyi Trading",
+    "image": "https://www.cpsc.gov/s3fs-public/shierdu-3.jpg",
+    "read": {
+     "brand": "SHIERDU",
+     "product_type": "Wooden cactus toy",
+     "model_numbers": [
+      "SY-016"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "20250512",
+      "2025.5.12"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The label is cut off at the right edge and bottom. The manufacturer name ends at 'Lt' (probably 'Ltd') and the address and email are truncated. The production batch number 20250512 is read as printed. No serial number or UPC is visible."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10401
+   },
+   {
+    "recall_id": 10626,
+    "title": "Dupray USA Recalls Neat Steam Cleaners Due to Risk of Burn Hazards or Serious Injury",
+    "image": "https://www.cpsc.gov/s3fs-public/neatsteam-4.png",
+    "read": {
+     "brand": "Dupray",
+     "product_type": "Steam cleaner",
+     "model_numbers": [
+      "DUP120WNA"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "Batch: 0023-?2"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The label text is small and low-resolution. The model number is read as DUP120WNA, but the characters after 'DUP' could be misread. In the batch code the first character after the hyphen is unclear (0 or 3), so I wrote it as ?. The QR code on the base is not readable as digits. No serial number or UPC digits are visible."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.75,
+    "legibility": "partial",
+    "top_id": 10626
+   },
+   {
+    "recall_id": 10205,
+    "title": "Aiper Seagull Pro Cordless Robotic Pool Vacuum Cleaners Recalled Due to Burn and Fire Hazards; Distributed by Shenzhen Aiper Intelligent Co.",
+    "image": "https://www.cpsc.gov/s3fs-public/aiper-pool-cleaner-label.JPG",
+    "read": {
+     "brand": "Aiper",
+     "product_type": "robotic pool cleaner",
+     "model_numbers": [
+      "Seagull Pro"
+     ],
+     "serial_numbers": [
+      "61Y34342311924"
+     ],
+     "date_codes": [
+      "2304"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The semi-transparent watermark text overlaying the image (e.g. 'Chris 2025-02-13') is not part of the label. The serial number is boxed in red and reads clearly."
+    },
+    "verdict": "Possible match",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.7,
+    "legibility": "clear",
+    "top_id": 9192
+   },
+   {
+    "recall_id": 10940,
+    "title": "Clorox Puerto Rico Recalls 6 Million Scented Mistolin and Lestoil Multi-Purpose Cleaners Due to Risk of Exposure to Bacteria",
+    "image": "https://www.cpsc.gov/s3fs-public/UPCCodeLabel.png",
+    "read": {
+     "brand": "Clorox",
+     "product_type": "liquid multi-surface cleaner / disinfectant",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The brand is a low-confidence reading of small text on the label. The barcode inside the red box is vertical and too small and blurry to read, so no digits could be read. No lot, date or model codes are legible."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "unreadable",
+    "top_id": 10940
+   },
+   {
+    "recall_id": 10423,
+    "title": "Living Glow Portable Waist Fans Recalled Due to Fire Hazard; Manufactured by Guangzhou Jiguang Lighting; Sold by HSN",
+    "image": "https://www.cpsc.gov/s3fs-public/waist-7.png",
+    "read": {
+     "brand": "Living Glow",
+     "product_type": "Portable Waist Fan Light",
+     "model_numbers": [
+      "CP-WFLED01"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The brand name 'Living Glow' is read from a small logo and is slightly stylized. 'F02' is printed on the label but its meaning is unclear (it could be a batch or factory code), so it is not listed as a date code. Electrical ratings are 5V 2.4A 12W."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "clear",
+    "top_id": 10423
+   },
+   {
+    "recall_id": 9946,
+    "title": "ZLINE Recalls Built-In Electric Wall Ovens Due to Impact Injury Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/zline-label.png",
+    "read": {
+     "brand": "ZLINE",
+     "product_type": "30\" double electric wall oven",
+     "model_numbers": [
+      "AWD-30"
+     ],
+     "serial_numbers": [
+      "WOARYYMM0001-00"
+     ],
+     "date_codes": [
+      "yyyymmdd"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The serial number and production date are template placeholders (WOARYYMM0001-00, yyyymmdd), not actual values. The QR code is not decoded. The number 260549 is a certification file number, not a product identifier."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "clear",
+    "top_id": 9946
+   },
+   {
+    "recall_id": 10488,
+    "title": "Bearlala Baby Loungers Recalled Due to Risk of Serious Injury or Death from Entrapment and Fall Hazards; Violates Mandatory Standard for Infant Sleep Products; Sold on Walmart.com by Nuoxuann",
+    "image": "https://www.cpsc.gov/s3fs-public/bearlala-3.png",
+    "read": {
+     "brand": "BEANLALA",
+     "product_type": "woven clothing label (red fabric tag with a smiling-face logo)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The brand text across the logo's forehead is small and stylized. I read it as 'BEANLALA', but the letters could be slightly different. No model numbers, serial numbers, date codes or barcodes are visible. The text in the background belongs to paper, not the product."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "partial",
+    "top_id": null
+   },
+   {
+    "recall_id": 10484,
+    "title": "Belkin Recalls Portable Power Banks and Wireless Charging Stands Due to Fire and Burn Hazards",
+    "image": "https://www.cpsc.gov/s3fs-public/belkin-02.png",
+    "read": {
+     "brand": "Belkin",
+     "product_type": "Auto-tracking phone stand with dock kit",
+     "model_numbers": [
+      "MMA008"
+     ],
+     "serial_numbers": [
+      "57X10F63E06040"
+     ],
+     "date_codes": [
+      "2024 03 월"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The Korean manufacture date reads '2024년 03월' (March 2024), but the characters after the numbers are small and partly unclear. The serial number is read as 57X10F63E06040, and the characters 0/O and 1/I are ambiguous at this resolution. The regulatory text and the small print near the bottom right are too small to read reliably. The printed input rating is 15V⎓2A, and the 30W PD MIN marking is a power rating rather than an identifier."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10484
+   },
+   {
+    "recall_id": 10631,
+    "title": "Trankerloop Baby Bath Seats Recalled Due to Risk of Serious Injury or Death to Children from Drowning; Violates Mandatory Standard for Infant Bath Seats",
+    "image": "https://www.cpsc.gov/s3fs-public/trankerloop-2.png",
+    "read": {
+     "brand": null,
+     "product_type": "bath seat (label lists product name as \"PLASTIC STOOL\")",
+     "model_numbers": [
+      "YD-1958"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "Batch: 20250110-A1",
+      "Date of manufacture: 2025/01/10"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The date of manufacture is cut off at the right edge and appears to read 2025/01/10 (last digits uncertain). The Importer, Manufacturer, Email, and Phone fields are blurred or blank. The age range appears to be 6-24 Months."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10631
+   },
+   {
+    "recall_id": 10536,
+    "title": "ANNQUAN Brand Power Strips Recalled Due to Risk of Serious Injury or Death from Fire; Sold on Amazon by Hefei Juyuan Sporting Development",
+    "image": "https://www.cpsc.gov/s3fs-public/ANNQUAN-PS-1.png",
+    "read": {
+     "brand": null,
+     "product_type": "12-outlet power strip with surge/power switch and braided cord",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The image is a product render with no legible printed text, labels, model numbers, serial numbers, date codes, or barcodes. No brand name is visible."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": true,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 10152,
+    "title": "LG Recalls Electric Ranges Due to Fire Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/range-1.png",
+    "read": {
+     "brand": "LG",
+     "product_type": "double oven electric range",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "This is a small product photo with no rating label or printed identifiers visible. The brand is based on a tiny logo at the top left of the control panel, which is barely legible. The control panel text is too small to read. No model, serial, date or UPC codes could be read."
+    },
+    "verdict": "No match found",
+    "hit": false,
+    "in_rulebook": false,
+    "score": 0.0,
+    "legibility": "unreadable",
+    "top_id": null
+   },
+   {
+    "recall_id": 10510,
+    "title": "CreateOn Recalls Pip-Cubes Due to Risk of Serious Injury or Death from Magnet Ingestion Hazard",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture20_1.png",
+    "read": {
+     "brand": "Crayola",
+     "product_type": "Magnetic building cubes",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The box front is the only side visible. It shows the product name 'pip-Cubes', a count of 24, 'Ages 3-99', and the 'Bold Colors' label. It has no model number, serial number, date code or UPC digits."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "clear",
+    "top_id": 10510
+   },
+   {
+    "recall_id": 10949,
+    "title": "Adult Portable Bed Rails Recalled Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; Sold on Amazon by Loyoda Direct and Loyoda",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture13_9.jpg",
+    "read": {
+     "brand": "LOYODA",
+     "product_type": "bed assist rail (bed safety handrail with padded handle)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Only the LOYODA brand label on the horizontal bar is fully legible. A second label on the vertical post is cut off at the image edge. Only fragments are visible: 'dults', '8000', 'dical', 'duct'. No model number, serial number, date code or UPC can be read. '8000' may be part of a longer number, so it is not reported as a model number."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "partial",
+    "top_id": 10949
+   },
+   {
+    "recall_id": 10877,
+    "title": "Sviyatp Pool Drain Covers Recalled Due to Risk of Serious Injury or Death from Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act",
+    "image": "https://www.cpsc.gov/s3fs-public/sviyato-2.png",
+    "read": {
+     "brand": null,
+     "product_type": "pool/spa dual suction outlet drain cover",
+     "model_numbers": [
+      "SV-SP1030-001",
+      "SP1030",
+      "X0050114ZZ"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The brand text on the label is garbled and looks like 'SVtyatp', so brand is null. The line 'SP1030 P?d Dual Suction Outlets' has an unreadable character after 'P'. The code under the barcode is read as 'X0050114ZZ', but the 4 and the two Z characters are not fully certain. That code looks like a retailer inventory label code (not a manufacturer model number), and the barcode digits are not printed, so upcs is empty."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "partial",
+    "top_id": 10877
+   },
+   {
+    "recall_id": 10720,
+    "title": "Free-Standing Professional Gas Ranges Recalled Due to Risk of Burn Hazard; Manufactured by Fisher & Paykel",
+    "image": "https://www.cpsc.gov/s3fs-public/Picture7_9.jpg",
+    "read": {
+     "brand": "Fisher & Paykel",
+     "product_type": "gas range",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Only the brand name on the oven door is legible. No model, serial, date code or UPC is visible; this looks like a product photo with no rating label. The small text under the control knobs is too small to read."
+    },
+    "verdict": "Possible match",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 0.6,
+    "legibility": "partial",
+    "top_id": 10720
+   },
+   {
+    "recall_id": 10180,
+    "title": "Forever 21 Recalls Children's Pajamas Due to Burn Hazard; Violation of Federal Flammability Regulations; Sold Exclusively by Forever 21",
+    "image": "https://www.cpsc.gov/s3fs-public/forever-21-5.png",
+    "read": {
+     "brand": "Forever 21",
+     "product_type": null,
+     "model_numbers": [
+      "01298115"
+     ],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [
+      "01298115"
+     ],
+     "legibility": "clear",
+     "uncertain": "The product type is not shown; this is only an importer label. The brand is taken from the importer text 'FOREVER 21 DR, S.R.L.'. The number 01298115 appears as the barcode digits and as '#01298115', so it may be an internal item number and not a true UPC. Other printed identifiers: PO 24006157, RN# 94981, CA# 07658."
+    },
+    "verdict": "Recalled",
+    "hit": true,
+    "in_rulebook": true,
+    "score": 1.0,
+    "legibility": "clear",
+    "top_id": 10180
+   },
+   {
+    "negative": "nameplates-20070801065dr-dresden-sporbitz-altsporbitz-5-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "Commemorative stone wall plaque (historic inscription, not a consumer product)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "Anno 1763 den 22 May"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "This is an engraved stone plaque in Fraktur-style script, not a consumer product label. It has no brand, model, serial or UPC. The date line reads 'Was Anno 1763 den 22 May' and the day number is likely 22 but could be misread. The signature appears to read 'Gabriel Otto'. The body text is only partly legible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-20080806105dr-goppeln-bannewitz-dorfstra-e-12-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "Historic stone house inscription plaque (not a consumer product)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "1781"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is a carved building plaque, not a consumer product, so it has no brand, model, serial or UPC. The year 1781 is the construction date in the inscription. The text is in German Fraktur: 'Mutter und Sohn haben gebaut / So beide haben Gott vertraut / ein Haus zur Nahrung und Segen / wollen wandeln auf Gottes Wegen / Gott bewahr für Krieg und Brand / und das ganze Sachsen Land / George Rühle. 1781'. A few letters are weathered, mainly in 'Nahrung' and 'Gottes'."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-2020-08-18-pk-landesregierung-rlp-by-olafkosinsky-mg-3057-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "Desk name placard (table nameplate)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is a name placard, not a consumer product with product codes. It reads 'Dr. Volker Wissing, Stellvertretender Ministerpräsident sowie Minister für Wirtschaft, Verkehr, Landwirtschaft und Weinbau' with the Rheinland-Pfalz Staatskanzlei logo. No brand, model, serial, date or barcode identifiers are visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-2021-02-26-name-plate-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "wooden name sign with raised metal letters reading \"ANTONIO LUNA\"",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is a name plaque, not a labeled consumer product. The only text is \"ANTONIO LUNA\". There is no brand, model number, serial number, date code or UPC."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-2024-10-06-statistisches-bundesamt-1070753-jpg.jpg",
+    "read": {
+     "brand": "DESTATIS",
+     "product_type": "Building entrance sign (Statistisches Bundesamt, Gustav-Stresemann-Ring 11)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is a building sign, not a consumer product. It has no model numbers, serial numbers, date codes or barcodes. The only printed text is 'DESTATIS', 'Statistisches Bundesamt' and 'Gustav-Stresemann-Ring 11'."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-25-ves-jubileum-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "commemorative plaque with milliammeter on wooden base (25th company anniversary gift)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "1920-1945"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The engraved Hungarian text reads 'A vállalat 25 éves fennállása alkalmából Munkatársai'. It is faint in places, and the 'éves' and the '1920-1945' dates are partly worn. The meter face shows only 'mA'. No brand, model or serial number is visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-40-hilton-ave-gcny-nrhp-historical-plaque-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "historic place commemorative plaque (National Register of Historic Places marker, A.T. Stewart Home)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "CIRCA 1871 TO 1878"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is not a consumer product. It is a bronze historic marker mounted on a stone wall. The plaque reads: 'THIS A.T. STEWART HOME HAS BEEN PLACED ON THE NATIONAL REGISTER OF HISTORIC PLACES BY THE UNITED STATES DEPARTMENT OF THE INTERIOR CIRCA 1871 TO 1878'. No brand, model, serial or UPC is printed on it."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-5593-kolhapur-nameplate-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "steam locomotive nameplate",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The only printed text is the name 'KOLHAPUR' on the nameplate. It is a locomotive name, not a brand, model number or serial number. No other identifiers are visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-6a-01-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "desk nameplate (glass-base name plate)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "No brand, model, serial, date code or UPC is printed. The only text is the nameplate content: 'HON. ALLAN LAWRENCE S. GALVEZ', 'SB Member', and a seal reading 'MUNICIPALITY OF SAN ILDEFONSO' with '1875'. The seal text is small and partly hard to read."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-a-plate-492080544-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "metal equipment cover or plug with a Cyrillic data plate (mounted on a red-painted ring or flange)",
+     "model_numbers": [
+      "6?38/0-?98"
+     ],
+     "serial_numbers": [],
+     "date_codes": [
+      "19??"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The plate is small, angled and glare-affected. The Cyrillic text appears to read 'ЗАГЛУШКА НА ВХОДНИЯ ...', 'ЧЕРТ. №', 'ВЕС' and 'ДАТА НА ИЗГОТОВЯВАНЕ', but I am not confident of this. The drawing number after 'ЧЕРТ. №' is only partly readable, and its punctuation and the characters before '98' are uncertain. The year after '19' is unreadable. The stamped or handwritten fields (weight, serial number, 'ОН' entry) are too faint to read. No brand or barcode is visible."
+    },
+    "verdict": "Possible match",
+    "false_alarm": true,
+    "score": 0.8,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-agrafe-jupiter-png.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "Military medal clasp / ribbon bar with the inscription \"JUPITER\"",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": null
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-ana-martinha-da-silva-placa-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "commemorative bronze plaque on granite monument base (not a consumer product)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "This is a memorial plaque for Ana Martinha da Silva, not a product label, so it has no model numbers, serial numbers, manufacture dates or barcodes. The text mentions a record certificate number, apparently 'nº 841', and a death date, 27/07/2004. Neither is a product identifier, so I left them out. Some words are worn or low-contrast, for example the age line and the certificate number. The logo at lower right appears to be the Mato Grosso state government's, not a product brand."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-apostolic-nunciature-to-the-philippines-03-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "Wall-mounted brass signage plaques (not a consumer product): street number plate and Apostolic Nunciature nameplate",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The image shows a building wall with a brass house-number plate reading '2140' and a brass plaque reading 'APOSTOLIC NUNCIATURE'. Neither is a product label. The number 2140 is a street address, not a model number, so I left model_numbers empty. The brass is reflective and the '2140' plate is slightly weathered, but the digits look like 2140."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-art-name-plate-co-american-medical-directory-1906-advert-png.jpg",
+    "read": {
+     "brand": "Art Name Plate Co.",
+     "product_type": "metal name plates (advertisement)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": null
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-aub-byblos-bank-art-gallery-name-sign-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "Dedication plaque (AUB Byblos Bank Art Gallery)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "Dedicated in 2013"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is a wall plaque, not a consumer product. It has no brand, model number, serial number or UPC. The only printed date is the dedication year, 2013."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-bellesalle-akihabara-sumitomo-fudosan-akihabara-building-nameplate-at.jpg",
+    "read": {
+     "brand": null,
+     "product_type": null,
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "This image shows a building entrance, not a consumer product or label. Visible signage: 'PC-DIY EXPO 秋の陣' banner, 'イベントホール ベルサール秋葉原', '住友不動産秋葉原ビル SUMITOMO FUDOSAN AKIHABARA BLDG.'. There are no model, serial, date or barcode identifiers."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "unreadable"
+   },
+   {
+    "negative": "nameplates-bergheim-plainberg-naturbestattungsfl-che-maria-plain-2026-09-04-12-j.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "memorial plaque wall with small engraved nameplates under a shingled roof",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "This is not a consumer product label. It is a wall of hundreds of small black engraved plaques. The text on each plaque is too small and low-resolution to read. No brand, model number, serial number, date code or UPC is legible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "unreadable"
+   },
+   {
+    "negative": "nameplates-bergheim-plainberg-naturbestattungsfl-che-maria-plain-2026-09-04-2-jp.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "memorial wall with small name plaques and grave candles (outdoor, not a consumer product)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "The image shows an outdoor stone memorial block with many small plaques, topped with candle holders, in a park. It is not a consumer product with a label. The plaque text is too small to read, and no brand, model, serial, date code or barcode is visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "unreadable"
+   },
+   {
+    "negative": "nameplates-bergheim-plainberg-naturbestattungsfl-che-maria-plain-2026-09-04-8-jp.jpg",
+    "read": {
+     "brand": null,
+     "product_type": null,
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "unreadable",
+     "uncertain": "Image is an outdoor memorial wall with many small plaques and candles on top, not a consumer product label. The plaque text is too small to read, and no product identifiers are visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "unreadable"
+   },
+   {
+    "negative": "nameplates-bodenmarke-1-bavaria-ullersricht-jpg.jpg",
+    "read": {
+     "brand": "Bavaria",
+     "product_type": "porcelain dish/plate (backstamp)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The first letter of the bottom line is cut off, so it reads '?LLERSRICHT-WEIDEN' and is probably 'ULLERSRICHT-WEIDEN' (Ullersricht-Weiden). The gold marks at the right are worn and unreadable, and the last letter 'N' is partly cut off. The blue lion with crown is a logo and not an identifier."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-brandes-2-3363401446-jpg.jpg",
+    "read": {
+     "brand": "C. Brandes",
+     "product_type": "maker's nameplate (engraved brass and silver plaque on a wooden case)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The address line reads 'WASSERTHORSTRASSE 92'. The street number could be read as 92 or 82, but 92 looks most likely. The round medallions are probably award medals and their inscriptions are too small to read."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-bridge-detail-maker-s-name-plate-geograph-org-uk-1066802-jpg.jpg",
+    "read": {
+     "brand": "Tubewrights Ltd",
+     "product_type": "bridge tube junction cap plate (footbridge railing plaque)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The embossed text reads 'TUBEWRIGHTS LTD' and 'NEWPORT MON'. The apostrophe after TUBEWRIGHT is hard to see. The white graffiti 'IM60' or 'WM5?0' is not part of the product, so I left it out as an identifier."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-bronze-front-door-sign-by-the-portrait-genre-and-history-painter-walt.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "brass nameplate",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The only text is the name \"WALTER PETERSEN\" in raised letters. It is not a brand, model, serial, date, or UPC identifier, so those fields are empty."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-brunello-di-montalcino-italy-5874155187-jpg.jpg",
+    "read": {
+     "brand": "Garbellotto",
+     "product_type": "oak wine barrel (cask) head with manufacturer plate",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "DAL 1775"
+     ],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "The stenciled number on the left is cut off and blurry (looks like 'HL' or 'III' followed by a partial character). The stenciled number on the right reads '10.8', most likely a capacity or volume marking and not a model or serial number. The 'DAL 1775' text in the round stamp is very small. The plate also reads 'Conegliano Veneto Italia' and 'Botti Barili Tini'."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-caroline-plate-crewe-gresty-bridge-depot-open-day-2018-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "locomotive nameplate",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The only printed text is the name \"CAROLINE\" on a red nameplate, mounted on a green panel with louvred vents. It is a name, not a brand, and there are no model numbers, serial numbers, date codes or UPCs."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-casa-canaletto-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "commemorative marble wall plaque",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "1697 - 1768"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is not a consumer product. It is a marble plaque reading 'IN QUESTA CASA VISSE ANTONIO CANAL DETTO IL CANALETTO 1697 - 1768 / NEL SECONDO CENTENARIO DELLA MORTE / AZIENDA AUTONOMA SOGGIORNO TURISMO VENEZIA'. The dates are the lifespan of the person commemorated, not manufacture dates. There are no model numbers, serial numbers or UPCs."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-casa-natale-di-benedetto-marcello-png.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "commemorative marble wall plaque (inscription for Benedetto Marcello)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [
+      "24 LUGLIO 1686",
+      "1898"
+     ],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": null
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-columbus-atlas-building-ohptc-coaf-6033347068-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "building nameplate sign (brass plaque reading \"THE ATLAS BUILDING\")",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": null
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-commission-on-human-rights-philippines-27-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "memorial plaque (metal plate mounted on granite)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is not a consumer product label. The plaque reads 'JOSE W. DIOKNO 1922 - 1987', which looks like a name and life dates, not a manufacture date or product code. No brand, model, serial or barcode is printed on it."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-diaz-bollettino-della-vittoria-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "commemorative bronze wall plaque (Italian Victory Bulletin, Comando Supremo, signed Diaz)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "Not a consumer product; no brand, model, serial or UPC identifiers present. The only date is the inscription date 'IV NOVEMBRE MCMXVIII', which is historical text and not a manufacture code."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-don-mariano-eugenio-house-2026-07-04-casa-domingo-l-robles-mingo-s-fa.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "desk nameplate (marble/alabaster) on a shelf with trophies and awards",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "This is not a consumer product with a label. The nameplate reads 'Engr. Domingo L. Robles' in script. A small sticker at top left shows 'At your service' and a partial code that may be 'XX3558', but I can't read it with confidence. The award medallion at lower right has text too small to read, apart from what may be '80'. No model, serial, date or UPC codes are visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-door-plate-england-1860-1910-wellcome-l0058362-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "brass name plate / engraved brass plaque (\"DR. WARD COUSINS.\")",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Main text reads 'DR. WARD COUSINS.' (clear). A tiny stamped mark near the right edge, possibly '18.8.51' or similar, is too small to read confidently, so it is not recorded as a date code."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-dr-heidelberg-tivadar-vegy-szeti-gy-r-budapest-1-jpg.jpg",
+    "read": {
+     "brand": "Dr. Heidlberg Tivadar Vegyészeti Gyár",
+     "product_type": "Art Nouveau metal advertising plaque",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The first line reads 'D.HEIDLBERG TIVADAR'. The 'Dr.' abbreviation is slightly worn, and the 'R' in 'Dr' is not clearly visible. The plaque has no model numbers, serial numbers, date codes or barcodes. The text reads 'VEGYÉSZETI GYÁR BUDAPEST'."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-dr-heidelberg-tivadar-vegy-szeti-gy-r-budapest-2-jpg.jpg",
+    "read": {
+     "brand": "Dr. Heidlberg Tivadar",
+     "product_type": "Art Nouveau metal plaque (manufacturer's sign)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The text reads 'Dr. HEIDLBERG TIVADAR VEGYESZETI GYÁR BUDAPEST'. The 'Dr.' abbreviation is slightly worn. The company is a Hungarian chemical factory, so the plaque names the maker and the product type is inferred from its appearance. No model numbers, serial numbers, dates or barcodes are visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-dr-heidelberg-tivadar-vegy-szeti-gy-r-budapest-3-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "decorative cast metal relief plaque (Art Nouveau style female profile)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "Only partial lettering at the bottom edge is visible, reading roughly 'VADAR' or 'VADAP' (the first letter may be partly cut off and the last letter is cropped). It is not clear whether this is a brand, a word or a place name, so no brand was assigned. No model numbers, serial numbers, date codes or barcodes are visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-dscn0228-flickr-pjbeardsley-jpg.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "wooden donation plaques (ema-style votive boards) with handwritten Japanese donor names and amounts",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "This is not a consumer product with a label. It is a wall of wooden plaques showing donation amounts (e.g. 金五萬圓, 金参萬圓, 萬圓) and donor names in Japanese brush script. No brand, model number, serial number, date code or UPC is visible. Some names are only partly legible, and the bottom row is cropped."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   },
+   {
+    "negative": "nameplates-emailschild-von-1949-jpg.jpg",
+    "read": {
+     "brand": "Friedrich Herzog & Co.",
+     "product_type": "enamel sign",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": null
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-engineers-ireland-nameplate-jpg.jpg",
+    "read": {
+     "brand": "Engineers Ireland",
+     "product_type": "wall-mounted brass name plaque (building sign)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "This is a building sign, not a consumer product. The text reads 'The Institution of Engineers of Ireland' and 'Cumann na nInnealtóirí'. The fada accent in the Irish text is hard to make out because of reflections. No model, serial, date or UPC codes are visible."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-engraved-name-plate-on-travelling-writing-case-owned-by-charles-harpe.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "engraved brass nameplate inlaid in wood (likely on a box or case)",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "clear",
+     "uncertain": "The only text is the engraved owner name 'Mr. C. Harper' in blackletter script. The final letters of 'Harper' are slightly ambiguous because of the ornate script. There are no brand, model, serial, date or barcode identifiers."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "clear"
+   },
+   {
+    "negative": "nameplates-esp-islas-baleares-menorca-comarca-ciutadella-es-mercadal-santuario-d.jpg",
+    "read": {
+     "brand": null,
+     "product_type": "memorial plaques listing names (stone monument with three engraved name plaques); not a consumer product",
+     "model_numbers": [],
+     "serial_numbers": [],
+     "date_codes": [],
+     "upcs": [],
+     "legibility": "partial",
+     "uncertain": "This is not a consumer product or product label. It is a stone monument with three plaques of engraved personal names, so there are no brand, model, serial, date-code or UPC identifiers. A small heading at the top of the left plaque, possibly containing a year, is too small to read with confidence. The names are not transcribed because they are not product identifiers."
+    },
+    "verdict": "No match found",
+    "false_alarm": false,
+    "score": 0.0,
+    "legibility": "partial"
+   }
+  ]
+ }
+]
