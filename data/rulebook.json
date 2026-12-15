@@ -9557,6 +9557,192 @@
   }
  },
  {
+  "recall_id": 10788,
+  "title": "MiniWarGaming and Primal Horizon Disc Magnets Recalled Due to Risk of Serious Injury or Death from Ingestion; Violate Mandatory Standard for Magnets; Imported by MiniWarGaming",
+  "date": "2026-05-28",
+  "rules": {
+   "brand": "MiniWarGaming and Primal Horizon",
+   "product_type": "disc magnets",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "MWGMAG_116_132",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_12_116",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_14_116",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_18_116",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_316_116",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_332_116",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_38_116",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_316_332",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_14_332",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_38_332",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MWGMAG_MEGA",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10001",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10002",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10003",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10004",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10005",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10006",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10007",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10008",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10009",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10010",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10011",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10201",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10202",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10203",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10204",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10210",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PH10301",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The product codes are listed as printed on the package (the back of the Primal Horizon clamshell), not on the tiny magnets themselves, so the packaging is needed to match a code.",
+   "hazard": "The magnets are stronger than permitted and fit within the small parts cylinder, so if swallowed they can attract each other and cause serious internal injury or death.",
+   "what_to_do": "Stop using the magnets immediately and keep them away from children. Contact MiniWarGaming for a prepaid shipping label to return them for a full refund."
+  }
+ },
+ {
   "recall_id": 10780,
   "title": "ABC Trading Recalls Children's Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Toys",
   "date": "2026-05-21",
@@ -97977,6 +98163,255 @@
   }
  },
  {
+  "recall_id": 8277,
+  "title": "MAAX Spas Recalls Hot Tubs and Swim Spas Due to Fire Hazard",
+  "date": "2018-03-13",
+  "rules": {
+   "brand": "MAAX Spas",
+   "product_type": "hot tub and swim spa",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "461",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "470",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "471",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "472",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "480",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "481",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "482",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "780",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "781",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "5200",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "5300",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "5400",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "5600",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "7000",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "7500",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "8000",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "8500",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "9000",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "DT6",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "ENV",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "ES",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "ESX",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "GRD",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "LT6",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MON",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "MT6",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "NUG",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "PRS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "RB4",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "RL4",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "RS1",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "RS2",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "XB4",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "XL4",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "XSD",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "XSL",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "XSP",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "XSR",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model name (first 3 or 4 digits of serial number)",
+    "serial number"
+   ],
+   "label_location": "Engraved silver plate on the lower right or lower left corner of the front side of the hot tub or swim spa",
+   "checkability": "label",
+   "checkability_reason": "The model is the first 3 or 4 digits of the serial number engraved on a silver plate on the spa, so an owner can compare it to the listed models.",
+   "hazard": "The Delta UV generator (model EA-4H-5) inside the spa can ignite during use, posing a fire hazard.",
+   "what_to_do": "Stop using the hot tub or swim spa immediately and contact a MAAX Spas dealer for a free repair. You can also call MAAX Spas at 800-413-2704 or visit www.deltaUVrepair.com."
+  }
+ },
+ {
   "recall_id": 8276,
   "title": "Golden State Warriors Menorahs Recalled by BDA Due to Fire and Burn Hazards (Recall Alert)",
   "date": "2018-03-08",
@@ -107839,6 +108274,188 @@
   }
  },
  {
+  "recall_id": 8003,
+  "title": "Polaris Recalls Sportsman 850 and 1000 All-Terrain Vehicles Due to Burn and Fire Hazards",
+  "date": "2017-03-21",
+  "rules": {
+   "brand": "Polaris",
+   "product_type": "all-terrain vehicle (ATV)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "A15SXA85AJ",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXA85AA",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXA85AC",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXE85AS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXE85AM",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SYE85AS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SYE85AV",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXE95AW",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXE95AK",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXE95AC",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SYE95AX",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SXL95AM",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A15SYL95AP",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXA85A2",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXA85A1",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXA85A9",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXE85AB",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXE85AS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXN85A3",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXE85AM",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SYE85AS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXE95AG",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXE95AR",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXD95A9",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SYE95AK",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SXM95AL",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "A16SYE95AP",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number"
+   ],
+   "label_location": "fuel tank cover",
+   "checkability": "label",
+   "checkability_reason": "The model number is printed on the fuel tank cover and all units of the listed models are recalled, so an owner can compare it to the list.",
+   "hazard": "The right side panel heat shield can melt, and in 2015 Sportsman 1000 ATVs exhaust springs can stretch and damage the exhaust seal, posing burn and fire hazards.",
+   "what_to_do": "Stop using the ATV immediately and contact Polaris at 800-765-2747 or www.polaris.com to schedule a free repair."
+  }
+ },
+ {
   "recall_id": 8002,
   "title": "Advanced Sports International Recalls Fuji Bicycles Due to Fall Hazard",
   "date": "2017-03-15",
@@ -115494,6 +116111,70 @@
    "checkability_reason": "Affected units are identified by size (children's chests and dressers taller than 23.5 inches, adult chests and dressers taller than 29.5 inches) and the printed model name and date stamp on the underside of the top panel or inside the side panel, so no packaging or receipt is needed, though the notice does not list the non-MALM model names.",
    "hazard": "The chests and dressers can tip over if not anchored to the wall, posing a serious tip-over and entrapment hazard that can kill or injure children.",
    "what_to_do": "Stop using any recalled chest or dresser that is not anchored to the wall and move it where children cannot reach it. Contact IKEA at 866-856-4532 or www.IKEA-USA.com/recallchestsanddressers for a refund or a free wall-anchoring kit."
+  }
+ },
+ {
+  "recall_id": 7780,
+  "title": "Polaris Recalls Ranger ROVs Due to Fire Hazard (Recall Alert)",
+  "date": "2016-06-28",
+  "rules": {
+   "brand": "Polaris",
+   "product_type": "recreational off-highway vehicle (ROV)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "Ranger 570",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Model year 2015 and/or 2016 (the notice's model list does not clearly split models by year)"
+    },
+    {
+     "model": "Ranger 570 2x4",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Model year 2015 and/or 2016 (the notice's model list does not clearly split models by year)"
+    },
+    {
+     "model": "Ranger 570 EPS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Model year 2015 and/or 2016 (the notice's model list does not clearly split models by year)"
+    },
+    {
+     "model": "Ranger 570 EPS HD",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Model year 2015 and/or 2016 (the notice's model list does not clearly split models by year)"
+    },
+    {
+     "model": "Ranger 570 EPS ZUG",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Model year 2015 and/or 2016 (the notice's model list does not clearly split models by year)"
+    },
+    {
+     "model": "Ranger Crew 570",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Model year 2015 and/or 2016 (the notice's model list does not clearly split models by year)"
+    },
+    {
+     "model": "Ranger Crew 570 EPS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Model year 2015 and/or 2016 (the notice's model list does not clearly split models by year)"
+    }
+   ],
+   "identifiers_on_product": [
+    "\"Ranger\" printed on rear box",
+    "\"570\" printed on hood",
+    "\"Polaris\" stamped on front grill"
+   ],
+   "label_location": "Rear box, hood and front grill",
+   "checkability": "by_appearance",
+   "checkability_reason": "All 2015 and 2016 model year Ranger 570 ROVs are recalled and can be recognized by the Ranger, 570 and Polaris markings, though the notice does not say where to find the model year.",
+   "hazard": "The ROVs can overheat during heavy engine loading, slow-speed intermittent use and/or high outdoor temperatures and catch fire.",
+   "what_to_do": "Stop using the recalled ROVs immediately and contact Polaris at 800-765-2747 to schedule a free repair."
   }
  },
  {
