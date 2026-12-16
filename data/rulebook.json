@@ -69339,6 +69339,150 @@
   }
  },
  {
+  "recall_id": 9069,
+  "title": "Cheyenne Products Recalls Folding Chairs and Barstools Due to Fall Hazard",
+  "date": "2021-05-19",
+  "rules": {
+   "brand": "Mainstay",
+   "product_type": "folding metal chairs and barstools",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "FB1477",
+     "upcs": [
+      "050276993391"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 8/2015 - 9/2016"
+    },
+    {
+     "model": "FB1477-R, CPFB1477-R",
+     "upcs": [
+      "050276996712"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 5/2016 - 6/2019"
+    },
+    {
+     "model": "FB1477FL-COM, CPFB1477FL-COM",
+     "upcs": [
+      "050276994480"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 12/2015 - 5/2019"
+    },
+    {
+     "model": "FB1479-24",
+     "upcs": [
+      "050276993445"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 6/2015 - 11/2017"
+    },
+    {
+     "model": "FB1479-R-24, CPFB1479-R-24",
+     "upcs": [
+      "050276996699"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 5/2016 - 2/2019"
+    },
+    {
+     "model": "FB1479",
+     "upcs": [
+      "050276993414"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 6/2015 - 11/2017"
+    },
+    {
+     "model": "FB1479-R-29, CPFB1479-R-29",
+     "upcs": [
+      "050276996705"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 5/2016 - 6/2019"
+    },
+    {
+     "model": "FBS99-24, CPFBS-24",
+     "upcs": [
+      "050276984863"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 7/2013 - 3/2021"
+    },
+    {
+     "model": "FBS99-24FL-COM, CPFBS99-24FL-COM",
+     "upcs": [
+      "050276994466"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 12/2015 - 12/2020"
+    },
+    {
+     "model": "FBS99-29FL-COM, CPFBS99-29FL-COM",
+     "upcs": [
+      "050276994473"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 12/2015 - 12/2020"
+    },
+    {
+     "model": "FBS99-30, CPFBS99-30",
+     "upcs": [
+      "050276984870"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 8/2013 - 4/2021"
+    },
+    {
+     "model": "FBS133-24, CPFBS133-24",
+     "upcs": [
+      "050276984887"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 11/2013 - 4/2021"
+    },
+    {
+     "model": "FBS133-24FL-COM, CPFBS133-24L-COM",
+     "upcs": [
+      "050276994497"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 12/2015 - 12/2020"
+    },
+    {
+     "model": "FBS133-29FL-COM, CPFBS133-29FL-COM",
+     "upcs": [
+      "050276994503"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 12/2015 - 8/2019"
+    },
+    {
+     "model": "FBS133-30, CPFBS133-30",
+     "upcs": [
+      "050276984894"
+     ],
+     "serial_rule": null,
+     "date_rule": "Production dates 8/2013 - 4/2021"
+    }
+   ],
+   "identifiers_on_product": [
+    "manufacturer name (Cheyenne Products or Cheyenne Industries)",
+    "production date (month and year)",
+    "model number",
+    "UPC",
+    "barcode"
+   ],
+   "label_location": "White sticker labels on the bottom of the seat",
+   "checkability": "label",
+   "checkability_reason": "The stickers on the bottom of the seat show the model number, UPC and production month/year, which can be matched against the notice's list of affected models and dates.",
+   "hazard": "The weld attaching the legs to the seat bottom can break, posing a fall hazard.",
+   "what_to_do": "Stop using the chairs and barstools immediately and contact Cheyenne for a full refund (833-351-1707, cheyennerecall@nbg-home.com, or www.cheyenneproducts.com)."
+  }
+ },
+ {
   "recall_id": 9063,
   "title": "Alliance Chemical Recalls Sodium Hydroxide Products Due to Failure to Meet Child Resistant Packaging Requirement and Violation of FHSA Labeling (Recall Alert)",
   "date": "2021-05-13",
@@ -77156,6 +77300,34 @@
    "checkability_reason": "The model year and model name are printed on the snowmobile itself and the VIN is stamped on the tunnel, so an owner can tell whether theirs is included without packaging or a receipt (the VIN lookup on Polaris's site is an optional extra check).",
    "hazard": "The fuel hose can be improperly secured, posing a fire hazard.",
    "what_to_do": "Stop using the recalled snowmobile immediately and contact a Polaris dealer to schedule a free inspection and, if needed, a free repair. You can also check your VIN on Polaris's Product Safety Recalls page or call 800-765-2747."
+  }
+ },
+ {
+  "recall_id": 8859,
+  "title": "Rocky Mountain Bicycles Recalls Non-Electric Instinct, Instinct BC and Pipeline Bicycles with Alloy Frames Due to Fall and Injury Hazards",
+  "date": "2020-07-16",
+  "rules": {
+   "brand": "Rocky Mountain",
+   "product_type": "alloy-frame trail bicycle (non-electric)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "Non-electric alloy-frame Instinct, Instinct BC and Pipeline bikes with serial numbers beginning PRK17 (all), PRK18 (all), or PRK19 within the specific ranges listed in the notice (e.g., PRK190001 to PRK1900454, PRK1900456 to PRK1900462, PRK1900466 to PRK1900474, and so on up to PRK1900874). Check the notice's full list for PRK19 serials.",
+     "date_rule": "Model years 2018-2020 (sold August 2017 through June 2020)"
+    }
+   ],
+   "identifiers_on_product": [
+    "serial number",
+    "model name (Instinct, Instinct BC or Pipeline)",
+    "brand name (Rocky Mountain)"
+   ],
+   "label_location": "Serial number is engraved under the bottom frame bracket (bottom bracket); the model name is printed inside the left seatstay; 'Rocky Mountain' is printed on the downtube.",
+   "checkability": "label",
+   "checkability_reason": "The owner can read the serial number engraved on the bottom bracket and compare it with the PRK17, PRK18 and PRK19 serial rules in the notice.",
+   "hazard": "The front frame triangle can crack and the head tube can separate from the frame, causing fall and injury hazards.",
+   "what_to_do": "Stop using the bike immediately and check the serial number under the bottom bracket against the notice. If it is affected, contact Rocky Mountain (877-744-1515 or www.bikes.com/en/safety-recall) or an authorized dealer for a free replacement front triangle."
   }
  },
  {

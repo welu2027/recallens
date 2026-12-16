@@ -1,8 +1,8 @@
 {
  "all": {
-  "recalls": 3380,
+  "recalls": 3382,
   "counts": {
-   "label": 1663,
+   "label": 1665,
    "label_plus_website": 161,
    "needs_packaging_or_receipt": 250,
    "by_appearance": 1254,
