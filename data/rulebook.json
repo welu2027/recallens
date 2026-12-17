@@ -1,5 +1,268 @@
 [
  {
+  "recall_id": 11103,
+  "title": "Bashert Recalls Greaton, Treaton and Nutan Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Bashert",
+   "product_type": "mattress",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "Prototype ID 914382"
+   ],
+   "label_location": "Sewn-in white label on the side of the mattress",
+   "checkability": "label",
+   "checkability_reason": "The notice says 'Prototype ID 914382' is printed on a sewn-in side label of the recalled mattresses, so someone with the mattress can check it for that ID.",
+   "hazard": "The mattresses violate the mandatory flammability standard, posing a risk of serious injury or death from fire.",
+   "what_to_do": "Stop using the mattress immediately and contact Bashert for a full refund. You will be asked to write 'RECALLED' on the top surface in permanent marker, email a photo to BashertMattressRecall@gmail.com, then dispose of it."
+  }
+ },
+ {
+  "recall_id": 11101,
+  "title": "American Play Recalls Vuly Play Children’s Playground Equipment Due to Risk of Serious Injury from Fall Hazard",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Vuly Play",
+   "product_type": "playground swing seat (for swing sets and monkey bar playsets)",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold October 2025 through September 2026"
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All swing seats (cream plastic seat with black side ropes and hardware), whether sold individually or with the Vuly Max 2.1 or Quest 2.1 sets, are recalled, and the notice gives no model, serial or date codes, so they are identified by appearance.",
+   "hazard": "The swing seat can detach, posing a risk of serious injury from a fall.",
+   "what_to_do": "Stop using the swing seats immediately. Contact Vuly Play at 833-333-8888 or recall@vulyplay.com for a free replacement seat, including shipping and swing removal instructions."
+  }
+ },
+ {
+  "recall_id": 11109,
+  "title": "Guangdong Global Lihua Technology Group Recalls Anrli Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Anrli",
+   "product_type": "youth all-terrain vehicle (ATV)",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Anrli Youth 36V 500W ATV (black, red or blue) are recalled, and the notice says the ATVs have no distinguishing labels, so identification relies on the product's appearance and brand. The Wayfair SKU ARCI1106 is not printed on the product.",
+   "hazard": "The youth ATVs violate the federal mandatory ATV standard (inadequate suspension, missing brake lights, no approved ATV action plan), posing a crash hazard that could cause serious injury or death.",
+   "what_to_do": "Stop using the recalled youth ATVs immediately. Call 917-216-4138 or email wylewa@163.com to register and get a full refund, including free pickup."
+  }
+ },
+ {
+  "recall_id": 11104,
+  "title": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "CompoCloset",
+   "product_type": "dry flush sealing toilet and adapter kit with lithium-ion battery",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Sold March 2026 through September 2026; battery-powered versions only (12V versions with no battery are not included)"
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "The notice lists no model, serial or date codes; all battery-powered S1 toilets (white or gray 'Noir') and black S1 adapter kits are affected, while the 12V no-battery version is excluded.",
+   "hazard": "The lithium-ion batteries do not prevent charging below 0°C (32°F), which can cause battery damage, a short circuit and a thermal event, risking serious injury or death from fire.",
+   "what_to_do": "Stop using the toilet or adapter kit immediately, unplug it from all power sources, and register at https://compocloset.com/pages/recall for a refund (if bought directly from CompoCloset.com) or a free repair (Kickstarter rewards). Do not throw the recalled battery in the trash or regular recycling; contact your household hazardous waste center about disposal."
+  }
+ },
+ {
+  "recall_id": 11108,
+  "title": "iGarden Recalls Swim Jets Due to Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act\n",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "iGarden",
+   "product_type": "swim jets",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "P100",
+     "upcs": [],
+     "serial_rule": "18-digit serial numbers beginning with \"35010\"",
+     "date_rule": null
+    },
+    {
+     "model": "P160",
+     "upcs": [],
+     "serial_rule": "18-digit serial numbers beginning with \"35010\"",
+     "date_rule": null
+    },
+    {
+     "model": "P200",
+     "upcs": [],
+     "serial_rule": "18-digit serial numbers beginning with \"35010\"",
+     "date_rule": null
+    },
+    {
+     "model": "P230",
+     "upcs": [],
+     "serial_rule": "18-digit serial numbers beginning with \"35010\"",
+     "date_rule": null
+    },
+    {
+     "model": "P1100",
+     "upcs": [],
+     "serial_rule": "18-digit serial numbers beginning with \"35010\"",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "18-digit serial number"
+   ],
+   "label_location": "Labels on the rear of the swim jets' control box; the 18-digit serial number is also marked on the swim jets' body. Both also appear in the \"Device Information\" screen of the iGarden APP.",
+   "checkability": "label",
+   "checkability_reason": "The model number and 18-digit serial number (beginning with \"35010\") are printed on the product's control box label and body, so a person holding the product can check them.",
+   "hazard": "The swim jets violate Virginia Graeme Baker Pool and Spa Safety Act entrapment protection standards, posing an entrapment and drowning hazard to swimmers and bathers, and lack required markings, service life statements and installation/maintenance instructions.",
+   "what_to_do": "Immediately unplug and stop using the swim jets and contact iGarden (888-525-9892, recall@igarden.ai or igarden.ai/en/swim-jet-p-recall) to request a prepaid label to ship the product back for destruction and receive a full refund."
+  }
+ },
+ {
+  "recall_id": 11102,
+  "title": "CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "CLAM",
+   "product_type": "rechargeable hand warmer",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "OC-H01",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "model number"
+   ],
+   "label_location": "Model number is printed on the underside of the unit.",
+   "checkability": "label",
+   "checkability_reason": "The model number OC-H01 is printed on the underside of each hand warmer, and the notice lists no serial or date restrictions, so someone holding the product can check it.",
+   "hazard": "The lithium-ion battery and electrical components can overheat and ignite, risking serious injury or death from fire and burns.",
+   "what_to_do": "Stop using the hand warmers immediately and go to https://clamoutdoors.com/pages/hand-warmer-recall for a claim number. Mark the product \"Recalled\", email a photo showing it and its model number to recall@clamoutdoors.com for a refund or $50 store credit, and dispose of it as lithium-ion battery hazardous waste, not in the trash or regular recycling."
+  }
+ },
+ {
+  "recall_id": 11105,
+  "title": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "LiCB",
+   "product_type": "lithium button cell and coin batteries",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "CR1225",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CR1632",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "brand name \"LiCB\"",
+    "battery type CR1225 or CR1632"
+   ],
+   "label_location": "Embossed on the battery (also printed on the packaging)",
+   "checkability": "by_appearance",
+   "checkability_reason": "All LiCB-branded CR1225 and CR1632 batteries are recalled, and the brand and type are embossed on each battery, so no serial or date code is needed.",
+   "hazard": "The batteries lack child-resistant packaging and the warning labels required by Reese's Law, and swallowing them can cause serious injury, internal chemical burns, or death.",
+   "what_to_do": "Stop using the batteries immediately and keep them where children cannot reach them. Email LiCB at LiCBCoinBatteryrecall@outlook.com for a full refund, and dispose of the batteries according to local hazardous waste guidelines."
+  }
+ },
+ {
+  "recall_id": 11107,
+  "title": "Vanderhall Expands Recall of Brawley GTS Electric Recreational Off-road Vehicles (ROVs) Due to Risk of Serious Injury or Death from Injury and Crash Hazard",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Vanderhall",
+   "product_type": "electric recreational off-road vehicle (ROV)",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "VINs ranging from XXXXXXXXXXXXX5927 through XXXXXXXXXXXXX6152 (the last four digits run from 5927 to 6152)",
+     "date_rule": "Model Year 2024, 2025 and 2026 Brawley GTS Electric ROVs"
+    }
+   ],
+   "identifiers_on_product": [
+    "VIN (vehicle identification number)",
+    "Vanderhall logo on the bottom of the door on each side"
+   ],
+   "label_location": "VIN is under the dashboard on the driver's side of the vehicle",
+   "checkability": "label",
+   "checkability_reason": "The owner can read the VIN under the driver's-side dashboard and compare it to the stated range of 5927 through 6152 for model years 2024-2026.",
+   "hazard": "The steering shaft can loosen or disconnect, causing loss of steering control and risking serious injury or death from a crash.",
+   "what_to_do": "Stop using the vehicle immediately and contact an authorized Vanderhall dealer to schedule a free repair, in which a technician installs new hardware to keep the steering shaft from loosening."
+  }
+ },
+ {
+  "recall_id": 11106,
+  "title": "Forney Recalls Pressure Washer Hoses Due to Risk of Serious Injury from Impact and Burn Hazards",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Forney",
+   "product_type": "pressure washer hose",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "75183",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "Forney name",
+    "maximum pressure rating (PSI)",
+    "maximum temperature rating"
+   ],
+   "label_location": "printed on the outside of the hose",
+   "checkability": "needs_packaging_or_receipt",
+   "checkability_reason": "The affected item number 75183 is shown on the packaging label, while the hose itself only carries the Forney name and pressure and temperature ratings, so the box or purchase information is needed, or Forney must be contacted if unsure.",
+   "hazard": "The hose fittings can leak cold or hot water or forcibly separate from the hose under pressure, risking serious impact and burn injuries.",
+   "what_to_do": "Stop using the hose immediately and return it to the place of purchase for a full refund. If you are unsure whether your hose is included, stop using it and contact Forney at 800-521-6038."
+  }
+ },
+ {
   "recall_id": 11097,
   "title": "Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets",
   "date": "2026-12-10",
