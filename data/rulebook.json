@@ -263,6 +263,246 @@
   }
  },
  {
+  "recall_id": 11117,
+  "title": "Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Funride",
+   "product_type": "youth all-terrain vehicle (electric ATV)",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All Funride 36V 500W electric youth ATVs (Wayfair SKU FNOI1002, in blue, black, red, or red/black) are recalled, and the notice says the units have no distinguishing labels, so they are identified by the product's appearance and type.",
+   "hazard": "The ATVs violate the federal mandatory ATV standard (inadequate suspension, missing brake lights, no CPSC-approved action plan), posing a crash hazard that can cause serious injury or death.",
+   "what_to_do": "Stop using the ATV immediately and contact Right Way Light at 917-204-9896 or joyracer@163.com to register for a full refund and free pickup."
+  }
+ },
+ {
+  "recall_id": 11112,
+  "title": "BAYUE-AC Recalls Roll-up Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Bayue",
+   "product_type": "roll-up bamboo blinds",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "ZL-26721-12",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the recognizable Bayue Roll-up Bamboo Blinds (model ZL-26721-12) are recalled, and the blinds have no labels, so identification is by appearance and description.",
+   "hazard": "Long operating cords and accessible inner cords can strangle or entangle children, causing serious injury or death, and violate federal window covering regulations.",
+   "what_to_do": "Stop using the blinds immediately and contact BAYUE-AC at bayueproductrecall@163.com for a full refund. Destroy the blinds by cutting the cords and writing \"RECALLED\" on the headrail, email a photo of the destroyed product, then dispose of it."
+  }
+ },
+ {
+  "recall_id": 11114,
+  "title": "There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "OuMuaMua",
+   "product_type": "light-up party banner",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the Luau Tiki Bar Banner (tropical graphics, Tiki masks, red 'TIKI BAR' lettering, LED light strips) are recalled, and the banner itself has no brand or model number printed on it.",
+   "hazard": "The coin batteries in the LED light strips are easily accessible to children and lack the required warnings, posing a risk of ingestion, serious injury, chemical burns and death.",
+   "what_to_do": "Stop using the banner immediately and contact There For You for a full refund. Write \"RECALLED\" on the banner in permanent marker, dispose of it following local hazardous waste procedures for coin batteries, and email a photo of the disposed product to oumuamua.recall@guasslee.com."
+  }
+ },
+ {
+  "recall_id": 11118,
+  "title": "Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard ",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Propain",
+   "product_type": "mountain bicycle",
+   "for_children": false,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": "Serial numbers must be checked on the company's recall website; the notice does not list the affected serial numbers",
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "serial number"
+   ],
+   "label_location": "Under the frame on the bottom bracket",
+   "checkability": "label_plus_website",
+   "checkability_reason": "The serial number is printed on the bottom bracket, and the notice says consumers must enter it on the company's recall website to find out whether their bicycle is affected.",
+   "hazard": "The frame can develop a hairline fracture near a weld, causing the head tube to separate and creating a risk of serious injury or death from a fall.",
+   "what_to_do": "Stop using the bicycle immediately and enter its serial number at https://service.propain-bikes.com/en_US/recall-spindrift-5-al-usa. If it is included in the recall, register for a free repair, which consists of a replacement frame and up to $300 toward labor."
+  }
+ },
+ {
+  "recall_id": 11113,
+  "title": "Preppy Goose Recalls Children’s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Children’s Sleepwear",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Preppy Goose",
+   "product_type": "children's pajama set",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Side-seam label reads \"LOT # FW25PJ\" and \"DATE AUG 2025\""
+    }
+   ],
+   "identifiers_on_product": [
+    "\"Preppy Goose\" and size on sewn-in neck label",
+    "RN# 133939",
+    "LOT # FW25PJ",
+    "DATE AUG 2025"
+   ],
+   "label_location": "Sewn-in neck label (brand and size) and side-seam label (RN#, lot, date)",
+   "checkability": "label",
+   "checkability_reason": "The notice lists the brand, size, RN number, lot number and date printed on sewn-in labels, so someone holding the pajamas can check them against those details.",
+   "hazard": "The pajamas violate the mandatory flammability standard for children's sleepwear, posing a risk of serious burn injuries or death.",
+   "what_to_do": "Stop using the pajamas immediately and contact Preppy Goose for a full refund or $62 store credit. You will be asked to destroy them by cutting the pants in half and emailing a photo to operations@limeapple.com, then dispose of them."
+  }
+ },
+ {
+  "recall_id": 11110,
+  "title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "Arbor Scientific",
+   "product_type": "digital stopwatch timers and digital calipers",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "52-3200",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "01-1030",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the two named products (white timer with red buttons and yellow cord; black 9.25-inch caliper with stainless-steel ruler) are recalled, so they can be identified by appearance without any codes.",
+   "hazard": "Button cell batteries are easily accessible to children and can be swallowed, causing serious injury, chemical burns or death; required Reese's Law warnings are also missing.",
+   "what_to_do": "Stop using the timers and calipers immediately and keep them away from children. Email helpdesk@arborsci.com with the subject \"Stopwatch Recall\" or \"Caliper Recall\" and a photo of the product being thrown away to get a replacement, disposing of the button battery per local hazardous waste procedures."
+  }
+ },
+ {
+  "recall_id": 11116,
+  "title": "Black & Decker Recalls Over One Million of Certain DEWALT 10” Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "DEWALT",
+   "product_type": "circular saw blade",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "DWA11060",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured on or before September 16, 2026. Affected blades have no date code, or a date code in the format 2026-Week Number-77 with a Week Number of 37 or less."
+    },
+    {
+     "model": "DWA11080",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": "Manufactured on or before September 16, 2026. Affected blades have no date code, or a date code in the format 2026-Week Number-77 with a Week Number of 37 or less."
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "date code (on some blades)"
+   ],
+   "label_location": "The model number is marked on the blade. The date code, if present, is stamped on the rear of the blade near the arbor hole.",
+   "checkability": "label",
+   "checkability_reason": "The model number is marked on every blade, and a blade is affected if it has no date code or a week number of 37 or less, so the blade itself shows whether it is covered.",
+   "hazard": "The saw blade teeth can detach during use, and the detached pieces can cause puncture and laceration injuries.",
+   "what_to_do": "Stop using the blades immediately and check the model number and date code. If your blade is affected, call or email Black & Decker (800-990-6421, recall@sbdinc.com) for a prepaid shipping label to return it for a full refund. A receipt is not required."
+  }
+ },
+ {
+  "recall_id": 11115,
+  "title": "ZZZTLI Recalls IMSGVIFO Roll-Up Bamboo Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "IMSGVIFO",
+   "product_type": "roll-up bamboo window blinds",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "ZL-TH001",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "The blinds have no labels and all units are recalled, so they are identified by appearance: bamboo-colored, 72 inches long by 35 inches wide, with woven bamboo slats, a top mounting rail and operating cords, sold on Amazon.com as IMSGVIFO.",
+   "hazard": "Long operating cords and accessible inner cords pose a strangulation and entanglement risk that could seriously injure or kill children, and the blinds violate federal window covering regulations.",
+   "what_to_do": "Stop using the blinds immediately and contact ZZZTLI at imsgviforecall@outlook.com for a full refund. Destroy the blinds by cutting the cords and writing \"RECALLED\" on the headrail, email a photo of the destroyed blinds, then dispose of them."
+  }
+ },
+ {
+  "recall_id": 11111,
+  "title": "NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard",
+  "date": "2026-12-17",
+  "rules": {
+   "brand": "NIOIIKIT",
+   "product_type": "rocking chair",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "RC-01",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "product label"
+   ],
+   "label_location": null,
+   "checkability": "unclear",
+   "checkability_reason": "The model number is only on the outer packaging, and the notice says only that chairs without a product label are included, without saying what a label on an affected or unaffected chair shows or where it is.",
+   "hazard": "The chairs can collapse during use, posing a risk of serious injury or death from a fall.",
+   "what_to_do": "Stop using the chair immediately if it is a NIOIIKIT rocking chair (model RC-01) or has no product label. Dispose of it and contact NIOIIKIT at NIOIIKIT-chair-recall@outlook.com for a full refund."
+  }
+ },
+ {
   "recall_id": 11097,
   "title": "Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets",
   "date": "2026-12-10",
@@ -93613,6 +93853,117 @@
    "checkability_reason": "The notice describes a single recognizable product (Ozark Trail 14-inch steel tubular camp axe with black rubber grip and claw) and says the brand and model number appear only on the packaging, so all units of this axe are affected with no printed codes on the product to check.",
    "hazard": "The axe head can detach from the handle, posing an injury hazard.",
    "what_to_do": "Stop using the axe immediately and return it to Walmart for a full refund. Call Walmart at 800-925-6278 or visit www.walmart.com and click 'Product Recalls' for more information."
+  }
+ },
+ {
+  "recall_id": 8416,
+  "title": "Yamaha Recalls Golf Cars, Personal Transportation and Specialty Vehicles Due to Crash Hazard (Recall Alert)",
+  "date": "2018-10-03",
+  "rules": {
+   "brand": "Yamaha",
+   "product_type": "golf cars, personal transportation and specialty vehicles",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "YDRA",
+     "upcs": [],
+     "serial_rule": "Prefix JW8 serial 600101-614300; prefix JC2 serial 300101-312000; prefix JC0 serial 700101-706600",
+     "date_rule": "Model year 2016"
+    },
+    {
+     "model": "YDRE",
+     "upcs": [],
+     "serial_rule": "Prefix JW9 serial 600101-618100; prefix JC3 serial 000101-004700; prefix JC1 serial 700101-703500",
+     "date_rule": "Model year 2016"
+    },
+    {
+     "model": "YTF1A",
+     "upcs": [],
+     "serial_rule": "Prefix JW6 serial 800101-800600",
+     "date_rule": "Model year 2016"
+    },
+    {
+     "model": "YTF2A",
+     "upcs": [],
+     "serial_rule": "Prefix JW7 serial 700101-701250",
+     "date_rule": "Model year 2016"
+    },
+    {
+     "model": "YTF2E",
+     "upcs": [],
+     "serial_rule": "Prefix JW3 serial 100101-100300",
+     "date_rule": "Model year 2016"
+    },
+    {
+     "model": "DR2A",
+     "upcs": [],
+     "serial_rule": "Prefix J0A serial 000101-010100; prefix J0B serial 000101-016900; prefix J0D serial 000101-007200",
+     "date_rule": "Model year 2017"
+    },
+    {
+     "model": "DR2E",
+     "upcs": [],
+     "serial_rule": "Prefix J0C serial 000101-011400; prefix J0E serial 000101-002900; prefix J0J serial 000101-002000",
+     "date_rule": "Model year 2017"
+    },
+    {
+     "model": "YTF1A",
+     "upcs": [],
+     "serial_rule": "Prefix JW6 serial 900101-900400",
+     "date_rule": "Model year 2017"
+    },
+    {
+     "model": "YTF2A",
+     "upcs": [],
+     "serial_rule": "Prefix JW7 serial 800101-800750",
+     "date_rule": "Model year 2017"
+    },
+    {
+     "model": "YTF2E",
+     "upcs": [],
+     "serial_rule": "Prefix JW3 serial 200101-200250",
+     "date_rule": "Model year 2017"
+    },
+    {
+     "model": "DR2A",
+     "upcs": [],
+     "serial_rule": "Prefix J0A serial 100101-110400; prefix J0B serial 100101-119200; prefix J0D serial 100101-110600",
+     "date_rule": "Model year 2018"
+    },
+    {
+     "model": "DR2E",
+     "upcs": [],
+     "serial_rule": "Prefix J0C serial 100101-111700; prefix J0E serial 100101-102600; prefix J0J serial 100101-102700",
+     "date_rule": "Model year 2018"
+    },
+    {
+     "model": "YTF1A",
+     "upcs": [],
+     "serial_rule": "Prefix JW6 serial 910101-910500",
+     "date_rule": "Model year 2018"
+    },
+    {
+     "model": "YTF2A",
+     "upcs": [],
+     "serial_rule": "Prefix JW7 serial 900101-900800",
+     "date_rule": "Model year 2018"
+    },
+    {
+     "model": "YTF2E",
+     "upcs": [],
+     "serial_rule": "Prefix JW3 serial 300101-300250",
+     "date_rule": "Model year 2018"
+    }
+   ],
+   "identifiers_on_product": [
+    "model number",
+    "serial number"
+   ],
+   "label_location": "On a label under the seat, on the left or right side",
+   "checkability": "label",
+   "checkability_reason": "The model and serial number are printed on a label under the seat, and the notice gives model prefixes and serial ranges to compare against.",
+   "hazard": "The accelerator pedal return spring can break, posing a crash hazard.",
+   "what_to_do": "Stop using the vehicle immediately and contact a Yamaha golf car dealer to schedule a free repair. Yamaha is contacting registered owners directly; you can also call 866-747-4027."
   }
  },
  {

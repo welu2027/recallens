@@ -1,29 +1,29 @@
 {
  "all": {
-  "recalls": 3391,
+  "recalls": 3401,
   "counts": {
-   "label": 1669,
-   "label_plus_website": 161,
+   "label": 1672,
+   "label_plus_website": 162,
    "needs_packaging_or_receipt": 251,
-   "by_appearance": 1258,
-   "unclear": 52
+   "by_appearance": 1263,
+   "unclear": 53
   },
   "percent": {
    "label": 49.2,
-   "label_plus_website": 4.7,
+   "label_plus_website": 4.8,
    "needs_packaging_or_receipt": 7.4,
    "by_appearance": 37.1,
-   "unclear": 1.5
+   "unclear": 1.6
   },
   "checkable_from_product": 86.3
  },
  "kids": {
-  "recalls": 973,
+  "recalls": 975,
   "counts": {
-   "label": 421,
+   "label": 422,
    "label_plus_website": 9,
    "needs_packaging_or_receipt": 73,
-   "by_appearance": 464,
+   "by_appearance": 465,
    "unclear": 6
   },
   "percent": {
