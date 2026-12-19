@@ -75239,6 +75239,32 @@
   }
  },
  {
+  "recall_id": 8934,
+  "title": "Target Recalls Toddler Boots Due to Choking Hazard",
+  "date": "2020-11-04",
+  "rules": {
+   "brand": "Cat & Jack (Target)",
+   "product_type": "toddler boots",
+   "for_children": true,
+   "affected": [
+    {
+     "model": null,
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [
+    "item number"
+   ],
+   "label_location": "Printed inside the boot shaft",
+   "checkability": "label",
+   "checkability_reason": "The notice lists the affected item numbers (e.g., 077-03-3844 through 093-10-0964) and says the item number is printed inside the boot shaft, so a person holding the boots can compare it to the list. The notice gives no model numbers, UPCs, serial rules or date codes.",
+   "hazard": "The toggle on the elastic lace can detach, posing a choking hazard to children.",
+   "what_to_do": "Take the boots away from children right away and return them to any Target store for a full refund. If you bought them on Target.com, call Target at 800-440-0680 for a prepaid return label."
+  }
+ },
+ {
   "recall_id": 8929,
   "title": "Gorilla Commerce Recalls Oven Liners Due to Risk of Carbon Monoxide Poisoning (Recall Alert)",
   "date": "2020-10-29",
