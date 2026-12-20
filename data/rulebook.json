@@ -19021,6 +19021,60 @@
   }
  },
  {
+  "recall_id": 10497,
+  "title": "KingPavonini Adult Portable Bed Rails Recalled Due to Risk of Serious Injury or Death from Entrapment and Asphyxiation; Violate Mandatory Standard for Adult Portable Bed Rails; Sold on Amazon by KingPavonini",
+  "date": "2025-11-26",
+  "rules": {
+   "brand": "KingPavonini",
+   "product_type": "adult portable bed rail",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "BC-CBJ-X",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "BC-CBJ",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "BC-LDFS-X",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "LDFS-SSK",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "04-BC-LDFS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "BC-LDFS",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "All units of the six listed models are recalled and can be recognized by the 'KingPavonini' name on the fabric cover plus the described tubing, handle grips, pouch and size, while the model numbers are only in the owner's manual.",
+   "hazard": "The bed rails violate the mandatory standard and can entrap users between the rail and the mattress, risking serious injury or death by asphyxiation, and they lack the required warning labels.",
+   "what_to_do": "Stop using the bed rails immediately and remove them from the bed. Contact KingPavonini at 888-281-8150 or www.kingpavonini.com.cn for a refund or free replacement, and follow the disposal steps in the notice."
+  }
+ },
+ {
   "recall_id": 10487,
   "title": "AliExpress Recalls Convertible Strollers Due to Risk of Serious Injury or Death from Fall Hazard; Violates Mandatory Standard for Strollers",
   "date": "2025-11-20",
