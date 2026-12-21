@@ -5484,6 +5484,150 @@
   }
  },
  {
+  "recall_id": 10953,
+  "title": "Conair Expands Recall of Cuisinart Grill Brushes Due to Ingestion Hazard; Over 3.6 Million Brushes Now Recalled",
+  "date": "2026-08-27",
+  "rules": {
+   "brand": "Cuisinart",
+   "product_type": "metal wire bristle grill brush",
+   "for_children": false,
+   "affected": [
+    {
+     "model": "CCB-100",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-4125",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-5014",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-6450",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-8012",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-4114",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-W2",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CSBS-777",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CGWM-024",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CGWM-059",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "FCB-501",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CGS-W18",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-134",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CGWM-061",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CB-395",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-3001",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CGWM-077",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CGWM-058",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CCB-012/021",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "CGWM-060",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    },
+    {
+     "model": "FBH-51",
+     "upcs": [],
+     "serial_rule": null,
+     "date_rule": null
+    }
+   ],
+   "identifiers_on_product": [],
+   "label_location": null,
+   "checkability": "by_appearance",
+   "checkability_reason": "The notice says all Cuisinart wire bristle grill brushes are recalled regardless of model, so any Cuisinart-branded metal wire bristle grill brush is affected; model numbers are only on packaging.",
+   "hazard": "Small metal wire bristles can detach and stick to the grill or food, posing an ingestion hazard and risk of serious internal injuries that could require surgery.",
+   "what_to_do": "Stop using the recalled grill brushes immediately and discard them. Contact Conair at 888-520-1304 or www.recallrtr.com/grillbrushes for a full refund or a Cuisinart.com credit worth the refund plus 20%."
+  }
+ },
+ {
   "recall_id": 10937,
   "title": "CCM Hockey U.S. Recalls FMHVR Hybrid Visors and ACCHVR Replacement Visor Accessories Due to Risk of Injury from Laceration or Impact Hazards",
   "date": "2026-08-20",
