@@ -23,7 +23,7 @@ write ? for a character you cannot read. If a field isn't visible, use an empty 
 
 
 def read(images: list[bytes]) -> dict:
-    data = llm.ask_json(PROMPT, images=images, max_tokens=800)
+    data = llm.ask_json(PROMPT, images=images, max_tokens=1500)
     for key in ("model_numbers", "serial_numbers", "date_codes", "upcs"):
         data[key] = [str(x) for x in data.get(key) or [] if x]
     data.setdefault("legibility", "partial")

@@ -119,7 +119,7 @@ def retrieve(photo: bytes, top: int = TOP_K * 2, exclude_photos: set[str] | None
 
 
 def describe(photo: bytes) -> dict:
-    return llm.ask_json(DESCRIBE_PROMPT, images=[photo], max_tokens=300)
+    return llm.ask_json(DESCRIBE_PROMPT, images=[photo], max_tokens=1000)
 
 
 def retrieve_by_words(photo: bytes, book: list[dict], top: int = TOP_K) -> list[tuple[int, float, str]]:
@@ -184,7 +184,7 @@ def compare(photo: bytes, cands: list[tuple[dict, bytes]]) -> dict:
     letters = "ABCDEFGHIJ"
     listing = "\n".join(f"{letters[i]}: {e['title']}" for i, (e, _) in enumerate(cands))
     prompt = COMPARE_PROMPT.format(n_plus_1=len(cands) + 1, last=letters[len(cands) - 1], listing=listing)
-    out = llm.ask_json(prompt, images=[photo] + [img for _, img in cands], max_tokens=300)
+    out = llm.ask_json(prompt, images=[photo] + [img for _, img in cands], max_tokens=1000)
     letter = (out.get("match") or "").strip().upper()[:1] if isinstance(out.get("match"), str) else None
     pos = letters.find(letter) if letter else -1
     try:
