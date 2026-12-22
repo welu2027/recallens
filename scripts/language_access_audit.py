@@ -1,7 +1,10 @@
 """Language-access audit: how many CPSC recall notices are published in Spanish?
 
-For each recall, checks whether a Spanish version exists at cpsc.gov/es/<same path> and is actually
-in Spanish (not the English page served at a Spanish address). Writes research/language_access_data.md.
+CPSC publishes a Spanish recall notice under cpsc.gov/es/Noticias/<year>/<same slug as the English
+notice in /Recalls/<year>/>. For each recall this checks that address (and /es/Recalls/ as a fallback)
+and counts it only if the description itself is in Spanish, not just the Spanish site template.
+Before counting anything it checks known Spanish notices, and stops if the method can't see them,
+so a broken method can't report 0%. Writes research/language_access_data.md.
 Runs on GitHub Actions (CPSC blocks many other hosts). No AI calls.
 
 Example:
@@ -21,7 +24,15 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from recallens import cpsc  # noqa: E402
 
-SPANISH = ("Riesgo", "Remedio", "retiro", "Retiro", "Consumidores", "Unidades", "Detalles del retiro")
+# Phrases from the body of a Spanish notice (the site template alone doesn't contain them).
+SPANISH = ("retiro del mercado abarca", "Los consumidores deben", "dejar de usar", "se vendi", "por un precio de",
+           "Número del retiro")
+# Spanish notices found by hand (Dec 2026); the method must recognize these before its numbers count.
+KNOWN_SPANISH = [
+    "https://www.cpsc.gov/es/Noticias/2025/IcyBreeze-Cooling-Recalls-Portable-Misting-Fans-Due-to-Fire-Hazard",
+    "https://www.cpsc.gov/es/Noticias/2025/Dorel-Home-Furnishings-Recalls-Cosco-2-Step-Kitchen-Steppers-Due-to-Fall-and-Injury-Hazards",
+    "https://www.cpsc.gov/es/Noticias/2025/Viewrail-Recalls-Electronic-LED-Modules-used-with-Floating-Stairs-and-Rails-Due-to-Fire-Hazard",
+]
 
 p = argparse.ArgumentParser()
 p.add_argument("--since", default="2016-01-01")
@@ -34,17 +45,45 @@ session = requests.Session()
 session.headers.update(cpsc.HEADERS)
 
 
-def spanish(r):
-    path = urlparse(r["url"]).path
+def is_spanish(url):
+    """True/False for a page that answered, None if CPSC couldn't be reached; plus the HTTP status."""
     try:
-        resp = session.get(f"https://www.cpsc.gov/es{path}", timeout=30)
+        resp = session.get(url, timeout=30)
     except requests.RequestException:
-        return r, None
+        return None, "unreachable"
     if resp.status_code != 200:
-        return r, False
-    text = resp.text
-    return r, sum(text.count(w) for w in SPANISH) >= 5
+        return False, resp.status_code
+    return sum(resp.text.count(w) for w in SPANISH) >= 3, 200
 
+
+def candidates(english_url):
+    path = urlparse(english_url).path  # /Recalls/2025/<slug>
+    parts = path.strip("/").split("/")
+    if len(parts) >= 3 and parts[0].lower() == "recalls":
+        yield f"https://www.cpsc.gov/es/Noticias/{parts[1]}/{'/'.join(parts[2:])}"
+    yield f"https://www.cpsc.gov/es{path}"
+
+
+statuses = defaultdict(int)
+
+
+def spanish(r):
+    seen_any = False
+    for url in candidates(r["url"]):
+        es, status = is_spanish(url)
+        statuses[status] += 1
+        if es:
+            return r, True
+        seen_any = seen_any or es is not None
+    return r, (False if seen_any else None)
+
+
+check = [is_spanish(u) for u in KNOWN_SPANISH]
+if sum(1 for es, _ in check if es) < 2:
+    msg = ("Method check failed: the audit couldn't recognize known Spanish recall notices "
+           f"({[s for _, s in check]}). No numbers were written.")
+    Path("research/language_access_data.md").write_text("# Spanish versions of CPSC recall notices\n\n" + msg + "\n")
+    raise SystemExit(msg)
 
 by_year, by_year_kids = defaultdict(lambda: [0, 0]), defaultdict(lambda: [0, 0])
 unknown = 0
@@ -70,8 +109,12 @@ md = ["# Spanish versions of CPSC recall notices (measured)", "",
 for y in sorted(by_year):
     a, k = by_year[y], by_year_kids[y]
     md.append(f"| {y} | {a[0]}/{a[1]} ({a[0] / max(a[1], 1):.0%}) | {k[0]}/{k[1]} ({k[0] / max(k[1], 1):.0%}) |")
-md += ["", "Method: a recall counts as available in Spanish if cpsc.gov/es plus the same page path returns a page "
-       "with Spanish recall wording. Other languages weren't checked because CPSC doesn't publish recall notices in them."]
+md += ["", "Method: for each English notice at cpsc.gov/Recalls/<year>/<slug>, the audit opens "
+       "cpsc.gov/es/Noticias/<year>/<slug> (and cpsc.gov/es/Recalls/... as a fallback). A recall counts as available "
+       "in Spanish only if that page's description is written in Spanish. Before counting, the audit confirmed it "
+       f"recognizes {sum(1 for es, _ in check if es)}/{len(KNOWN_SPANISH)} Spanish notices found by hand. "
+       "Responses seen: " + ", ".join(f"{k}: {v}" for k, v in sorted(statuses.items(), key=lambda kv: str(kv[0]))) + ". "
+       "Other languages weren't checked because CPSC doesn't publish recall notices in them."]
 Path("research").mkdir(exist_ok=True)
 Path("research/language_access_data.md").write_text("\n".join(md))
 print("\n".join(md))

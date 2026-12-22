@@ -47,7 +47,7 @@ NOTICE:
 
 
 def extract(recall: dict) -> dict:
-    data = llm.ask_json(PROMPT.format(notice=cpsc.notice_text(recall)))
+    data = llm.ask_json(PROMPT.format(notice=cpsc.notice_text(recall)), max_tokens=4000)
     if data.get("checkability") not in CHECKABILITY:
         data["checkability"] = "unclear"
     data["affected"] = [a for a in data.get("affected") or [] if isinstance(a, dict)]

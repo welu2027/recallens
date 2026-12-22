@@ -1,0 +1,75 @@
+# Extra experiments for the write-up, in one click. Roughly $5-8 in API.
+#   worn-label stress test (~200 AI calls) -> no-label test rerun (after the cut-off reply fix)
+#   -> image-search depth (no AI) -> Spanish availability (no AI) -> error analysis, baselines, calibration
+name: Experiments
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: evaluate
+
+jobs:
+  experiments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt matplotlib
+
+      - name: Check the API key is there
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::Add ANTHROPIC_API_KEY under Settings > Secrets and variables > Actions"; exit 1; fi
+
+      - name: Worn-label stress test (blur, glare, low resolution)
+        continue-on-error: true
+        run: python scripts/robustness.py
+
+      - name: No-label test, rerun with the cut-off reply fix
+        continue-on-error: true
+        run: python scripts/evaluate_nolabel.py --runs 1
+
+      - name: Image search depth (no AI)
+        continue-on-error: true
+        run: python scripts/retrieval_eval.py
+
+      - name: Spanish availability of recall notices (no AI)
+        continue-on-error: true
+        run: python scripts/language_access_audit.py
+
+      - name: Analyses (no AI)
+        run: |
+          python scripts/calibration.py
+          python scripts/error_analysis.py
+          python scripts/baselines.py
+
+      - name: Keep a copy of everything from this run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: experiments-${{ github.run_number }}
+          path: |
+            research/
+            data/robustness_results.json
+            data/nolabel_results.json
+            RESULTS.md
+          if-no-files-found: ignore
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in research data/robustness_results.json data/nolabel_results.json RESULTS.md; do
+            [ -e "$f" ] && git add "$f"
+          done
+          git diff --cached --quiet && exit 0
+          git commit -m "Experiment results: stress test, no-label rerun, image search depth, Spanish audit"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep 15; done
+          exit 1

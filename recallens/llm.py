@@ -69,23 +69,39 @@ def parse_json(text: str):
     return json.loads(text[start : end + 1])
 
 
-def ask_json(prompt: str, images: list[bytes] | None = None, max_tokens: int = 1500, model: str | None = None):
-    content = [image_block(b) for b in (images or [])]
-    content.append({"type": "text", "text": prompt})
+MAX_BUDGET = 8000  # most tokens a reply may use after retries
+
+
+def _reply(content: list, max_tokens: int, model: str | None, extra: list | None = None):
     msg = client().messages.create(
         model=model or DEFAULT_MODEL,
         max_tokens=max_tokens,
-        messages=[{"role": "user", "content": content}],
+        messages=[{"role": "user", "content": content}] + (extra or []),
     )
     text = "".join(block.text for block in msg.content if getattr(block, "type", "") == "text")
+    return text, getattr(msg, "stop_reason", None)
+
+
+def ask_json(prompt: str, images: list[bytes] | None = None, max_tokens: int = 1500, model: str | None = None):
+    """Ask the model and return the JSON object it replies with.
+
+    A reply that was cut off (it hit max_tokens) or came back empty is asked again with twice the
+    room, up to MAX_BUDGET. A complete reply that isn't valid JSON (usually an unescaped quote) gets
+    one request to correct it.
+    """
+    content = [image_block(b) for b in (images or [])]
+    content.append({"type": "text", "text": prompt})
+    budget = max_tokens
+    while True:
+        text, stop = _reply(content, budget, model)
+        cut_off = stop == "max_tokens" or not text.strip()
+        if not cut_off or budget >= MAX_BUDGET:
+            break
+        budget = min(budget * 2, MAX_BUDGET)
     try:
         return parse_json(text)
-    except ValueError:  # includes json.JSONDecodeError: usually an unescaped quote; ask once more
-        retry = client().messages.create(
-            model=model or DEFAULT_MODEL,
-            max_tokens=max_tokens,
-            messages=[{"role": "user", "content": content},
-                      {"role": "assistant", "content": text},
-                      {"role": "user", "content": "That wasn't valid JSON. Reply with only the corrected JSON object."}],
-        )
-        return parse_json("".join(b.text for b in retry.content if getattr(b, "type", "") == "text"))
+    except ValueError:  # includes json.JSONDecodeError
+        fixed, _ = _reply(content, budget, model, extra=[
+            {"role": "assistant", "content": text or "(no reply)"},
+            {"role": "user", "content": "That wasn't a complete, valid JSON object. Reply with only the corrected JSON object."}])
+        return parse_json(fixed)

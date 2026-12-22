@@ -76,3 +76,26 @@ def test_ask_json_retries_bad_json(monkeypatch):
 
     monkeypatch.setattr(llm, "client", lambda: type("C", (), {"messages": Msgs()})())
     assert llm.ask_json("x") == {"a": "say hi"}
+
+
+def test_ask_json_retries_cut_off_reply_with_more_room(monkeypatch):
+    from recallens import llm
+
+    class Block:
+        type = "text"
+
+        def __init__(self, text):
+            self.text = text
+
+    budgets = []
+    replies = iter([("", "max_tokens"), ('{"match": "A", "confid', "max_tokens"), ('{"match": "A", "confidence": 0.9}', "end_turn")])
+
+    class Msgs:
+        def create(self, **kw):
+            budgets.append(kw["max_tokens"])
+            text, stop = next(replies)
+            return type("M", (), {"content": [Block(text)], "stop_reason": stop})()
+
+    monkeypatch.setattr(llm, "client", lambda: type("C", (), {"messages": Msgs()})())
+    assert llm.ask_json("x", max_tokens=300) == {"match": "A", "confidence": 0.9}
+    assert budgets == [300, 600, 1200]
