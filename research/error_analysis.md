@@ -46,16 +46,14 @@ How legible the AI said the missed photos were: partial 10, unreadable 9, clear 
 | ANNQUAN Brand Power Strips Recalled Due to Risk of Serious Injury or D | Photo showed no code the AI could read | nothing | unreadable |
 | LG Recalls Electric Ranges Due to Fire Hazard | Recall not in the rulebook yet | nothing | unreadable |
 
-## No-label photos: 41 misses out of 63 scored recalled products
-
-37 more photos crashed instead of being scored (the AI's reply was cut off). Those are left out of every number here.
+## No-label photos: 72 misses out of 100 scored recalled products
 
 | Cause | Misses |
 |---|---|
-| Image search didn't put the right recall in the shortlist of 6 | 32 |
-| Flagged a different recall | 5 |
-| Right recall was in the shortlist, but the AI wasn't confident enough to say so | 4 |
+| Image search didn't put the right recall in the shortlist of 6 | 44 |
+| Right recall was in the shortlist, but the AI wasn't confident enough to say so | 20 |
+| Flagged a different recall | 8 |
 
-Where the right recall sat in the image-search shortlist (1 = closest look-alike): #1: 17, #2: 2, #3: 3, #4: 1, #5: 2, #6: 2; not in the shortlist: 36.
+Where the right recall sat in the image-search shortlist (1 = closest look-alike): #1: 34, #2: 6, #3: 3, #4: 2, #5: 4, #6: 1; not in the shortlist: 50.
 
 **False alarms:** 0/87 ordinary products.

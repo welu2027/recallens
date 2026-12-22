@@ -13,11 +13,11 @@ Matching is re-run on the current rulebook (3404 recalls), which has grown since
 | Recallens, codes only (no brand/product fallback) | 17/50 (34%) | 2/40 |
 | Recallens (full) | 26/50 (52%) | 2/40 |
 
-## Photos of the whole product, no label (63 recalled, 87 ordinary)
+## Photos of the whole product, no label (100 recalled, 87 ordinary)
 
 | Method | Caught | False alarms |
 |---|---|---|
-| Image search alone (closest-looking recall photo is the answer) | 17/63 (27%) | 87/87 (it always returns a closest photo) |
-| Recallens (image search shortlist of 6, then the AI compares) | 22/63 (35%) | 0/87 |
+| Image search alone (closest-looking recall photo is the answer) | 34/100 (34%) | 87/87 (it always returns a closest photo) |
+| Recallens (image search shortlist of 6, then the AI compares) | 28/100 (28%) | 0/87 |
 
 Image search alone always names *some* recall, so every ordinary product would be flagged. The AI comparison step is what lets Recallens say "no match".

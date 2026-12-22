@@ -1,13 +1,13 @@
 [
  {
   "run": 1,
-  "caught": 22,
-  "positives": 63,
-  "in_shortlist": 27,
-  "wrong_recall": 5,
+  "caught": 28,
+  "positives": 100,
+  "in_shortlist": 50,
+  "wrong_recall": 8,
   "false_alarms": 0,
   "negatives": 87,
-  "errors": 37,
+  "errors": 0,
   "results": [
    {
     "recall_id": 9975,
@@ -22,7 +22,14 @@
    },
    {
     "recall_id": 10238,
-    "error": "No JSON object in model reply: ''"
+    "title": "Costway Recalls Babyjoy Convertible High Chair Activity Centers Due to Entrapment and Serious Hazards; Violation of Federal Regulations for High Chairs and Stationary Activity Centers",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.2,
+    "method": "image model"
    },
    {
     "recall_id": 10478,
@@ -54,16 +61,30 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.05,
+    "confidence": 0.03,
     "method": "image model"
    },
    {
     "recall_id": 10666,
-    "error": "No JSON object in model reply: ''"
+    "title": "Electrolux Group Recalls Frigidaire Gas Ranges Due to Burn Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.3,
+    "method": "image model"
    },
    {
     "recall_id": 10935,
-    "error": "No JSON object in model reply: '{\"match\": null,'"
+    "title": "Koorlian Mattresses Recalled Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability; Sold on Amazon by Dream Bedding Technology",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.2,
+    "method": "image model"
    },
    {
     "recall_id": 11062,
@@ -73,7 +94,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.8,
+    "confidence": 0.77,
     "method": "image model"
    },
    {
@@ -84,7 +105,7 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.08,
+    "confidence": 0.1,
     "method": "image model"
    },
    {
@@ -95,12 +116,19 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.03,
+    "confidence": 0.05,
     "method": "image model"
    },
    {
     "recall_id": 10101,
-    "error": "No JSON object in model reply: ''"
+    "title": "NetZero USA Recalls High Bay LED Light Fixtures Due to Fire Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.25,
+    "method": "image model"
    },
    {
     "recall_id": 10984,
@@ -108,14 +136,21 @@
     "verdict": "No match found",
     "hit": false,
     "wrong_recall": false,
-    "in_shortlist": true,
-    "rank": 6,
-    "confidence": 0.1,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.05,
     "method": "image model"
    },
    {
     "recall_id": 10605,
-    "error": "No JSON object in model reply: ''"
+    "title": "Cobelae Busy Books Recalled Due to Risk of Serious Injury or Death from Choking Hazard; Violates Small Parts Ban; Sold on Amazon by Flyindream",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.1,
+    "method": "image model"
    },
    {
     "recall_id": 10632,
@@ -125,7 +160,7 @@
     "wrong_recall": true,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.86,
+    "confidence": 0.85,
     "method": "image model"
    },
    {
@@ -141,22 +176,36 @@
    },
    {
     "recall_id": 10368,
-    "error": "No JSON object in model reply: ''"
+    "title": "TTI Consumer Power Tools Recalls RIDGID Framing Nailers Due to Laceration Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.55,
+    "method": "image model"
    },
    {
     "recall_id": 10842,
     "title": "Topyond Pool Drain Ports with Covers Recalled Due to Risk of Serious Injury or Death from Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act; Sold by Jialyduu",
-    "verdict": "Possible match",
+    "verdict": "No match found",
     "hit": false,
-    "wrong_recall": true,
+    "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.82,
+    "confidence": 0.62,
     "method": "image model"
    },
    {
     "recall_id": 10574,
-    "error": "No JSON object in model reply: ''"
+    "title": "Vndueey Magnetic Men Toy Sets Recalled Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Toys",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 2,
+    "confidence": 0.5,
+    "method": "image model"
    },
    {
     "recall_id": 10540,
@@ -171,7 +220,14 @@
    },
    {
     "recall_id": 10915,
-    "error": "No JSON object in model reply: ''"
+    "title": "Southern Telecom Recalls Brookstone-Branded Tabletop Fire Pits Due to Risk of Serious Burn Injury or Death from Flame Jetting and Fire Hazards",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.25,
+    "method": "image model"
    },
    {
     "recall_id": 10774,
@@ -192,12 +248,19 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.93,
+    "confidence": 0.95,
     "method": "image model"
    },
    {
     "recall_id": 10823,
-    "error": "No JSON object in model reply: ''"
+    "title": "GOPO Toys Recalls Pull String Teething Toys Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Standard for Toys",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.15,
+    "method": "image model"
    },
    {
     "recall_id": 10460,
@@ -223,7 +286,14 @@
    },
    {
     "recall_id": 10830,
-    "error": "No JSON object in model reply: ''"
+    "title": "Joolz Recalls Aer2 Car Seat Adapters for Strollers Due to Risk of Serious Injury or Death from Suffocation and Fall Hazards; Violates Mandatory Standard for Infant Sleep Products",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 2,
+    "confidence": 0.25,
+    "method": "image model"
    },
    {
     "recall_id": 10588,
@@ -238,11 +308,25 @@
    },
    {
     "recall_id": 10394,
-    "error": "No JSON object in model reply: ''"
+    "title": "Electric Motors for Gable and Roof Mounted Attic Fans Recalled Due to Fire Hazard; Distributed by Air Vent",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.25,
+    "method": "image model"
    },
    {
     "recall_id": 10125,
-    "error": "No JSON object in model reply: ''"
+    "title": "Lexmark International Recalls Specialty Printers Due to Fire Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.6,
+    "method": "image model"
    },
    {
     "recall_id": 9817,
@@ -252,7 +336,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 2,
-    "confidence": 0.82,
+    "confidence": 0.8,
     "method": "image model"
    },
    {
@@ -263,7 +347,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.15,
+    "confidence": 0.2,
     "method": "image model"
    },
    {
@@ -285,12 +369,19 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 2,
-    "confidence": 0.85,
+    "confidence": 0.8,
     "method": "image model"
    },
    {
     "recall_id": 10197,
-    "error": "No JSON object in model reply: '{\"match\": null, \"confid'"
+    "title": "Safety Gates Recalled Due to Risk of Serious Injury or Death to Children from Entrapment Hazard; Violation of Federal Regulation for Gates and Enclosures; Sold Exclusively on Amazon.com by HabiLife Direct",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 3,
+    "confidence": 0.12,
+    "method": "image model"
    },
    {
     "recall_id": 10887,
@@ -311,7 +402,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 3,
-    "confidence": 0.86,
+    "confidence": 0.85,
     "method": "image model"
    },
    {
@@ -322,7 +413,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.88,
+    "confidence": 0.93,
     "method": "image model"
    },
    {
@@ -333,7 +424,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.95,
+    "confidence": 0.93,
     "method": "image model"
    },
    {
@@ -349,7 +440,14 @@
    },
    {
     "recall_id": 10979,
-    "error": "No JSON object in model reply: ''"
+    "title": "Sauna360 Expands Recall of Tylö Halmstad and Kiruna Hybrid Saunas Due to Fall Hazard; New Remedy Provided",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 2,
+    "confidence": 0.5,
+    "method": "image model"
    },
    {
     "recall_id": 10711,
@@ -359,7 +457,7 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.08,
+    "confidence": 0.05,
     "method": "image model"
    },
    {
@@ -375,7 +473,14 @@
    },
    {
     "recall_id": 10705,
-    "error": "No JSON object in model reply: '```json\\n{\\n  \"match\": \"A\",\\n  \"confidence\": 0.6,\\n  \"reason\": \"Both are '"
+    "title": "ShymeryDirect LED Lights Recalled Due to Risk of Serious Injury or Death from Battery Ingestion; Violates Mandatory Standard for Consumer Products with Coin Batteries",
+    "verdict": "Possible match",
+    "hit": false,
+    "wrong_recall": true,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.72,
+    "method": "image model"
    },
    {
     "recall_id": 10230,
@@ -418,12 +523,19 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.85,
+    "confidence": 0.9,
     "method": "image model"
    },
    {
     "recall_id": 10276,
-    "error": "No JSON object in model reply: ''"
+    "title": "Child Safety Gates Recalled Due to Risk of Serious Injury or Death from Entrapment and Fall Hazards; Violations of Federal Regulation for Gates and Enclosures; Imported by Yiwu Baili Import and Export; Sold on Amazon.com",
+    "verdict": "Possible match",
+    "hit": false,
+    "wrong_recall": true,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.8,
+    "method": "image model"
    },
    {
     "recall_id": 10285,
@@ -438,11 +550,25 @@
    },
    {
     "recall_id": 10872,
-    "error": "No JSON object in model reply: ''"
+    "title": "Target Recalls Cat & Jack Children's Sandals Due to Risk of Serious Injury or Death from Choking Hazard",
+    "verdict": "Possible match",
+    "hit": true,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.85,
+    "method": "image model"
    },
    {
     "recall_id": 10313,
-    "error": "No JSON object in model reply: ''"
+    "title": "YaFiti White Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violations of Federal Standard for Clothing Storage Units; Sold on Amazon",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 2,
+    "confidence": 0.6,
+    "method": "image model"
    },
    {
     "recall_id": 10794,
@@ -452,7 +578,7 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.97,
+    "confidence": 0.02,
     "method": "image model"
    },
    {
@@ -479,7 +605,14 @@
    },
    {
     "recall_id": 9919,
-    "error": "No JSON object in model reply: ''"
+    "title": "Red Land Cotton Recalls Quilts and Shams Due to Laceration Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.15,
+    "method": "image model"
    },
    {
     "recall_id": 10765,
@@ -494,15 +627,36 @@
    },
    {
     "recall_id": 10264,
-    "error": "No JSON object in model reply: ''"
+    "title": "Yamaha Corporation of America Recalls Power Adaptors for Digital Pianos and Music Workstations Due to Burn and Fire Hazards",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.12,
+    "method": "image model"
    },
    {
     "recall_id": 9938,
-    "error": "No JSON object in model reply: '```json\\n{\\n  \"match\": \"A\",\\n  \"confidence\": 0.8,\\n  \"reason\": \"Your dresser has the same 6-drawer, 2-column layout, raised-panel drawer fronts, bail-style pulls and bracket feet as recalled dresser A, th'"
+    "title": "Children's Dressers Sold Exclusively at Rooms To Go Recalled Due to Tip-Over and Entrapment Hazards; Violation of Federal Regulation for Clothing Storage Units; Imported by LFN Limited",
+    "verdict": "Possible match",
+    "hit": true,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.72,
+    "method": "image model"
    },
    {
     "recall_id": 10551,
-    "error": "No JSON object in model reply: ''"
+    "title": "RH Recalls Natural Antler Chandeliers Due to Impact Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.5,
+    "method": "image model"
    },
    {
     "recall_id": 10526,
@@ -534,16 +688,30 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.1,
+    "confidence": 0.05,
     "method": "image model"
    },
    {
     "recall_id": 10416,
-    "error": "No JSON object in model reply: ''"
+    "title": "In Motion Design Recalls Evermore Surprise Eggs Due to Risk of Serious Injury; Violates Federal Lead Content Ban",
+    "verdict": "Possible match",
+    "hit": false,
+    "wrong_recall": true,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.7,
+    "method": "image model"
    },
    {
     "recall_id": 10004,
-    "error": "No JSON object in model reply: ''"
+    "title": "TonGass Pool Drain Covers Recalled Due to Violation of the Virginia Graeme Baker Pool and Spa Safety Act and Entrapment Hazard; Sold Exclusively on Amazon.com by TonGass",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.6,
+    "method": "image model"
    },
    {
     "recall_id": 10958,
@@ -558,7 +726,14 @@
    },
    {
     "recall_id": 10663,
-    "error": "No JSON object in model reply: ''"
+    "title": "Specialized Bicycle Components Recalls Specialized Turbo Como SL Electric Bicycles Due to Risk of Serious Injury or Death from Fall Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.6,
+    "method": "image model"
    },
    {
     "recall_id": 10741,
@@ -568,7 +743,7 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.02,
+    "confidence": 0.03,
     "method": "image model"
    },
    {
@@ -579,16 +754,30 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.72,
+    "confidence": 0.75,
     "method": "image model"
    },
    {
     "recall_id": 10579,
-    "error": "No JSON object in model reply: ''"
+    "title": "AiTuiTui Pull String Teething Toys Recalled Due to Risk of Serious Injury or Death from Choking; Violate Mandatory Standard for Toys; Sold on Amazon by Vanfun",
+    "verdict": "Possible match",
+    "hit": true,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.8,
+    "method": "image model"
    },
    {
     "recall_id": 10225,
-    "error": "No JSON object in model reply: ''"
+    "title": "Polaris Industries Recalls RZR Pro R and Pro R 4 Recreational Off-Road Vehicles (ROVs) Due to Injury Hazard",
+    "verdict": "Possible match",
+    "hit": true,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.75,
+    "method": "image model"
    },
    {
     "recall_id": 9846,
@@ -614,7 +803,14 @@
    },
    {
     "recall_id": 10750,
-    "error": "No JSON object in model reply: ''"
+    "title": "Acer America Corporation Recalls Two-Wheeled Folding Electric Due to Risk of Injury from Fall Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.05,
+    "method": "image model"
    },
    {
     "recall_id": 10302,
@@ -651,7 +847,14 @@
    },
    {
     "recall_id": 10370,
-    "error": "No JSON object in model reply: ''"
+    "title": "Baby Loren Recalls Morning Children's Loungewear Due to Serious Risk of Injury or Death from Burns; Violation of Federal Flammability Standards for Children's Sleepwear",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.2,
+    "method": "image model"
    },
    {
     "recall_id": 9939,
@@ -661,12 +864,19 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.93,
+    "confidence": 0.9,
     "method": "image model"
    },
    {
     "recall_id": 10339,
-    "error": "No JSON object in model reply: ''"
+    "title": "Giant Bicycle Recalls Momentum Vida E+ E-Bikes Due to Crash Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.65,
+    "method": "image model"
    },
    {
     "recall_id": 11039,
@@ -676,7 +886,7 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.05,
+    "confidence": 0.04,
     "method": "image model"
    },
    {
@@ -687,12 +897,19 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.95,
+    "confidence": 0.96,
     "method": "image model"
    },
    {
     "recall_id": 10548,
-    "error": "No JSON object in model reply: ''"
+    "title": "Vasicar 18-Drawer Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment; Violates Mandatory Standard for Clothing Storage Units",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.5,
+    "method": "image model"
    },
    {
     "recall_id": 10473,
@@ -701,13 +918,20 @@
     "hit": false,
     "wrong_recall": false,
     "in_shortlist": true,
-    "rank": 3,
-    "confidence": 0.1,
+    "rank": 4,
+    "confidence": 0.12,
     "method": "image model"
    },
    {
     "recall_id": 10945,
-    "error": "No JSON object in model reply: ''"
+    "title": "GIHNJSI Squeezy Dumplings Toys Recalled Due to Serious Ingestion, Choking and Obstruction Hazards; Sold on Amazon by Chenyuanhui",
+    "verdict": "Possible match",
+    "hit": false,
+    "wrong_recall": true,
+    "in_shortlist": true,
+    "rank": 5,
+    "confidence": 0.82,
+    "method": "image model"
    },
    {
     "recall_id": 9973,
@@ -717,16 +941,30 @@
     "wrong_recall": true,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.85,
+    "confidence": 0.86,
     "method": "image model"
    },
    {
     "recall_id": 10374,
-    "error": "No JSON object in model reply: ''"
+    "title": "Fieldsheer Apparel Technologies Recalls Heated Socks Due to Injury Hazard",
+    "verdict": "Possible match",
+    "hit": true,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 5,
+    "confidence": 0.72,
+    "method": "image model"
    },
    {
     "recall_id": 10483,
-    "error": "No JSON object in model reply: ''"
+    "title": "Great Lakes Wholesale International Recalls Select Battery Packs Due to Battery Ingestion; Violates Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.5,
+    "method": "image model"
    },
    {
     "recall_id": 10868,
@@ -736,7 +974,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 3,
-    "confidence": 0.05,
+    "confidence": 0.04,
     "method": "image model"
    },
    {
@@ -747,7 +985,7 @@
     "wrong_recall": false,
     "in_shortlist": false,
     "rank": null,
-    "confidence": 0.05,
+    "confidence": 0.03,
     "method": "image model"
    },
    {
@@ -769,7 +1007,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.72,
+    "confidence": 0.75,
     "method": "image model"
    },
    {
@@ -796,11 +1034,25 @@
    },
    {
     "recall_id": 10338,
-    "error": "No JSON object in model reply: ''"
+    "title": "WLIVE Fabric Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violations of Federal Standard for Clothing Storage Units; Sold on Amazon by WLIVE",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": false,
+    "rank": null,
+    "confidence": 0.6,
+    "method": "image model"
    },
    {
     "recall_id": 10509,
-    "error": "No JSON object in model reply: '{\"match\": \"A\", \"confidence\": 0.85, \"reason\": \"Your dresser has the same 13-drawer layout as the recalled Casaottima dresser, with 4 drawers across the top and 3 columns of 3 below, plus charcoal f'"
+    "title": "Casaottima 13-Drawer Dressers Recalled Due to Risk of Serious Injury or Death from Tip-Over and Entrapment Hazards; Violates Mandatory Standard for Clothing Storage Units; Sold on Amazon by Casaottima",
+    "verdict": "Possible match",
+    "hit": true,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.8,
+    "method": "image model"
    },
    {
     "recall_id": 10151,
@@ -810,7 +1062,7 @@
     "wrong_recall": false,
     "in_shortlist": true,
     "rank": 1,
-    "confidence": 0.9,
+    "confidence": 0.86,
     "method": "image model"
    },
    {
@@ -848,7 +1100,14 @@
    },
    {
     "recall_id": 10445,
-    "error": "No JSON object in model reply: ''"
+    "title": "Sauna360 Recalls Tylö Halmstad and Kiruna Hybrid Saunas Due to Fall Hazard",
+    "verdict": "No match found",
+    "hit": false,
+    "wrong_recall": false,
+    "in_shortlist": true,
+    "rank": 1,
+    "confidence": 0.6,
+    "method": "image model"
    },
    {
     "negative": "baby-walkers-098-museo-etnol-gico-casa-fabi-n-calle-baja-16-alqu-zar-caminador-p.jpg",
@@ -896,14 +1155,14 @@
     "negative": "bunk-beds-1950s-government-housing-5345418246-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.1,
+    "confidence": 0.05,
     "flagged_recall": null
    },
    {
     "negative": "bunk-beds-1clj-ferrysuou-20070211-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.03,
+    "confidence": 0.1,
     "flagged_recall": null
    },
    {
@@ -1043,7 +1302,7 @@
     "negative": "cribs-2022-11-20-23-49-56-a-crib-bassinet-and-changing-table-in-the-mountainview.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.04,
+    "confidence": 0.05,
     "flagged_recall": null
    },
    {
@@ -1064,7 +1323,7 @@
     "negative": "electric-fans-1958-kay-jewelry-10-jul-mc-allentown-pa-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.03,
+    "confidence": 0.02,
     "flagged_recall": null
    },
    {
@@ -1092,7 +1351,7 @@
     "negative": "electric-fans-astron-electric-fan-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.02,
+    "confidence": 0.03,
     "flagged_recall": null
    },
    {
@@ -1134,7 +1393,7 @@
     "negative": "high-chairs-belgianlifeguards-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.97,
+    "confidence": 0.02,
     "flagged_recall": null
    },
    {
@@ -1225,7 +1484,7 @@
     "negative": "lawn-mowers-at-chiltern-open-air-museum-2024-140-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.03,
+    "confidence": 0.02,
     "flagged_recall": null
    },
    {
@@ -1239,7 +1498,7 @@
     "negative": "playpens-09-5030-29-childrens-nursery-in-guam-7753239290-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.03,
+    "confidence": 0.05,
     "flagged_recall": null
    },
    {
@@ -1274,7 +1533,7 @@
     "negative": "pressure-washers-0128-august-9th-2016-in-moscow-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.03,
+    "confidence": 0.04,
     "flagged_recall": null
    },
    {
@@ -1288,7 +1547,7 @@
     "negative": "pressure-washers-180724-f-pv484-049-42836045595-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.02,
+    "confidence": 0.03,
     "flagged_recall": null
    },
    {
@@ -1302,7 +1561,7 @@
     "negative": "pressure-washers-panoramio-panramiodiazbarreda-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.02,
+    "confidence": 0.03,
     "flagged_recall": null
    },
    {
@@ -1351,7 +1610,7 @@
     "negative": "stuffed-toys-advanced-marksmanship-training-130118-a-qu939-225-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.1,
+    "confidence": 0.05,
     "flagged_recall": null
    },
    {
@@ -1365,7 +1624,7 @@
     "negative": "stuffed-toys-choopy-monster-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.03,
+    "confidence": 0.05,
     "flagged_recall": null
    },
    {
@@ -1386,7 +1645,7 @@
     "negative": "table-lamps-2024-12-08-porcelain-lamp-on-flea-market-moscow-vintage-in-danilov-m.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.03,
+    "confidence": 0.02,
     "flagged_recall": null
    },
    {
@@ -1449,7 +1708,7 @@
     "negative": "toasters-at-w-sunbeam-radiant-control-toaster-1970s-jpg.jpg",
     "verdict": "No match found",
     "false_alarm": false,
-    "confidence": 0.05,
+    "confidence": 0.03,
     "flagged_recall": null
    },
    {

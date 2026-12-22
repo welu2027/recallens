@@ -1,0 +1,4137 @@
+{
+ "summary": {
+  "As photographed": {
+   "caught": 25,
+   "wrong": 5,
+   "retake": 16,
+   "no_match": 20,
+   "errors": 0,
+   "n": 50
+  },
+  "Blurred": {
+   "caught": 10,
+   "wrong": 2,
+   "retake": 35,
+   "no_match": 38,
+   "errors": 0,
+   "n": 50
+  },
+  "Glare spot": {
+   "caught": 24,
+   "wrong": 5,
+   "retake": 18,
+   "no_match": 21,
+   "errors": 0,
+   "n": 50
+  },
+  "Low resolution": {
+   "caught": 17,
+   "wrong": 3,
+   "retake": 28,
+   "no_match": 30,
+   "errors": 0,
+   "n": 50
+  }
+ },
+ "results": [
+  {
+   "condition": "As photographed",
+   "recall_id": 10182,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "handheld fan with flexible tripod stand",
+    "model_numbers": [
+     "25138",
+     "N8K10X"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The product label is too small and blurry to read directly. The values 25138 and N8K10X come from the callout boxes, and the type of N8K10X is not stated; it may be a model or item code. A logo near the bottom of the label looks like 'MEDITYY' but is not legible enough to confirm as the brand. No serial number, date code or UPC digits are readable."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10437,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Yamaha",
+    "product_type": "golf car",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is an owner's manual illustration, not a product label. The small serial plate in the diagram shows only a placeholder pattern that looks like 'JX?-XXXXXX' with a barcode. It is too small to read and is not a real serial number, so none are listed. The brand comes from the 'Yamaha Golf-Car Company' text."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10723,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "High Pressure Washer",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "No brand name, model number, serial number, date code or UPC is visible. The only readable text is 'ELECTRONIC High Pressure Washer' and the control panel labels (1, 2, 3, with small, unreadable mode labels beneath)."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10742,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Alliance Chemical",
+    "product_type": "Kerosene heater fuel (1-K)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "LOT#70820796498340925AL"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No model number is printed. '1-K' is a fuel grade name, so I did not list it as a model. The only batch code is the lot number, which I listed under date_codes. It may be a lot code rather than a manufacture date. No UPC or barcode digits are visible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10165,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "bowling pin shaped plastic bottle with drinking straw",
+    "model_numbers": [
+     "R0164"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label text is very small and blurry. The item number after 'ITEM NO.:' is read as R0164, but the characters are low confidence. A line that may be a manufacture date (possibly 'OCT.2017') could not be read reliably, so it is omitted. The manufacturer and decorator lines and the warning text are unreadable. No barcode digits are visible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10328,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Peg Perego",
+    "product_type": "High chair",
+    "model_numbers": [
+     "IMTATANA01BL73"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2024 05 15"
+    ],
+    "upcs": [
+     "888487047011-1021"
+    ],
+    "legibility": "clear",
+    "uncertain": "The barcode number is printed as 888487047011-1021, which may be a UPC plus an internal suffix. The Canada postal code is printed as 'L1W3k1' with a lowercase k, but it is not an identifier. The product name 'HIGHCHAIR TATAMIA ICE' is printed beneath the barcode."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10972,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "children's garment (clothing care label)",
+    "model_numbers": [
+     "11-12Y"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "11-12Y is a size marking, not a model number. It is listed because no style number is printed. Batch No. 272779 is not a serial number or date code, and is not listed in those fields. Manufacturer name and address lines are redacted/blurred. No brand name is visible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10878,
+   "verdict": "Recalled",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "OeyUoc",
+    "product_type": "Skimmer lid",
+    "model_numbers": [
+     "OY-WG1048E-1P",
+     "WG1048",
+     "SP1030"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The label is an Amazon-style FNSKU label, so X00501CQ7P is an inventory/ASIN-type code rather than a model number or UPC, and it is not included in the model list. The barcode digits are not printed as numbers. The product description is truncated with '...' so the full model text after 'WG1048' is not shown. The 'E' in 'WG1048E' is slightly unclear, and the second character in 'CQ7P' could be Q or O."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10530,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "drum chandelier with glass slat shade",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows only the fixture: a chandelier with vertical glass slats, an antiqued gold-tone metal band and a chain. No label, text, model number, serial number, date code or barcode is visible, so no identifiers could be read."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10895,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Ocoopa",
+    "product_type": "rechargeable hand warmer",
+    "model_numbers": [
+     "ZLS-118",
+     "ZLS-118S",
+     "ZLS-118D",
+     "H01",
+     "H01(PD.)",
+     "UT3056",
+     "UT3053"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The model list comes from the captions under the four devices, not from a product label. The brand logo is printed on each device as 'Ocoopa'. In the caption 'H01 and H01(PD.)', the 'PD.' has a trailing period as printed."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10870,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "KDB",
+    "product_type": "Bed Rail",
+    "model_numbers": [
+     "KDB-504B"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "202512"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No serial number or UPC is printed. The label also has a batch number, SO20251111004, which I read clearly but did not list as a serial number or date code. The brand is taken from the manufacturer abbreviation 'Zhongshan Kangdebao (KDB)', because no separate brand name is shown."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10713,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": null,
+    "product_type": "Pet vet playset (children's toy doctor set)",
+    "model_numbers": [
+     "NO.MX094",
+     "NO.MX094-Doctors Set-Itus"
+    ],
+    "serial_numbers": [
+     "20250416"
+    ],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The barcode is labeled X004NPX8OT, which looks like an Amazon FNSKU and not a UPC. No digit-only UPC is printed. The last characters of X004NPX8OT could be O or 0. I read 'Series No. 20250416' as a serial number, but it may be a date code (possibly 2025-04-16). The 'Itus' in the model line is small print and may be misread. The brand is not stated. The after-sale email is Sanlebi@outlook.com, and the manufacturer is Guangzhou Letao Keji Youxiangongsi."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10963,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "fire extinguisher",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "Production Date:09/2024",
+     "Expiration Date:09/2029"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The code 'OT600 66240. YT' is stamped on the base and could be a lot or batch code. It is not clearly labeled as a model or serial number, so it is not listed in those fields. The 'O' at the start could be a zero. Brand name is not legible on the visible label. The text on the side of the can is too small or angled to read."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10602,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": null,
+    "product_type": "Shipping carton (cardboard box) containing a 1-set product; exact product not identified",
+    "model_numbers": [
+     "FTBFSD-0162"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "SKU FTBFSD-0162 is printed on the label, the barcode, and the stamped box. The barcode bars have no human-readable digits other than the SKU text, so no UPC digits are listed. The measurement line reads 'MEAS:105X31.5X22 CM', and the first number may be partly obscured by tape. Other printed details: QTY: 1 SET/CTN, G.W. 19.5 KG, MADE IN CHINA."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10346,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "handheld steam cleaner",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows a white handheld steam cleaner with a grey nozzle, pressure cap, and power cord. There is a tiny logo near the base and a small yellow label near the nozzle, but neither is legible at this resolution. No brand, model, serial, date code, or barcode text can be read."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 9913,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "grão de gente",
+    "product_type": "Textile item with polyester filling (e.g. cushion, pillow or bedding)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The label shows no model, serial or date codes. The only identifier is the CNPJ (Brazilian company tax ID) 26.384.531/0004-61, which I did not list in any field. The product type is inferred from the 'TAMANHO ÚNICO' and 'ENCHIMENTO: 100% POLIÉSTER' text. The label does not name the item."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10143,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "folding seat",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "05/2022"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "No brand, model, serial or UPC is visible. The only company named is the importer, 'AMX GLOBAL, INC.', 104 Park Street, Troy, Michigan 48083. The law label also shows 'REG. NO. PA 43172 (CN)', a registration number rather than a model number. The date 05/2022 is labeled 'Date of delivery'. The warning text on the right is cut off, so the product type is inferred from the 250LBS/113.63KGS limit and the text about folding the seat."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10175,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "SuperATV",
+    "product_type": "Pillow block bearing housing with grease zerk fitting (ATV heavy-duty carrier bearing)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only the SuperATV logo watermark is legible. No model, serial, date code or UPC is printed on the visible product surfaces. The bearing seal has markings that are too small to read."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10397,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": null,
+    "product_type": "Baby Lounger",
+    "model_numbers": [
+     "UMCZC01AE"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2024/08"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No brand is printed. Manufacturer is Lamona (Shenzhen) Co.,Ltd and importer is Rayeetech Inc. Batch Number YYM24H1A is printed but is not a serial number or date code, so it is not listed in those fields. All characters are legible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10162,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "molded plastic part with date-code dial stamp",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "23 (arrow pointing to 10)"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only a molded date wheel is visible: the inner '23' is probably the year and the arrow points to 10, probably the month. No brand, model or serial text is visible. Faint scratches or markings at the lower left are unreadable."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10617,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "bed assist rail (bed safety handrail)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a clean product shot of a white metal bed assist rail with a black padded handle. It shows no printed text, labels, logos, barcodes or codes, so no identifiers could be read."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 9933,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "battery-powered ride-on toy go-kart",
+    "model_numbers": [
+     "#41401"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "0863VE01"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The circled code 0863VE01 is probably a date or production code, but its type is not stated on the label. The 'TM & ©...' trademark text at the top is too faint to read, so no brand is given. The last line of the FCC/ICES text is partly cut off. #41401 is read as a model number because it sits above the FCC statement, but this is not certain."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10425,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "ESR",
+    "product_type": "magnetic wireless power bank with kickstand",
+    "model_numbers": [
+     "2G505"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label text is very small. The model number is read as 2G505, but the second character could be G, 6 or O. The FCC ID (2APEW-2G505) and IC (24790-2G505) appear to repeat the same code, which supports this reading but is also not fully certain."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10318,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "electric heated blanket with dual controllers",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "This is a lifestyle photo of a brown electric blanket draped over a sofa. Two white hand controllers are visible at the upper left, but no text on them is legible at this resolution. No brand, model number, serial number, date code or barcode is visible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10505,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "child's bicycle helmet with dinosaur print",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "No brand, model, serial, date code or barcode is legible. The photo shows only the side of the helmet, with a dinosaur pattern on navy blue. A small blue label or sticker sits at the bottom edge, but its text is too small and blurry to read."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10355,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "clear",
+   "read": {
+    "brand": null,
+    "product_type": "LED gloves",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The box shows no brand, model number, serial number, date code or UPC. The only printed text is the product name 'LED GLOVES', '6 Flash Mode Lighting GLoves', a caution notice, an auto-off note, and 'Contenido neto: 68g'."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10470,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "3-wheel kick scooter (children's)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a product shot of a beige/tan kids' scooter with light-up wheels and a small repeating pattern on the deck and stem. No brand name, model number, serial number, date code, or barcode digits are legible. There is a small logo on the front wheel hub, but it is too small to read."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10474,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "VEVOR",
+    "product_type": "baby swing / infant bouncer rocker with canopy",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Brand text on the white base panel is very small and low resolution. It appears to read 'VEVOR' but I can't confirm it. No model numbers, serial numbers, date codes or barcodes are visible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10493,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Spartan",
+    "product_type": "zero-turn riding lawn mower",
+    "model_numbers": [
+     "XTF 72"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The brand is inferred from the Spartan-helmet logo on the seat and the partly legible, stylized lettering on the footrest edge and seat base. The model 'XTF 72' is printed on the front deck. The photo shows no serial number, date code, UPC or label."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10138,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Matrix",
+    "product_type": "indoor cycling exercise bike",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only the 'MATRIX' brand name on the flywheel cover is legible. The image is a product render with no visible label, model number, serial number, date code or barcode."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10463,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "mattress",
+    "model_numbers": [
+     "ZC-A-12F"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "09/2024"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Brand is not shown; the only logo is the CertiPUR-US certification mark. The factory code reads 'Factory#2023KZF', but the characters are small and blurry, so '2023KZF' is uncertain (the '0' could be 'O', and the final letters are low-confidence). It is a factory ID and not a serial number. The 'Prototype <ID>' field is a blank template placeholder. The 'Manufactured by' name is not filled in."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10150,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "ARIENS",
+    "product_type": "snow blower",
+    "model_numbers": [
+     "921069"
+    ],
+    "serial_numbers": [
+     "001472"
+    ],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The small print on the label is too blurry to read, including the product description lines and the text under the barcode. The barcode digits are not legible. I assumed 921069 is the model number and 001472 is the serial number from their positions, since the field labels are unreadable. The product type is inferred from the orange housing and tire tread, not from printed text."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10884,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "portable projector with built-in speaker",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "These are product renders, not a label photo. There is a tiny logo-like mark on the left side of the first view, but it is too small to read, so I left the brand as null. No model number, serial number, date code or barcode is visible. The only markings are the control-button icons."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10857,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [
+     "616"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "20260115"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Manufacturer and US Importer fields are blanked out or redacted. The batch number reads 616-LSA-JX1220 (printed as 'BATCH NO.: 616-LSA-JX1220'), but the characters 'JX' are slightly blurry. The product type is not stated on the label. The label shows RCM, UKCA, CE and WEEE marks. The address is Unit 11, unit 431, floor 4, building C, Xiamen International Shipping Center, No. 93 Xiangyu Road, Xiamen district, China (Fujian) pilot free trade zone. The country of origin is Made in XiaMen, Fujian, China."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10401,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "SHIERDU",
+    "product_type": "Wooden cactus toy",
+    "model_numbers": [
+     "SY-016"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2025.5.12",
+     "20250512"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label is cut off on the right edge, so the manufacturer name, address and email are incomplete. 20250512 is the production batch number and is listed under date_codes because it matches the production date. No serial number or barcode digits are visible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10626,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "duPray",
+    "product_type": "Steam cleaner",
+    "model_numbers": [
+     "DUP120WHA"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "Batch: 0023-02"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label text is small and low-resolution. In the model number 'DUP120WHA', the '0' could be 'O' and the last letters are not fully sharp. In the batch code '0023-02', the first character could be '0', '5' or 'S'. The Intertek control number (4001122) is not a model number and I did not list it. No serial number or UPC digits are visible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10205,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Aiper",
+    "product_type": "robotic pool cleaner",
+    "model_numbers": [
+     "Seagull Pro"
+    ],
+    "serial_numbers": [
+     "61Y34342311924"
+    ],
+    "date_codes": [
+     "2304"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": null
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10940,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "Liquid household cleaner / disinfectant (green bottle)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The bottle is photographed from the side at low resolution. A red box marks a small barcode or code area near the lower left of the label, but the digits cannot be read. The brand text is too small and blurry to read with confidence. The label appears to be in Spanish, with a cleaning-instructions panel and a QR code. No date code, lot number or model number is legible."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10423,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Living Glow",
+    "product_type": "Portable Waist Fan Light",
+    "model_numbers": [
+     "CP-WFLED01"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The brand is read from a small logo that looks like 'Living Glow'. 'F02' could be a factory or date code, but it is not labeled as one, so it is not listed as a date code. Electrical ratings printed on the label: 5V 2.4A 12W."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 9946,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "ZLINE",
+    "product_type": "30\" double electric wall oven",
+    "model_numbers": [
+     "AWD-30"
+    ],
+    "serial_numbers": [
+     "WOARYYMM0001-00"
+    ],
+    "date_codes": [
+     "yyyymmdd"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The serial number and production date are template placeholders (WOARYYMM0001-00, yyyymmdd), not actual values. The label also shows 260549 (the CSA file/control number), which I did not list as a model number. The QR code is not decodable."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10488,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": "BEANLALA",
+    "product_type": "Woven clothing label (red fabric tag with smiley-face logo)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The brand text on the red tag is small and stylized, so the spelling 'BEANLALA' is a best reading and some letters may be wrong. The tag shows no model numbers, serial numbers, date codes or UPCs. The text on the paper behind it is cut off and unreadable."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10484,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Belkin",
+    "product_type": "Auto-tracking phone stand with DockKit",
+    "model_numbers": [
+     "MMA008"
+    ],
+    "serial_numbers": [
+     "57X10F63E06040"
+    ],
+    "date_codes": [
+     "2024 년 03 월"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Main model number, serial number and manufacture date are readable. The small regulatory text (FCC ID, IC, certification numbers) is too blurry to copy reliably, so I left it out. The characters 0 and O in the serial number look like zeros but are hard to tell apart."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10631,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Bath seat (plastic stool)",
+    "model_numbers": [
+     "YD-1958"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "20250110",
+     "Batch: 20250110-A1"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Date of manufacture field at the lower right is small and partly cut off; it appears to read 20250110 but is not fully clear. Importer, manufacturer, email, phone and address fields are blank or unreadable. The product name field reads 'PLASTIC STOOL'. The batch number reads 20250110-A1."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10536,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "12-outlet power strip with surge/overload switch and mounting brackets",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "This is a product render with no legible label, text, or markings. The only visible features are the red power switch, 12 yellow outlets, a braided cord, and mounting brackets. No brand, model, serial, date code, or barcode is printed anywhere in the image."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10152,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "double oven electric range",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows a stainless steel double oven range with a glass cooktop and front control panel. No label, model plate, or legible printed identifiers are visible. A tiny logo at the top left of the control panel is too small to read, so the brand is not confirmed."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10510,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Crayola",
+    "product_type": "Magnetic building cubes",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The front of the box shows no model number, serial number, date code or UPC digits. The only printed identifiers are the brand, the product name 'pip-Cubes Magnetic Building Cubes', the count '24', and 'Ages 3-99'."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10949,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "LOYODA",
+    "product_type": "bed rail (bed assist safety handle)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The LOYODA brand name is clear. A white label on the left vertical tube is cut off at the image edge, so only fragments are visible: 'dults', '8000', 'dical' and 'duct'. These are not enough to identify a model number, serial number, date code or UPC. The '8000' fragment may be part of a longer number, but I can't tell what it is."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10877,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "pool/spa dual suction outlet cover (drain grate)",
+    "model_numbers": [
+     "SV-SP1030-001",
+     "X005011422"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The X00… code (likely a retailer/FNSKU label code) is read as X005011422, but the last three characters (4/2/Z) are ambiguous. The SV-SP1030-001 line is small and slightly blurred. The product description line begins with unreadable Chinese characters, then reads roughly '- SVtyatp SP1030 P?d Dual Suction Outlets', so the brand is uncertain and left null. The barcode has no human-readable digits."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10720,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Fisher & Paykel",
+    "product_type": "freestanding gas range",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only the brand name on the oven door is legible. The small text under the control knobs is too small to read. No rating label, model number, serial number, date code or barcode is visible in the photo."
+   }
+  },
+  {
+   "condition": "As photographed",
+   "recall_id": 10180,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Forever 21",
+    "product_type": null,
+    "model_numbers": [
+     "01298115"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [
+     "01298115"
+    ],
+    "legibility": "clear",
+    "uncertain": "This is an importer label with no product shown, so product type is unknown. The brand is taken from the importer text ('FOREVER 21 DR, S.R.L.'). The barcode digits 01298115 are only 8 digits, so they may be an internal item number rather than a UPC. I listed them as both the style/item number (#01298115) and the barcode. Other printed codes: PO 24006157, RN# 94981, CA# 07658."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10182,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "tripod-style portable fan",
+    "model_numbers": [
+     "25138",
+     "NBK10X"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. The callout labels read 'Model: 25138' and 'NBK10X'. The last characters of 'NBK10X' (the '1', '0' and 'X') and the digits of '25138' are not certain. No brand name is legible on the product."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10437,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Yamaha",
+    "product_type": "golf car (vehicle serial number location diagram)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. The text is a manual excerpt titled 'VEHICLE SERIAL NUMBER' and says the serial number is at the location shown. The brand appears only in the text 'Yamaha Golf-Car Company dealer'. The oval callout on the diagram holds a small, unreadable label, so no actual serial, model or date code can be read. The tip says the first three digits are the model identification and the remaining digits are the unit production number."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10723,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "High Pressure Washer",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is very blurry. Only the word 'ELECTRONIC' on a blue badge and 'High Pressure Washer' below it can be read. No brand name, model number, serial number, date code or UPC is legible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10742,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Alliance",
+    "product_type": "Kerosene (1-K heater fuel)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. The brand logo text under the checkered emblem looks like 'Alliance' but I'm not confident of it. The headline 'KEROSENE', the 'I-K HEATER FUEL' line and 'NET 1 GALLON' are readable. The tagline reads roughly 'Provides Efficient, Comfortable Heat For Heaters, Lanterns & Stoves'. The warning text and fine print are unreadable. No model numbers, serial numbers, date codes or UPC digits are visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10165,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "bowling pin-shaped bottle (with a separate straw or tube)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. A small label on the lower part of the pin has gray text that cannot be read. No brand, model number, serial number, date code or barcode digits can be made out."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10328,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": "Peg Perego",
+    "product_type": null,
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. Only the brand name 'PEG PEREGO' (read as Peg Perego) is legible. The label has a barcode and several lines of text, including a possible 'Made in Italy' line, a short code at upper right, an alphanumeric string beside the barcode, and small print at the bottom. None of these can be read reliably, so no model, serial, date or UPC digits are reported. The product type cannot be determined from the label alone."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10972,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "children's garment (clothing care label)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label is blurry and no brand name is visible. The size reads 11-12Y and the fiber content is 100% Polyester. The manufacturer name and address lines are blurred or redacted. A line under 'Batch No:' looks like '272779', but I am not confident of the digits, and it is not clearly a model or serial number, so I left it out. The 'Origin' line is illegible. The label says 'Made in China'."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10878,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. Only 'MADE IN CHINA' is clearly readable. The code under the barcode is about 10-11 characters, possibly starting '30', but I can't read it reliably. The two lines of smaller text below it, which end in something like 'VP200' or 'VP208', are also illegible. The barcode bars can't be decoded and no digits are legible, so I did not report any UPC, model, serial or date code."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10530,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "drum chandelier with vertical glass rod shade and antiqued gold metal frame",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a blurry product photo of a light fixture. It has no visible label, text, or printed identifiers, so no brand, model, serial, date or UPC could be read."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10895,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "small handheld electronic devices (four pill-shaped black units, possibly a product lineup)",
+    "model_numbers": [
+     "ZJ-19",
+     "ZJ-19?",
+     "ZJ-19?",
+     "H01",
+     "H01P?U",
+     "UT30?6",
+     "UT30?3"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. The captions under the four units look like 'ZJ-19 / ZJ-19?, ZJ-19?', 'H01 and H01P?U', 'UT30?6' and 'UT30?3'. The suffix letters on the ZJ-19 variants are unclear (possibly B and D). The third character of 'H01' could be O or 0. The digit marked ? in each UT30 code is unclear (5 vs 6 vs 3 vs 2). The logo on each unit is too small and blurry to read, so the brand is not identified."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10870,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "kraft paper bag or packaging sleeve with handling symbols (fragile, this way up, keep dry, etc.) and a specification table",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. Only the six shipping/handling pictograms and the outline of a two-column information table are visible. None of the table text can be read, so no brand, model, serial, date or barcode digits could be extracted."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10713,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "Pet vet playset (toy)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. Only the title 'PET VET PLAYSET' and 'MADE IN CHINA' can be read. A short code under 'MADE IN CHINA' (possibly an item number starting with 'NO.' or 'NO:') cannot be read. The barcode is visible, but its digits are not legible. Warning text and certification marks are present but unreadable. No brand name is legible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10963,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "fire extinguisher",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. The red annotation appears to read '?? CODE LOCATION', with the first characters hidden by the arrow, and I can't be sure of them. The base of the canister has an embossed or stamped code of about three lines, but I can't make out any of its characters. No brand name, model number, serial number or UPC can be read."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10602,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "shipping carton (boxed product, contents unknown)",
+    "model_numbers": [
+     "FTRFSD 0162"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Image is very blurry. The large code at right reads FTRFSD / 0162, and the left-hand SKU line appears to repeat it, possibly with a hyphen. The 0 could be O, and the 6 and 2 are not fully sharp. The white label's barcode has no readable digits. The other left-side lines (QTY, G.W., MEAS) are too blurred to copy. 'MADE IN CHINA' appears to be printed."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10346,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "handheld steam cleaner",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is small and blurry. It shows a white handheld steam cleaner with a gray nozzle, a cap on top, and red and blue indicator buttons at the base. No brand name, model number, serial number, date code or barcode can be read."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 9913,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": "grão de gente",
+    "product_type": "textile garment care label (clothing tag)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Image is blurry. The CNPJ line appears to read 26.384.531/0001-81 (printed as 'CNPJ 26.384.531/0001-81'), but several digits are uncertain: 26.3?4.531/0001-?1 may be more accurate. 'TAMANHO ÚNICO', 'TECIDO: 100% ALGODÃO', 'ENCHIMENTO 100% POLIESTER' are partly readable. No model, serial, date or UPC codes are visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10143,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "ASH GLOBAL, INC",
+    "product_type": "polystyrene foam-filled item (law label / tag)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "??/????"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is very blurry. A date field is printed near the bottom of the tag, but its digits are unreadable (possibly 05/2022, but I can't confirm). The registry number reads roughly 'PA-6015 (CN)' and is not a model number. 'ASH GLOBAL, INC' (Troy, Michigan) appears only after 'MADE FOR', so it may be the importer rather than the brand. No model, serial or UPC is visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10175,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "pillow block bearing housing (flange-style bearing mount with grease fitting)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The product itself shows no legible printed identifiers. The image is heavily blurred. A small watermark at the bottom right may read 'SuperATV', but it is too blurry to confirm and looks like a photo watermark rather than a marking on the product, so I did not record it as the brand."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10397,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Baby Lounger",
+    "model_numbers": [
+     "UMC2C01AE"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2024/08"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is blurry. The model number UMC2C01AE is uncertain, especially the first three characters and whether the characters are 0 or O. No brand is printed. The manufacturer appears to be Lamona (Shenzhen) Co.,Ltd, and the importer name looks like 'Rayeetech Inc.' but is hard to read. The batch number appears to be YYM24H1A, which fits no schema field, so I left it out of the lists. The production date 2024/08 is fairly clear."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10162,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "plastic molded part with date-wheel stamp (clock-style mold date indicator)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "23"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "This is a molded date wheel with the year '23' in the center and an arrow that appears to point to the '10' position, possibly meaning month 10 of 2023. That reading is an inference, not printed text. The ring numbers (1-12) are blurry. The top number looks like '7' but is probably '4'. No brand, model, serial or UPC is visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10617,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "bed assist rail (safety bed handrail with black padded grip)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred and shows only a white metal frame with a black padded handle. No brand name, label, model number, serial number, date code or barcode is visible. The product type is inferred from its shape."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 9933,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "ride-on toy vehicle (top-down view with close-up of a blue panel)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very blurry. The red circle on the close-up marks an area with faint text or markings, but no characters can be made out. No brand, model, serial, date code or barcode is visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10425,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "magnetic wireless power bank with built-in kickstand",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. The bottom photo shows a side edge with a USB-C port and some small printed text, with a faint reddish line at the left, but none of the characters can be read. No brand name, model number, serial number, date code or barcode digits are legible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10318,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "throw blanket (dark brown, plush/faux fur style)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a blurry lifestyle photo of a brown blanket draped over a sofa. No label, tag, barcode, or printed identifiers are legible. There is a small whitish mark near the upper left edge of the blanket, but it is too blurred to read and may be a tag or a design. No brand can be determined."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10505,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "child's bicycle helmet with dinosaur print",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. It shows only the side of a navy helmet with a cartoon dinosaur pattern and a black lower shell. No brand name, label, text, model number, serial number, date code or barcode is visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10355,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "LED gloves",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. The title appears to read 'LED GLOVES' and there is a smaller subtitle line, possibly about light-up gloves, that I cannot read. The paragraphs of small print and the text at the lower left and lower right are illegible. No brand, model number, serial number, date code or barcode digits can be made out."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10470,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "kick scooter (3-wheel, children's)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very blurry and shows only the whole scooter, a light wood-tone 3-wheel kids' scooter with a T-bar handle. No printed text, labels, logos, or barcodes can be read, so no identifiers could be extracted."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10474,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "baby bouncer / electric baby rocker with canopy",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a blurry product photo of a light gray baby rocker with a canopy. No brand name, label, model number, serial number, date code or barcode is visible. There is a small mark on the right side of the base, but it cannot be read."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10493,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "zero-turn riding lawn mower",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. There is a small logo on the front frame that could be a brand name, but I can't read it with confidence. A red arrow points to the area near the seat and deck, where a label may be, but no label text is legible. No model numbers, serial numbers, date codes, or UPCs can be read."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10138,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "indoor cycling exercise bike",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. There is a faint logo on the frame near the flywheel, but I can't read it, so I can't identify the brand. No model numbers, serial numbers, date codes or barcodes are visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10463,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "mattress",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. The white law tag has several lines of text that I cannot read, and no brand, model, serial, date or barcode digits are legible. The tag next to it has a green circular logo with a purple swoosh and illegible small text inside. It looks like a certification mark, but I cannot identify it. The product looks like a quilted mattress with dark blue border fabric."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10150,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "Powered outdoor equipment (likely a snow blower or similar) with an orange-red body and a rating label next to a knobby tire",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. The white label shows only a small logo and a few lines of text that cannot be read, so no brand, model, serial, date or barcode characters can be made out. The product type is inferred from the visible parts (orange-red housing, knobby tire) and is not confirmed."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10884,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "alarm clock-style speaker or radio with display, on a round base",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. It shows three views of a white round device with a gray speaker grille, a small display at the top, a gold handle or knob, and a brown base. No brand name, model number, serial number, date code or barcode can be read. The product type is inferred from its shape."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10857,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The photo is heavily blurred and the label text cannot be read reliably. The first lines look like 'MODEL NO.', 'BATT.' and 'Date of manufacture', but none of the values are legible. Part of the label is whited out or redacted. A warning paragraph and an importer line are present but unreadable. The line 'Made in Japan / Japan, China' is only partly readable. The label carries UKCA, CE and WEEE (crossed-out bin) marks and one other regulatory symbol. No brand name, barcode digits or serial number can be made out."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10401,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "SHIERDU",
+    "product_type": "Wooden cactus toy",
+    "model_numbers": [
+     "SY-016"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "20250512",
+     "2025.5.12"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is blurry. The brand is read as SHIERDU, but some letters may be misread. The model number SY-016 could be SY-018 or SY-015, and the 0 may be an O. The batch number 20250512 is read as printed but is blurry. The production date 2025.5.12 matches the batch number. The manufacturer line (Yiwu Shiyi Trading Co., Ltd) is cut off, and the address and email are cut off or unreadable. The applicable age is read as 36 months+."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10626,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "base of a small appliance (underside view with rating label and four feet)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is too blurry to read any text on the rating label. The label at the top is an enlarged inset, and a highlighted red field on it is illegible. A small barcode or QR-style sticker at the bottom of the base is visible, but its digits cannot be read. The label appears to carry a certification mark (possibly ETL), but I cannot confirm this. No brand, model, serial, date code or UPC could be read."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10205,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": "Aiper",
+    "product_type": "robotic pool cleaner",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. The brand logo reads 'Aiper' with reasonable confidence. The small lines of text under the logo (probably model and rating information) cannot be read. The red-boxed code at the bottom left is a string of about 14 characters, but I cannot read any of its characters reliably, so I did not list it. No barcode digits are visible. The product type is inferred from the brand and the warning text ('do not run the device out of water')."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10940,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "liquid household cleaner (green liquid in a plastic bottle)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. A red box marks a small block of text on the lower part of the label, probably a lot or date code, but none of its characters can be read. No brand name, model number, serial number, date code or barcode digits are legible, so none are reported."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10423,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Portable fan light",
+    "model_numbers": [
+     "CP-WFL?2D?"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is very blurry. The product name line reads roughly 'Portable [Wood/Mixed?] Fan Light', and the word before 'Fan Light' is unclear. In the model number, 'CP-WFL' is a likely reading, but the characters after it are uncertain, including the parentheses. The rating line looks like '5V 2.4A 12W', but the first character could be 5 or D. The label also has an FCC Part 15 compliance statement and 'Made in China'. No brand, serial number, date code or UPC is visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 9946,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "ZLINE",
+    "product_type": "30\" double electric wall oven",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. The brand is inferred from a boxed 'Z' logo with small text beneath it, so I'm not fully certain of it. A 'Model:' line is present but its characters can't be read reliably. The red serial number text and the red production date text are both illegible. A QR code is present, but no UPC digits are visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10488,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "fabric label (red tag with white smiley-face logo), likely on a garment or textile item",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very blurry. A small line of white text near the top of the red label could not be read (possibly a brand name, but not legible). No model numbers, serial numbers, date codes, or UPC digits are visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10484,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": "belkin",
+    "product_type": "Auto-tracking stand / motorized tracking base for a phone (Belkin tracking base)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. Only the 'belkin' logo and the RESET label can be made out. The small text lines under the logo (the product name line and the line inside the red box) cannot be read, so no model, serial, date or UPC could be extracted. The product type is a rough guess from the visible text and the shape of the device."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10631,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "baby bath seat (warning label)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. Only the 'WARNING' header and fragments of warning text are visible (e.g. 'DROWNED while using bath seats', 'when baby begins pulling to a standing position', 'bottom surface'). No brand name, model number, serial number, date code or UPC can be read. The product type is inferred from the warning text."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10536,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "rack-mount power strip with 12 outlets and a lighted switch",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a blurry product render. It shows a black power strip with 12 yellow outlets, a red switch, and mounting brackets. No brand, model number, serial number, date code, or barcode text is visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10152,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "double oven electric range (stainless steel, smooth cooktop)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a small, blurry product photo of the front of a range. No brand name, model number, serial number, date code, or barcode can be read. Any text on the control panel is too blurred to make out."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10510,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Crayola",
+    "product_type": "Magnetic building cubes set (pip-Cubes)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. Brand name, 'pip-Cubes', 'Bold Colors' and the count '24' are readable. The small print, including the 'Magnetic Building Cubes' subtitle and the age/size text at the bottom right, is not legible. No model numbers, serial numbers, date codes or UPC digits are visible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10949,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "bed rail / safety handrail with blue padded grip",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. It shows a blue padded rail and a metal tube with a small label that has a blue and green logo. No text, brand name, or numbers can be read."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10877,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "perforated drain strainer / drain cover (white plastic)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "Image is heavily blurred. A barcode label is visible, but its bars are not decodable and no digits are legible. The text lines below the barcode cannot be read. Only 'MADE IN CHINA' is partly legible. No brand, model, serial or date code can be read. The product type is inferred from the shape."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10720,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "freestanding gas range with 6 control knobs",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is heavily blurred. There is a faint, illegible line of text on the lower oven door or trim, but I could not read any brand name, model number, serial number, date code or barcode. No identifiers are legible."
+   }
+  },
+  {
+   "condition": "Blurred",
+   "recall_id": 10180,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [
+     "01298115"
+    ],
+    "legibility": "partial",
+    "uncertain": "The image is heavily blurred. Only the highlighted digits under the barcode (01298115, between asterisk start/stop characters) are reasonably readable, and the 8s, 1s and 5 could be misread. The paragraph of text above the barcode and the two small lines of text at the right are illegible, so no brand, model, serial or date code could be read. The barcode looks like Code 39 rather than a standard UPC, so it may be an internal ID."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10182,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "portable handheld fan with flexible tripod legs",
+    "model_numbers": [
+     "25138"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The text on the product label is too small to read. The brand may be something like 'MEE2TYY', but I can't confirm it. The model number 25138 comes from the callout box, not from legible label text. A faded callout box reads 'N8K10X'. It has no field name, so I can't tell whether it is a serial number, a date code or something else, and I have not put it in any list."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10437,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Yamaha",
+    "product_type": "golf car",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "This is a manual page, not a product label. The serial plate in the illustration is too small to read, though it appears to follow a format like 'JX?-XXXXXX'. No actual serial, model, date or UPC values are legible. The text says the first three digits of the serial number identify the model."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10723,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "electronic high pressure washer",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The only legible text is 'ELECTRONIC High Pressure Washer' and the control panel labels (1, 2, 3, with small captions that are too blurry to read). No brand name, model number, serial number, date code or barcode is visible. The lower left of the image is blurred by glare."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10742,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Alliance Chemical",
+    "product_type": "Kerosene 1-K heater fuel",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "LOT#70820796498340925AL"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The only code is a lot number, not a labeled date. I listed it under date_codes as the closest field. It may encode a date, but that is not stated on the label. No model number, serial number or UPC is visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10165,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "Bowling pin-shaped bottle with separate straw/tube (likely a drink bottle or sprayer)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The label on the lower half of the bottle has small text that is washed out by glare and too small to read. No brand, model number, serial number, date code or barcode digits can be made out."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10328,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Peg Perego",
+    "product_type": "Highchair",
+    "model_numbers": [
+     "IMTATANA01BL73"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2024 05 15"
+    ],
+    "upcs": [
+     "888487047011-1021"
+    ],
+    "legibility": "clear",
+    "uncertain": "The barcode digits are printed as 888487047011-1021, and the part after the hyphen may be an internal suffix rather than part of the UPC. In the model number IMTATANA01BL73, the characters 'O' and '0' look alike, so the '0' in '01' is assumed to be a zero. The product name 'HIGHCHAIR TATAMIA ICE' is also printed on the label."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10972,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "garment care label (children's clothing, size 11-12Y, 100% polyester)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Manufacturer and address lines are blurred out or redacted and cannot be read. The batch number 272779 is clear and is the only identifier. I listed it in none of the fields because it fits no category exactly: it is a batch number, not a model, serial or date code. No brand name is visible. The label also shows size 11-12Y and 'Made In China' (Xingtai City, Hebei Province)."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10878,
+   "verdict": "Recalled",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "OeyUoc",
+    "product_type": "Skimmer Lid",
+    "model_numbers": [
+     "OY-WG1048E-1P",
+     "WG1048",
+     "SP1030"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label text is 'OeyUoc WG1048...Skimmer Lid', so the product name is truncated and the full description is not visible. X00501CQ7P is an Amazon FNSKU-style identifier, and I did not list it as a model number. The barcode has no digits printed beneath it, so no UPC is given. In 'OY-WG1048E-1P' the 'E' could also be 'B' or '8', and the brand's first letters could be misread. The 'SP1030' on the second line may be a model or part number."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10530,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "drum chandelier with vertical glass panels",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows only the chandelier. It has vertical textured glass slats, an antique brass band and a center hub, and it hangs from a chain. No label, text, model number, serial number, date code or barcode is visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10895,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Ocoopa",
+    "product_type": "rechargeable hand warmer",
+    "model_numbers": [
+     "ZLS-118",
+     "ZLS-118S",
+     "ZLS-118D",
+     "H01",
+     "H01(PD.)",
+     "UT3056",
+     "UT3053"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The model numbers are printed as captions beneath the four products, not on the devices. The caption for the first product reads 'ZLS-118 ZLS-118S, ZLS-118D,' with a trailing comma. The second caption reads 'H01 and H01(PD.)'."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10870,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "KDB",
+    "product_type": "Bed Rail",
+    "model_numbers": [
+     "KDB-504B"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "202512"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No brand is printed on its own. 'KDB' is taken from the manufacturer name, Zhongshan Kangdebao (KDB) Rehabilitation Equipment Co., Ltd. The label also shows a batch number, SO20251111004, which I did not list as a serial number. No UPC or barcode digits are visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10713,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": null,
+    "product_type": "Children's pet vet play set (doctor set toy)",
+    "model_numbers": [
+     "MX094",
+     "NO.MX094-Doctors Set-Itus"
+    ],
+    "serial_numbers": [
+     "20250416"
+    ],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No brand is printed. 'PET VET PLAYSET' is the product title, and the manufacturer is Guangzhou Letao Keji Youxiangongsi. The barcode label shows the code X004NPX8OT, which looks like an Amazon FNSKU-style code and not a UPC, so it is not listed under upcs. The last character could be O or 0. I read it as the letter O. The 'Series No. 20250416' looks like a date (2025-04-16) but is printed as a series number, so I listed it only under serial_numbers. The suffix 'Itus' in the model line is small and may be misread."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10963,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "fire extinguisher (aerosol/compact canister)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "Production Date:09/2024",
+     "Expiration Date:09/2029"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The lot/batch code line reads 'OT600 66240. YT'. The first character could be O or 0, and the punctuation after 66240 is unclear. It is not clear whether this line is a serial number, so it is left out of serial_numbers. The text on the can body is too small or angled to read, so no brand is given. The visible 'PREPARED FIRE...' text is cut off."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10602,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [
+     "FTBFSD-0162"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The SKU is printed as 'FTBFSD-0162' in text and on the stamped box and the small label. The barcode has no digits that can be read. Its caption seems to match the SKU. The measurement line is cut off by glare: '105X31.5X22' followed by an unreadable unit, with the last digit of 22 uncertain. Other printed details are QTY 1 SET/CTN, G.W. 19.5 KG, and MADE IN CHINA. No brand name is visible. The product type cannot be determined because this is only a shipping carton."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10346,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "handheld steam cleaner",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows a white handheld steam cleaner with a gray nozzle and a gray cap. No brand name, model number, serial number, date code, or barcode is visible or legible, so nothing could be read."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 9913,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "grão de gente",
+    "product_type": "padded textile item (cotton cover, polyester filling)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No model, serial, date or UPC codes are printed on the label. The only number is the manufacturer's CNPJ (company registration) 26.384.531/0004-61, which I did not put in any identifier field. The size is printed as 'TAMANHO ÚNICO' (one size)."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10143,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "folding seat (polyethylene foam seat/cushion)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "05/2022"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Brand not shown; 'AMX GLOBAL, INC.' appears only as the 'Made for' company, with an address in Michigan (zip 48083) that is partly washed out. The date line is partly obscured and reads 'Date Issued/Sdlsd: 05/2022', so the prefix is uncertain. Registration number reads 'REG. NO. PA 43172 (CN)' and is a registration, not a model number. The warning text on the right is cut off and includes 250LBS/113.63KGS and DEHP/California Prop 65 wording."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10175,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "SuperATV",
+    "product_type": "Aluminum pillow block bearing housing with grease fitting (carrier bearing)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "The only printed text is the 'SuperATV' watermark in the bottom right corner. No model numbers, serial numbers, date codes or UPC digits are visible on the product."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10397,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": null,
+    "product_type": "Baby Lounger",
+    "model_numbers": [
+     "UMCZC01AE"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2024/08"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No brand is printed as such; the label names Lamona (Shenzhen) Co.,Ltd as manufacturer and Rayeetech Inc. as importer. The batch number YYM24H1A is also printed but does not fit any requested field. The importer lines are partly washed out by glare, but the codes are readable."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10162,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "molded plastic item with an embossed date-code dial (clock-style)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "23 (arrow pointing to 10)"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only an embossed date wheel is visible. The center reads '23' (probably the year), and the arrow appears to point to 10 (probably the month). The dial numbers 1-12 are readable, but the glare over the center and lower right hides some detail. Faint scratches or marks at lower left are unreadable. No brand, model, serial or UPC is visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10617,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "bed assist rail (bed safety handrail)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows only the product, a white metal bed assist rail with a padded black grip. No label, text, logo, or barcode is visible, so there are no identifiers to read."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 9933,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "ride-on toy go-kart (underside of battery-powered vehicle)",
+    "model_numbers": [
+     "#41401"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "0863VE01"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "0863VE01 is circled, but it is not labeled, so it may be a production/date code or a model code. The brand text near the top (\"TM & © ...\") is too faint to read. The line below the FCC text, apparently \"CAN ICES-3(B)/NMB-3(B)\", is partly cut off. The characters in 0863VE01 look clear, but the 0 versus O and 1 versus I are assumed from context."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10425,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "ESR",
+    "product_type": "wireless power bank with kickstand",
+    "model_numbers": [
+     "2G505"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label text is very small. The second character of the model number (printed after '2') could be G or O, and the model number may be 2G5O5 if the zeros are letters. The FCC ID (2APEW-2G505) and IC (24790-2G505) are similarly hard to read, so I left them out of the model list."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10318,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "electric heated blanket",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "This is a lifestyle photo of a brown electric heated blanket draped over a sofa, with two white controllers on the cord. No brand name, model number, serial number, date code, or barcode is printed or visible. The controller faces show only small buttons and indicators, and no text can be read."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10505,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "child's bicycle helmet with dinosaur print",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The photo shows only the side of a navy helmet with a dinosaur graphic. No brand name, model number, serial number, date code or barcode is visible. A small blue tag or sticker at the bottom has marks I cannot read. Part of the lower shell is washed out by glare."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10355,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "clear",
+   "read": {
+    "brand": null,
+    "product_type": "LED gloves",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "No brand, model number, serial number, date code or UPC is printed on the visible box face. The only text is the product name 'LED GLOVES', '6 Flash Mode Lighting GLoves', the caution and energy-saving notes, and 'Contenido neto: 68g'."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10470,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "3-wheel kick scooter (children's)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a product render of a beige kick scooter with a small repeating pattern on the deck and stem. No brand name, model number, serial number, date code or barcode is legible, so none were recorded."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10474,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "VEVOR",
+    "product_type": "baby swing / infant bouncer seat with canopy",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Brand is read from a small label on the base control panel and appears to say 'VEVOR', but the text is very small and low resolution. No model numbers, serial numbers, date codes or barcodes are visible in the image."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10493,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Spartan",
+    "product_type": "zero-turn riding lawn mower",
+    "model_numbers": [
+     "XTF 72"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only 'XTF 72' is clearly printed, on the deck front. The brand is based on the helmet logo on the seat; the brand lettering on the frame is washed out and blurred. No serial number, date code, or barcode is visible. The small labels on the deck and frame are unreadable at this resolution."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10138,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "MATRIX",
+    "product_type": "indoor cycling exercise bike",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only the MATRIX brand name on the flywheel cover is readable. No model number, serial number, date code or UPC label is visible in the image."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10463,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "mattress",
+    "model_numbers": [
+     "ZC-A-12F"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "09/2024"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Brand is not shown; the CertiPUR-US logo is a certification mark, not a brand. The 'Manufactured by' field is blank or obscured. A factory code appears to read 'Factory#2023KZF', but the handwritten or faint text is unclear, so it is left out of the model and serial fields. The model line also shows 'Prototype <ID>', which has no value. The label is blurry at the top left."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10150,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Ariens",
+    "product_type": "snow blower",
+    "model_numbers": [
+     "921069"
+    ],
+    "serial_numbers": [
+     "001472"
+    ],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only '921069' and '001472' are readable. Which is the model number and which is the serial number is inferred from their position on the label, not from visible field names. The small text above and below them is blurred or washed out by glare, so I could not read it. I could not read the barcode digits, so I did not record a UPC. Product type is inferred from the orange housing and tread tire, not from printed text."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10884,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "portable mini projector with built-in speaker",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The images are product renders or photos from three angles. No brand name, model number, serial number, date code, or barcode is legible. The control panel has only icons (power, navigation arrows, etc.) and no readable text."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10857,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [
+     "616"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Batch number is only partly legible (begins '616-' followed by unreadable characters) and is not listed as a separate identifier. The date of production is obscured by glare or redaction. The manufacturer name is blanked out. The label shows UKCA, CE, WEEE and a triangular certification mark. The product type and brand cannot be identified from the image."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10401,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "SHIERDU",
+    "product_type": "Wooden cactus toy",
+    "model_numbers": [
+     "SY-016"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "20250512",
+     "2025.5.12"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The production batch number (20250512) and the production date (2025.5.12) are legible. The manufacturer name, address and email lines are cut off at the right edge or faded, so they are not fully readable. They are not identifiers, so none were transcribed. No serial number or UPC is visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10626,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Dupray",
+    "product_type": "Steam cleaner",
+    "model_numbers": [
+     "DUP120WHA"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The model number is small and low resolution. I read it as DUP120WHA, but the characters after 'DUP' could be misread. A 'Batch' field appears on the label in a red box, but its value is too small to read, so I left it out. The ETL/Intertek control number looks like 4001122, but I did not list it because it is a certification number and not a product identifier. The QR code on the base was not decoded."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10205,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Aiper",
+    "product_type": "robotic pool cleaner",
+    "model_numbers": [
+     "Seagull Pro"
+    ],
+    "serial_numbers": [
+     "61Y34342311924"
+    ],
+    "date_codes": [
+     "2304"
+    ],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "Text is slightly blurred by a watermark overlay. The serial number 61Y34342311924 and date code 2304 look clear, but the serial could contain small misreads. Model is printed as 'Seagull Pro' with no separate alphanumeric model number."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10940,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "Liquid floor/multi-surface cleaner (green bottle)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows the back of a green cleaner bottle. A red box highlights a small vertical block of text near the lower label, probably a lot or date code, but it is too small and blurry to read, so no characters could be transcribed. The brand name is not legible. A red badge on the label might be a brand mark, but its text is unreadable. No barcode digits are visible. The lower part of the label is washed out by glare."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10423,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Living Glow",
+    "product_type": "Portable Waist Fan Light",
+    "model_numbers": [
+     "CP-WFLED01"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "clear",
+    "uncertain": "F02 appears to be a batch or factory code, not a confirmed date code, so it is not listed as a date code. The glare on the upper right of the label slightly washes out the FCC text, but this does not affect any identifiers."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 9946,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "ZLINE",
+    "product_type": "30\" double electric wall oven",
+    "model_numbers": [
+     "AWD-30"
+    ],
+    "serial_numbers": [
+     "WOARYYMM0001-00"
+    ],
+    "date_codes": [
+     "yyyymmdd"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The serial number and production date are template placeholders (WOARYYMM0001-00, yyyymmdd), not real values. The serial number is faint red text. The 'Rated' line and 'Production Date' line are faded. The CSA file number 260549 is printed but is not a model or serial number, so it is not listed. The QR code was not decoded."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10488,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": "BEANIPALA",
+    "product_type": "fabric tag/label (red woven patch with logo)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Brand text on the red woven tag is small and curved, and it is partly washed out by glare. It could read 'BEANIPALA' or 'BEANLALA', and the 4th–6th letters are uncertain. The background text is from a printed page and is not product identifiers. No model numbers, serial numbers, date codes or barcodes are visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10484,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Belkin",
+    "product_type": "Auto-Tracking Stand Pro with DockKit",
+    "model_numbers": [
+     "MMA008"
+    ],
+    "serial_numbers": [
+     "57X10F63E06040"
+    ],
+    "date_codes": [
+     "2024 년 03 월"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The product name is partly faded near the top, so 'with DockKit' is a best reading. The model number MMA008 is highlighted in red and reads clearly. The serial number is clear, but the 0/O characters are assumed to be zeros. The Korean date is printed as '2024년 03월' (March 2024). The regulatory and FCC ID text is small and blurry, so I did not transcribe it. The FCC ID looks like KT5MMA008, but I am not confident. The input rating appears to be 15V ⎓ 2A, with 30W PD min. No UPC or barcode digits are visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10631,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Baby bath seat (plastic stool)",
+    "model_numbers": [
+     "YD-1858"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "20250110-A1",
+     "2025011?"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Model number 'YD-1858' – the last digits are small and could be misread (e.g. 1858 vs 1956). Batch '20250110-A1' appears clear. The date of manufacture at the lower right is partly cut off and reads approximately '2025011?'. Age range '0-26 Months' text is unclear. Importer, manufacturer, phone, email and address fields appear blank or illegible. No brand name is visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10536,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "12-outlet power strip with surge protector switch and mounting brackets",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "This is a product render with no readable label, brand name, model number, serial number, date code or barcode. The image shows a black metal power strip with 12 yellow outlets, a red lighted switch, a braided cord and a flat-angle plug."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10152,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "double oven electric range (stainless steel, smooth cooktop)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows only the front of a freestanding double-oven range. No label, rating plate, or legible text is visible. A small logo at the upper left of the control panel is too small to read, so the brand is not stated. No model number, serial number, date code, or UPC is visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10510,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Crayola",
+    "product_type": "magnetic building cubes",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only the front of the box is visible. The product is labeled 'pip-Cubes Magnetic Building Cubes', 24 count, Ages 3-99. No model numbers, serial numbers, date codes or UPC digits are visible. The lower left of the image is faded, which may hide some text."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10949,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "LOYODA",
+    "product_type": "bed rail (assist handle)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The LOYODA logo is clear. A label on the vertical tube is cut off at the left edge, so only fragments show: 'dults', '8000', 'dical' and 'duct'. These are not complete identifiers, so I did not list them as model or serial numbers. No full model number, serial number, date code or UPC is visible."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10877,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "dual suction outlet cover (pool/spa drain grate)",
+    "model_numbers": [
+     "SV-SP1030-001"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label's text is blurry and washed out by glare. The top code is read as X005011472, but the last characters could be 4Z2 or 4ZZ. The model SV-SP1030-001 is faint, and the final '-001' is uncertain. The product description line is partly garbled, reading approximately '品名 - SV/yatp SP1030 P_d Dual Suction Outlets', so the brand is not determined. The barcode has no human-readable digits, so no UPC is listed. 'MADE IN CHINA' is printed on the label."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10720,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Fisher & Paykel",
+    "product_type": "gas range",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only the brand name on the oven door is legible. The photo is a front product shot with no rating label, model number, serial number, date code or barcode. The small text under the control knobs is too small to read."
+   }
+  },
+  {
+   "condition": "Glare spot",
+   "recall_id": 10180,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "clear",
+   "read": {
+    "brand": "Forever 21",
+    "product_type": null,
+    "model_numbers": [
+     "01298115"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [
+     "01298115"
+    ],
+    "legibility": "clear",
+    "uncertain": "The brand comes from the importer text ('FOREVER 21 DR, S.R.L.'), not a brand logo. The product type is not stated. The barcode's printed digits (*01298115*) are faint after the first few characters, but they match the '#01298115' printed at right. Other codes on the label: PO 24006157, RN# 94981, CA# 07658 (Store 8941 is also printed). These are not model, serial, or date codes, so they are not listed in the fields."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10182,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Portable handheld fan with flexible tripod stand",
+    "model_numbers": [
+     "25138",
+     "N8K10X"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is low resolution and blurry. 'Model: 25138' is callout text and fairly readable. 'N8K10X' is also callout text, but its characters could be misread (e.g. 8 vs B, 0 vs O, K vs R). The label on the fan is too small to read, and its brand is not legible. It is unclear whether N8K10X is a model number or another identifier."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10437,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Yamaha",
+    "product_type": "golf car (golf cart) owner's manual page on vehicle serial number location",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The page is a manual excerpt, not a product label. The diagram has a small serial plate close-up, but its text is too blurry to read, so no serial number can be transcribed. The brand comes from the text 'Yamaha Golf-Car Company'."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10723,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": "Electronic",
+    "product_type": "High Pressure Washer",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is very blurry. The brand text on the blue badge looks like 'ELECTRONIC' but could be a different spelling or brand, for example 'ELECTRONIX'. 'High Pressure Washer' is readable but small. No model numbers, serial numbers, date codes or UPCs are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10742,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Alliance Chemical",
+    "product_type": "Kerosene 1-K heater fuel",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "A lot number is printed at the bottom right after 'LOT#' and ends in 'AL'. The image is too blurry to read the digits reliably, so I did not transcribe it. The small print for the distributor address and phone number is also unreadable. No model number, serial number, date code or UPC barcode digits are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10165,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "Bowling pin-shaped bottle with detachable drinking straw",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The only printed text is a small block of gray text on the front of the bottle's lower body. At this resolution it is blurry and none of it can be read. No brand, model number, serial number, date code or barcode digits are legible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10328,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Peg Perego",
+    "product_type": "High chair",
+    "model_numbers": [
+     "IMTATANA01BL73"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2024 05 15"
+    ],
+    "upcs": [
+     "888487047011-1021"
+    ],
+    "legibility": "partial",
+    "uncertain": "The image is low-resolution. The barcode digits '888487047011-1021' are blurry, especially the last digits of the first group and the '-1021' suffix. In model IMTATANA01BL73, the '01' could be 'O1', and 'BL' could be 'B1'. The product name printed on the label is 'HIGHCHAIR TATAMIA ICE'."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10972,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "garment (children's clothing)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label shows size 11-12Y, 100% Polyester, care instructions and 'Made in CHINA'. A small line near the bottom looks like a batch or style number, about 5 digits starting '2' and ending '9' (possibly 21579 or 25579). It is too blurry to copy reliably, and I could not tell what the field is called, so I left it out. The importer name and address lines are blurred or redacted. The origin line below them is illegible. No brand name or barcode digits are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10878,
+   "verdict": "Recalled",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "OxyUor?",
+    "product_type": "skimmer lid",
+    "model_numbers": [
+     "X00501C?7P",
+     "OY-WG104?E-SP",
+     "WG104?",
+     "SP1030"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is low resolution and blurry. The brand is read from '-OxyUor WG104K Skimmer Lid' and the letters are uncertain. In the top code X00501C?7P, the 9th character could be C or O and the 1st and 2nd characters could be X0 or XD. The small line under it is barely legible, and its 'WG104?E' part is a guess. The model in the description reads 'WG104K' but the last character is uncertain. The barcode has no digits printed, so no UPC could be read. SP1030 is printed on its own line and may be a model or part code."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10530,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "drum chandelier (pendant light)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a low-resolution product photo of a chandelier with vertical glass rods and an antique brass finish. No label, text, or identifiers are visible, so brand, model numbers, serial numbers, date codes and UPCs cannot be determined."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10895,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Ocoopa",
+    "product_type": "rechargeable hand warmer",
+    "model_numbers": [
+     "ZLS-118",
+     "ZLS-118S",
+     "ZLS-118D",
+     "H01",
+     "H01(PD.)",
+     "UT3056",
+     "UT3053"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is low resolution. The brand on the devices reads as 'Ocoopa' but is small and blurry. The model list is taken from the captions under each device. The caption 'ZLS-118S. ZLS-118D.' uses a period after ZLS-118S, which may be a comma. The 'H01 and H01(PD.)' caption is read as printed."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10870,
+   "verdict": "Possible match",
+   "hit": false,
+   "wrong_recall": true,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Bed Rail",
+    "model_numbers": [
+     "KDB 5068"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "202512"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is low resolution. Model 'KDB 5068' is a best reading, and the 'KDB' letters and the last digits (6/8) are uncertain. The batch number appears to be 'SO20251111006' (not listed as a date code because the reading is uncertain). The importer, applicant and manufacturer names and addresses are unreadable. The age specification appears to be '18+'. No brand name is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10713,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Pet vet playset (toy)",
+    "model_numbers": [
+     "NO.MX094"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The barcode has the human-readable text 'X004NPXA0T' (or similar), which looks like an Amazon FNSKU/ASIN-style code rather than a UPC. The characters after 'X004' are blurry, and the 'O' versus '0' is ambiguous. No digit-only UPC is legible. The small print and email address are unreadable. No brand name is visible, only the title 'PET VET PLAYSET'."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10963,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "fire extinguisher",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very low resolution and blurry. The red annotation 'DATE CODE LOCATION' points to text stamped on the bottom of the canister, but that text (about three lines) cannot be read reliably. The side label text is also illegible, so no brand, model, or code characters could be made out."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10602,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [
+     "FTRFSD-0162"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is blurry. The SKU line reads 'SKU: FTRFSD-0162', and the large stamp reads 'FTRFSD 0162'. The first SKU characters are slightly unclear. The barcode label is too small to read, so no digits were captured. The line 'N.W.: 17.5 KG' is blurry, and the weight digits may be wrong. The measurement line is unreadable. The carton says 'QTY: 1 SET/CTN' and 'MADE IN CHINA'. The product type and brand are not stated."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10346,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "handheld steam cleaner",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is small and blurry. No brand name, model number, serial number, date code or barcode is legible. Only the product shape is visible: a white and gray handheld steam cleaner with a pointed nozzle, a cap on top, and red and blue indicator lights on the front."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 9913,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "grão de gente",
+    "product_type": "filled cotton textile item (care label); likely a baby pillow or cushion",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is blurry. The label shows no model, serial, date or barcode numbers. The only number is a company registration (CNPJ), which reads approximately 26.384.531/0004-61. I am not confident in the digits, especially the punctuation and the '384' and '61' parts. Other text: TAMANHO ÚNICO; TECIDO: 100% ALGODÃO; ENCHIMENTO: 100% POLIESTER; FABRICADO NO BRASIL. The product type is inferred, since the label does not name it."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10143,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": "ARA Global, Inc.",
+    "product_type": "foam seat or cushion (polyethylene foam)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "05/2022"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is very blurry. The brand is read from the 'MADE FOR' line (ARA GLOBAL, INC., Troy, Michigan) and is not a confirmed product brand. The date appears as '05/2022', but the digits are low-confidence and the label before it may read 'Date Silver' or similar. The registration number reads roughly 'PA-4970 (ON)?', with several characters uncertain, so I left it out of the model numbers. The product type is inferred from the foam content and the partly visible warning text about folding the seat. No model, serial or UPC numbers are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10175,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "SuperATV",
+    "product_type": "pillow block bearing carrier with grease zerk fitting",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The only printed text is a small, blurry watermark in the bottom-right corner. It appears to read 'SuperATV', but the letters are not sharp enough to confirm. No model numbers, serial numbers, date codes or barcodes are visible on the product."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10397,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Baby Lounger",
+    "model_numbers": [
+     "UMCZC01AE"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "2024/08"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The photo is blurry. Model No. 'UMCZC01AE' could be misread: the 3rd and 4th characters (C/Z) and the 'O' vs '0' are not fully certain. No brand is printed. The importer is Rayeetech Inc. (spelling uncertain, possibly 'Raysetech') and the manufacturer is Lamona (Shenzhen) Co.,Ltd. The batch number reads 'YYM24H1A' but is not a clear date code, so I left it out of date_codes."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10162,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "molded plastic item with a date-wheel (clock-style) stamp",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [
+     "23 with arrow pointing to 10"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only a molded date-wheel is visible. The center reads 23, probably the year, and the arrow appears to point to 10, probably the month. The 12 and 1 positions are slightly worn. No brand, model, serial or UPC is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10617,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "bed assist rail (safety bed handrail)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image shows only the product, a white metal bed rail with a black padded handle and black foot pads. No label, text, brand marking, or barcode is visible, so no identifiers could be read."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 9933,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "robot/vehicle chassis with FCC label (underside view)",
+    "model_numbers": [
+     "0863VE01"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The circled code is blurry and reads about 0863VE01. The third character could be 6 or 8, and the 'E' and '0' are also uncertain. I can't tell whether it is a model number or an internal code. The FCC Part 15 compliance text above it is too blurry to read in full. No brand name is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10425,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "magnetic wireless power bank with kickstand",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very low resolution. The bottom photo shows a small block of printed text on the edge, with a red highlighted line at the left, but none of it can be read. A small logo on the kickstand side is also illegible. No brand, model, serial, date code or barcode digits can be identified."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10318,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "electric heated blanket (throw) with dual controllers",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "This is a low-resolution lifestyle photo of a brown electric blanket draped over a sofa. Two small white controllers are visible at the upper left, but no text, labels, model numbers, serial numbers, date codes or barcodes can be read. No brand name is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10505,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "child's bicycle helmet with dinosaur pattern",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The photo shows only the side of a navy helmet with a dinosaur print. No brand name, label text, model number, serial number, date code or barcode is visible. A small blue item at the bottom edge may be a sticker or tag, but it shows no readable text."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10355,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "LED gloves",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is very blurry. The only clearly readable text is the title 'LED GLOVES' and a subtitle that looks like '6 Flash Mode Lighting Gloves'. The small print, which looks like English/Spanish usage notes and a 'Please Note' line, cannot be read reliably. The text at the lower right looks like a net weight ('...nelo 88g' or similar) and is not legible enough to transcribe. No brand name, model number, serial number, date code or barcode digits are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10470,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "kids' 3-wheel kick scooter",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a small, low-resolution product shot of a beige/wood-tone three-wheel scooter on a black background. No brand name, label, model number, serial number, date code or barcode is visible or readable."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10474,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "baby bouncer / electric baby rocker seat with canopy",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a low-resolution product photo with no readable label, text, or barcode. There is a small mark on the control panel at the base, but it is too blurry to read, so no brand or identifiers could be determined."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10493,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "zero-turn riding lawn mower",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is low resolution. A logo on the seat back is too blurry to identify, so I left the brand null. Text on the front of the deck may begin with 'XT' or 'XTR', but I can't read it reliably, so I recorded no model. A red arrow points to the area under or beside the seat where a label might be, but no label text is visible. No serial number, date code or UPC can be seen."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10138,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "indoor cycling exercise bike",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a low-resolution product render of a spin bike. There is a small logo on the flywheel cover, but it is too blurry to read, so I can't confirm the brand. No model numbers, serial numbers, date codes, or barcodes are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10463,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "mattress",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very blurry. The white law label has several lines of printed text, but none can be read reliably. The first three lines look like fields for a name, a number and a date, and the text under them might include a model line, but I cannot make out any characters. The tag on the right has a green circular logo that looks like a certification mark, possibly CertiPUR-US, but the text is too blurry to confirm. No brand, model, serial, date or barcode digits are legible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10150,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": "Arctic (possibly Arctic Cat; only the first word 'ARCTIC' is partly legible)",
+    "product_type": "possibly an off-road vehicle or ATV (orange body panel with a knobby tire)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The photo is very blurry. A white label is visible with a barcode and several lines of small text, but only 'ARCTIC' at the top can be made out. No model, serial or date characters, and no barcode digits, can be read. The brand and product type are inferred and not confirmed."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10884,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "portable projector",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very low resolution and shows three views of a white round portable projector with a gold handle and a brown base. The small display on the front and the tiny marking on the grille are blurred, so no brand name, model number, serial number, date code or barcode can be read. No label is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10857,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The photo is too blurry to read the label text. The first lines look like 'MODEL NO.' and 'DATE OF PRODUCTION', but I can't make out the characters. Some lines look redacted or whited out. The compliance marks (UKCA, CE, WEEE bin, a triangle-style mark) are visible, and the last line may say 'Made in China'. No brand, model number, serial number, date code or barcode digits can be read with confidence."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10401,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "SHIERDU",
+    "product_type": "Wooden cactus toy",
+    "model_numbers": [
+     "SY-016"
+    ],
+    "serial_numbers": [],
+    "date_codes": [
+     "20250512",
+     "2025.5.12"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is blurry. The batch number 20250512 is read as printed, and the last digits could be slightly off. The manufacturer name, address and email are cut off at the right and bottom edges, so I did not transcribe them. The batch number is listed under date_codes because it matches the production date."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10626,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "Base of a small countertop appliance (possibly a blender or similar) with a power cord and rubber feet",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very low resolution. The label on the underside, shown enlarged in the inset, is blurred and none of its text can be read. The red-highlighted fields, which are probably the model number and a date code, are illegible. The first line may be a brand name, but I could not read it. A certification mark (possibly UL/ETL) is visible but there is no readable text."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10205,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "AIPER",
+    "product_type": "robotic swimming pool cleaner",
+    "model_numbers": [
+     "Seagull Pro"
+    ],
+    "serial_numbers": [
+     "61Y3434201?1834"
+    ],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is very blurry. The serial number in the red box (after 'S/N:') is a best-effort reading. Characters near the start (after '61') and the middle ('34201?1834') are uncertain, and the number of characters may be off. The model name 'Seagull Pro' is small and blurry. The charge input/output, power and cord rating lines are unreadable and not transcribed. No UPC or date code is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10940,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "liquid household cleaner (green liquid in plastic bottle)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is too blurry and low resolution to read any printed text. The brand name is not legible. A red box marks a narrow vertical strip on the label, probably a lot or date code, but its characters cannot be made out. No barcode digits, model numbers, serial numbers, or date codes are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10423,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "Portable Waist Fan Light",
+    "model_numbers": [
+     "CP-WFLED01"
+    ],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The brand logo is a small light-bulb icon with text underneath that is too blurry to read, so brand is null. Model CP-WFLED01: the characters after 'CP-WF' look like 'LED01', but the 'O' in '01' could be a zero and the 'L' is slightly blurry. A code reading '#02' appears before 'Made in China' and could be a lot or revision number, but it is not clearly legible, so it is not listed. The label also shows 5V 2.4A 12W and an FCC Part 15 statement, and the circled 'BC' mark is not a model number."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 9946,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "ZLINE",
+    "product_type": "30\" Double Electric Wall Oven",
+    "model_numbers": [
+     "AWD-30"
+    ],
+    "serial_numbers": [
+     "WOARYYMM00001-00"
+    ],
+    "date_codes": [
+     "yyyymmdd"
+    ],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is blurry. The serial number is a red template placeholder (WOARYYMM00001-00), and its characters are uncertain. The production date is the placeholder 'yyyymmdd', not an actual date. The CSA/UL file number reads approximately 260549, but I am not confident of it. The rating reads approximately 'AC 120/240V, 60Hz, 8.1kW', and the kW value is uncertain. The QR code was not decoded."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10488,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "fabric label or patch (red with a white abstract smiling-face logo)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very blurry. A small line of text across the upper right of the logo may be a brand name, but I cannot read any of its characters. No model numbers, serial numbers, date codes or barcodes are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10484,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": "Belkin",
+    "product_type": "Auto-tracking stand with DockKit (Auto-Tracking Stand Pro)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The Belkin logo and the product name 'Auto-Tracking Stand Pro with DockKit' are readable. The regulatory text, the line inside the red box, and the line below it are too small and blurry to read. No model, serial, date code or UPC characters can be read with confidence, so none are reported. The '30W' marking is a power rating, not an identifier."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10631,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "bath seat (baby bath seat with warning label)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is very blurry. Only the orange 'WARNING' header and fragments of warning text can be read (e.g. 'While using bath seat', 'baby', 'standing position'). The lower lines look like blurred or redacted text, and no brand, model, serial, date code, or UPC can be read. Product type is inferred from the warning text and is not certain."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10536,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "12-outlet power strip with surge protector/switch (rack-mount style)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "This is a low-resolution product image with no readable printed text, labels, model numbers, serial numbers, date codes, or barcodes. The strip is black with 12 yellow outlets and a red illuminated switch, and it has a flat-plug cord. No brand is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10152,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "unreadable",
+   "read": {
+    "brand": null,
+    "product_type": "freestanding double oven electric range",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "unreadable",
+    "uncertain": "The image is a low-resolution, blurry product shot of a stainless steel double-oven range with a glass cooktop. No brand name, model number, serial number, date code or barcode is legible, so none were recorded."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10510,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Crayola",
+    "product_type": "Magnetic building cubes",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is low resolution. The brand, product name (pip-Cubes Magnetic Building Cubes), and piece count (24) are readable. No model numbers, serial numbers, date codes, or UPC digits are visible. Small text such as the age grading ('Ages 3-99'?) and the 'Compatible with Magnets' badge is blurry."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10949,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "LOYODA",
+    "product_type": "bed rail (bed assist safety handrail)",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The brand name LOYODA is printed on a small sticker and reads fairly clearly, though the first letters are slightly blurry. A white label on the left vertical post has text that is cut off and too blurry to read. No model numbers, serial numbers, date codes or UPC digits are visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10877,
+   "verdict": "No match found",
+   "hit": false,
+   "wrong_recall": false,
+   "retake_photo": true,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": "perforated plastic drain strainer / drain cover",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The label has a barcode, but no digits are printed under it that I can read. The line under the barcode looks like 'X0050S1472', but the image is blurry, so the characters could be misread, and I did not list it as an identifier. The smaller text below it is unreadable. The only clear text is 'MADE IN CHINA'. No brand is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10720,
+   "verdict": "Possible match",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": "Fisher & Paykel",
+    "product_type": "gas range",
+    "model_numbers": [],
+    "serial_numbers": [],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "The image is low resolution. The brand text on the oven door reads as 'FISHER & PAYKEL' but is blurry. No model number, serial number, date code or UPC is visible."
+   }
+  },
+  {
+   "condition": "Low resolution",
+   "recall_id": 10180,
+   "verdict": "Recalled",
+   "hit": true,
+   "wrong_recall": false,
+   "retake_photo": false,
+   "legibility": "partial",
+   "read": {
+    "brand": null,
+    "product_type": null,
+    "model_numbers": [],
+    "serial_numbers": [
+     "01298115"
+    ],
+    "date_codes": [],
+    "upcs": [],
+    "legibility": "partial",
+    "uncertain": "Only the number under the barcode (01298115, shown between asterisks) is readable with confidence. I am assuming it is a serial or ID number, since it is a Code 39 barcode and not a UPC. The small text at right looks like 'PI 2400?57 / ?C29115' and a line below it, but it is too blurry to copy reliably, so I left it out. The paragraph of fine print at the top is unreadable. No brand, model, or date code is legible."
+   }
+  }
+ ]
+}

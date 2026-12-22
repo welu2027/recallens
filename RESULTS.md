@@ -13,3 +13,4 @@ Held-out set: `data/nolabel_split.json` (the query photo is hidden from the inde
 | Date | Code | Model | Image model | Caught | Right recall shortlisted | Wrong recall flagged | False alarms | Runs |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-14 | `9e2547a` | claude-sonnet-5-5 | nomic-embed-vision-v1.5-Q | 22/63 | 27/63 | 5/63 | 0/87 | 1 |
+| 2026-12-22 | `a2e3dd6` | claude-sonnet-5-5 | nomic-embed-vision-v1.5-Q | 28/100 | 50/100 | 8/100 | 0/87 | 1 |
